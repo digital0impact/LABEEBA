@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>النباتات الوعائية البذرية</title>
+<meta name="claude:search" content="درس أحياء تفاعلي باللغة العربية عن النباتات الوعائية البذرية: البذرة وانتشارها، وأقسام معرّاة البذور الأربعة، والنباتات الزهرية ودورات حياتها. تجرّب الطالبة انتشار البذور، وتسقط الثلج على أغصان المخروطيات، وتتتبع دورات الحياة على مدى ثلاث سنوات، ثم تصنّف عبارات عن معرّاة البذور ومغطّاتها. صفحة بألوان خضراء وبنية بأسلوب كرّاسة ميدانية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* IDEA: كرّاسة ميدانية للبذور والمخاريط والأزهار — أخضر الغابة، بني الخشب، كهرماني للمخاريط وحبوب اللقاح */
+:root{color-scheme:light dark;--bg:light-dark(#f7f6ee,#10160f);--card:light-dark(#fff,#1a2219);--ink:light-dark(#1b2418,#e8eee4);--mut:light-dark(#545f4f,#aab6a5);--line:light-dark(#e0e2d4,#2e3a2b);--g:light-dark(#2f7a34,#6fd27a);--g2:light-dark(#1d4d22,#a6e6ad);--gl:light-dark(#e7f1df,#1f3220);--soil:light-dark(#7a5232,#b98a5e);--acc:light-dark(#b7791f,#f0b54a);--ok:light-dark(#2f7a34,#6fd27a);--no:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:1.25;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(26px,4vw,34px);color:var(--g2)}h3{font-size:20px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1000px;margin:auto}.alt{background:light-dark(#eef3e6,#131c13)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.btn{font:600 16px "IBM Plex Sans Arabic",sans-serif;min-height:44px;padding:8px 18px;border-radius:12px;border:1.5px solid var(--g);background:var(--g);color:light-dark(#fff,#10160f);cursor:pointer}
+.btn.o{background:transparent;color:var(--g)}.btn:disabled{opacity:.45;cursor:default}button:focus-visible,textarea:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.mut{color:var(--mut)}.tag{display:inline-block;font-size:14px;background:var(--gl);color:var(--g2);border-radius:99px;padding:2px 12px}.note{font-size:14px;color:var(--mut)}
+.fig svg{display:block;width:100%;height:auto}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:start}
+.chips,.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.chips{margin:8px 0}
+.chip{min-height:44px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:15px "IBM Plex Sans Arabic";cursor:pointer}
+.chip[aria-pressed=true]{background:var(--g);border-color:var(--g);color:light-dark(#fff,#10160f)}
+.chip.right{background:var(--ok);border-color:var(--ok);color:light-dark(#fff,#10160f)}.chip.wrong{background:var(--no);border-color:var(--no);color:#fff}
+.info{background:var(--gl);border-radius:14px;padding:12px 14px;margin-top:10px;min-height:80px}
+.reveal{margin-top:10px}.reveal summary{cursor:pointer;color:var(--g);font-weight:600;min-height:44px;display:flex;align-items:center}
+.status{font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(180deg,light-dark(#e2eed6,#15241a),var(--bg));padding-bottom:0}
+.hero h1{font-size:clamp(34px,6vw,52px);color:var(--g2);line-height:1.08}
+.hero p{max-width:64ch;margin:0}
+nav.scroll{position:sticky;top:0;z-index:5;display:flex;gap:6px;padding:8px max(5vw,16px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
+@media(min-width:900px){nav.scroll{justify-content:center;flex-wrap:wrap}}
+</style>
+<header class="band hero">
+  <div class="wrap" style="display:grid;gap:8px">
+    <span class="tag">الأحياء · الفصل 5 · الدرس 5-3</span>
+    <h1>النباتات الوعائية البذرية</h1>
+    <p>أكثر النباتات انتشارًا على الأرض. كما تحمي الرسالةَ مغلّفُها، تحمي البذرةُ النباتَ الجديد حتى تصبح الظروف ملائمة للنمو. في هذا الدرس تطلقين البذور، وتُسقطين الثلج على أغصان الصنوبر، وتتبعين حياة نبات على مدى ثلاث سنوات.</p>
+    <div class="fig"><svg id="heroSvg" viewBox="0 0 900 330" role="img" aria-label="مشهد فيه سيكادا وصنوبر وجنكة ونبات زهري"></svg></div>
+  </div>
+</header>
+<nav class="scroll" aria-label="أقسام الدرس">
+  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#kwl">جدول التعلّم</a><a href="#seed">البذرة</a><a href="#disperse">الانتشار</a><a href="#tree">الأقسام الخمسة</a><a href="#cycad">السيكادات</a><a href="#gneto">النيتوفايت والجنكية</a><a href="#conifer">المخروطيات</a><a href="#antho">الزهرية</a>
+</nav>
+
+<style>
+.goals{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.goals a{display:block;text-decoration:none;color:inherit}.goals b{display:block;color:var(--g);font-family:"Readex Pro";font-size:15px}
+</style>
+<section class="band" id="goals"><div class="wrap">
+  <h2>الأهداف</h2>
+  <p class="mut">بعد هذا الدرس ستكونين قادرة على أن:</p>
+  <div class="goals">
+    <a class="card" href="#seed"><b>الهدف الأول</b>تقارني بين خصائص النباتات البذرية.</a>
+    <a class="card" href="#tree"><b>الهدف الثاني</b>تحدّدي أقسام النباتات معرّاة البذور.</a>
+    <a class="card" href="#cycles"><b>الهدف الثالث</b>تلخّصي دورة حياة النباتات الزهرية.</a>
+  </div>
+</div></section>
+
+<style>
+.flips{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}
+.flip{perspective:900px;border:0;background:none;padding:0;min-height:170px;cursor:pointer;font:inherit;color:inherit;text-align:start}
+.flip .in{position:relative;display:block;height:100%;min-height:170px;transition:transform .5s;transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;padding:16px;display:flex;flex-direction:column;justify-content:center;gap:4px;border:1px solid var(--line)}
+.flip .f{background:var(--card)}.flip .f strong{font-family:"Readex Pro";font-size:21px;color:var(--g2)}.flip .f i{font-style:normal;color:var(--mut);font-size:14px;direction:ltr;text-align:end}
+.flip .b{background:var(--gl);transform:rotateY(180deg);font-size:15px;line-height:1.6}
+.flip.rev .f{background:light-dark(#fbf1dc,#2a2214)}
+</style>
+<section class="band alt" id="vocab"><div class="wrap">
+  <h2>المفردات</h2>
+  <p class="mut">اضغطي على كل بطاقة لتقلبيها. البطاقة الكهرمانية مراجعة لمفردة سابقة.</p>
+  <div class="flips" id="flips"></div>
+</div></section>
+
+<style>
+.kwl{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.kwl label{font-family:"Readex Pro";color:var(--g2);display:block;margin-bottom:6px}
+textarea{width:100%;min-height:120px;font:16px/1.6 "IBM Plex Sans Arabic",sans-serif;border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--bg);color:var(--ink);resize:vertical}
+</style>
+<section class="band" id="kwl"><div class="wrap">
+  <h2>جدول التعلّم</h2>
+  <div class="kwl">
+    <div class="card"><label for="k1">ماذا أعرف؟</label><textarea id="k1" placeholder="ماذا تعرفين عن البذور أو أشجار الصنوبر؟"></textarea></div>
+    <div class="card"><label for="k2">ماذا أريد أن أعرف؟</label><textarea id="k2" placeholder="اكتبي سؤالًا تريدين إجابته"></textarea></div>
+    <div class="card"><label for="k3">ماذا تعلّمت؟</label><textarea id="k3" placeholder="عودي إليه في نهاية الدرس"></textarea></div>
+  </div>
+  <p class="note">يبقى ما تكتبينه في هذا الجهاز فقط.</p>
+</div></section>
+
+<style>
+.hl{transition:opacity .3s}.dim .hl{opacity:.25}.dim .hl.on{opacity:1}
+.need{display:grid;gap:8px}
+.need .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding:10px 12px;border-radius:12px;background:var(--gl)}
+.need .r b{font-family:"Readex Pro"}.drop{width:26px;height:26px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#3b8fd6}.drop.no{background:transparent;border:2px dashed var(--mut)}
+</style>
+<section class="band alt" id="seed"><div class="wrap">
+  <h2>ما الذي تحمله البذرة؟</h2>
+  <p>تنتج النباتات الوعائية البذرية <b>بذورًا</b>، تحتوي كل واحدة منها عادة على <b>طور بوغي صغير</b> يحيط به نسيج لحمايته، ولها <b>فلقة</b> واحدة أو أكثر: تركيب يخزّن الغذاء أو يساعد النبات البوغي الصغير على امتصاصه.</p>
+  <div class="two">
+    <div class="card">
+      <h3>افتحي البذرة</h3>
+      <div class="fig"><svg id="seedSvg" viewBox="0 0 340 240" role="img" aria-label="رسم تخطيطي لمقطع في بذرة"></svg></div>
+      <div class="chips" id="seedParts"></div>
+      <div class="info" id="seedInfo" aria-live="polite">اضغطي على اسم جزء.</div>
+    </div>
+    <div class="card">
+      <h3>من يحتاج إلى طبقة ماء للإخصاب؟</h3>
+      <p class="mut" style="margin-top:0">حتى يصل المشيج المذكر إلى البويضة:</p>
+      <div class="need">
+        <div class="r"><span><b>النباتات اللاوعائية</b><br>الحزازيات وأقاربها</span><i class="drop"></i></div>
+        <div class="r"><span><b>الوعائية اللابذرية</b><br>السرخسيات والصولجانية</span><i class="drop"></i></div>
+        <div class="r"><span><b>معظم الوعائية البذرية</b><br>حبوب اللقاح تنقل المشيج المذكر</span><i class="drop no"></i></div>
+      </div>
+      <p style="margin-bottom:0">هذا فرق مهم: يمكّن النباتات البذرية من العيش في بيئات مختلفة، <b>ومنها المناطق التي يندر فيها الماء</b>.</p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>من يسود؟ الطور البوغي</h3>
+    <p style="margin:0">الطور البوغي هو السائد في النباتات البذرية، وينتج أبواغًا تنقسم انقسامًا منصّفًا لتكوّن <b>النبات المشيجي المذكر (حبوب اللقاح)</b> و<b>النبات المشيجي المؤنث (البويضات)</b>. يتكوّن كل نبات مشيجي مؤنث من بويضة واحدة أو أكثر تحيط بها أنسجة واقية، ويعتمد الطوران المشيجيان معًا على الطور البوغي في بقائهما.</p>
+    <div class="fig" style="margin-top:10px"><svg id="domSvg" viewBox="0 0 640 120" role="img" aria-label="مقارنة حجم الطور البوغي والطورين المشيجيين"></svg></div>
+  </div>
+</div></section>
+
+<style>
+.match{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.m{display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px;align-items:start}
+.m svg{width:72px;height:72px;background:var(--gl);border-radius:14px}
+.m .opts{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.m .fb{grid-column:1/-1;margin:0;font-size:15px}
+.m.ok{border-color:var(--ok)}.m.bad{border-color:var(--no)}
+.field{background:light-dark(#f1f5e9,#142014);border-radius:16px}
+</style>
+<section class="band" id="disperse"><div class="wrap">
+  <h2>كيف تسافر البذور؟</h2>
+  <p>للنباتات البذرية تكيّفات تركيبية لانتشار بذورها في البيئة (الشكل 5-10). اختاري وسيلة انتشار كل بذرة.</p>
+  <div class="match" id="match"></div>
+  <p class="status" id="matchScore"></p>
+
+  <div class="card" style="margin-top:16px">
+    <h3>تجربة: لماذا يهمّ الانتشار؟</h3>
+    <p class="mut" style="margin-top:0">ازرعي ٢٤ بذرة من الشجرة الأم مرة دون انتشار ومرة مع انتشار، وراقبي التزاحم.</p>
+    <div class="fig field"><svg id="spreadSvg" viewBox="0 0 640 230" role="img" aria-label="محاكاة توزيع البادرات حول الشجرة الأم"></svg></div>
+    <div class="row" style="margin-top:10px"><button class="chip" id="noSpread" aria-pressed="true">دون انتشار</button><button class="chip" id="yesSpread" aria-pressed="false">مع انتشار</button></div>
+    <p id="spreadTxt" aria-live="polite" style="margin-bottom:0"></p>
+    <p class="note" style="margin:4px 0 0">نموذج توضيحي: البادرة المظلّلة هي التي تقع قريبة جدًّا من الشجرة الأم أو من بادرة أخرى.</p>
+  </div>
+</div></section>
+
+<style>
+.clad text{font-family:"IBM Plex Sans Arabic";fill:currentColor}
+.divs{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));margin-top:16px}
+.divs a{text-decoration:none;color:inherit;display:block}.divs b{display:block;font-family:"Readex Pro";color:var(--g2)}.divs span{font-size:14px;color:var(--mut)}
+.divs .gy{border-top:4px solid var(--acc)}.divs .an{border-top:4px solid #c2477a}
+</style>
+<section class="band alt" id="tree"><div class="wrap">
+  <h2>أين تقع النباتات البذرية؟</h2>
+  <p>تسمى النباتات التي تشكّل بذورها جزءًا من الثمرة <b>مغطّاة البذور</b>، والتي لا تشكّل بذورها جزءًا من ثمرة <b>معرّاة البذور</b>. يبيّن مخطط العلاقات التركيبية أن المخاريط كانت تكيّفًا مبكرًا مع الظروف البيئية (الشكلان 5-11 و5-16).</p>
+  <div class="card">
+    <p class="mut" style="margin-top:0">اختاري مجموعة لتُبرَز الصفات التي تملكها.</p>
+    <div class="chips" id="cladChips"></div>
+    <div class="fig clad"><svg id="cladSvg" viewBox="0 0 640 300" role="img" aria-label="مخطط العلاقات التركيبية للمجموعات النباتية"></svg></div>
+    <p id="cladTxt" style="margin-bottom:0"></p>
+  </div>
+  <h3 style="margin-top:22px">خمسة أقسام للنباتات الوعائية البذرية</h3>
+  <div class="divs">
+    <a class="card gy" href="#cycad"><b>السيكادات</b><span>Cycadophyta · معرّاة</span></a>
+    <a class="card gy" href="#gneto"><b>النيتوفايت</b><span>Gnetophyta · معرّاة</span></a>
+    <a class="card gy" href="#ginkgo"><b>الجنكية</b><span>Ginkgophyta · معرّاة</span></a>
+    <a class="card gy" href="#conifer"><b>المخروطية</b><span>Coniferophyta · معرّاة</span></a>
+    <a class="card an" href="#antho"><b>الزهرية</b><span>Anthophyta · مغطّاة</span></a>
+  </div>
+</div></section>
+
+<style>
+.facts{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));margin:12px 0}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.fact b{display:block;font:700 clamp(22px,3.6vw,30px) "Readex Pro";color:var(--acc)}.fact span{font-size:14px;color:var(--mut)}
+</style>
+<section class="band" id="cycad"><div class="wrap">
+  <h2>قسم السيكادات Cycadophyta</h2>
+  <p>يحتوي <b>المخروط</b> على التراكيب التكاثرية الذكرية والأنثوية للسيكادا وباقي معرّاة البذور. ينتج المخروط الذكري غيمة من حبوب اللقاح تكوّن النباتات المشيجية الذكرية، وتحتوي المخاريط الأنثوية على النباتات المشيجية الأنثوية. <b>المخاريط الذكرية والأنثوية تنمو على نباتات سيكادا منفصلة.</b></p>
+  <div class="card">
+    <h3>تجربة: أطلقي حبوب اللقاح</h3>
+    <div class="fig"><svg id="cycSvg" viewBox="0 0 640 280" role="img" aria-label="نبات سيكادا مذكر ونبات سيكادا مؤنث"></svg></div>
+    <div class="row"><button class="btn" id="pollenBtn">أطلقي حبوب اللقاح</button></div>
+    <p id="pollenTxt" class="mut" style="margin-bottom:0" aria-live="polite">النبات الأيمن يحمل مخروطًا ذكريًّا، والأيسر يحمل مخروطًا أنثويًّا.</p>
+  </div>
+  <div class="facts">
+    <div class="fact"><b>m ١</b><span>قد يصل طول المخروط</span></div>
+    <div class="fact"><b>kg ٣٥</b><span>وزن المخروط تقريبًا</span></div>
+    <div class="fact"><b>m ١٨+</b><span>طول بعض نباتات السيكادا</span></div>
+    <div class="fact"><b>٢٥٠</b><span>نوعًا في نحو ١١ جنسًا اليوم</span></div>
+  </div>
+  <div class="two">
+    <div class="card"><h3>تشبه النخيل… لكنها ليست نخيلًا</h3><p style="margin:0">يظن بعض الناس أنها قريبة من النخيل لأن لها أوراقًا كبيرة مقسّمة، لكن تراكيبها واستراتيجيات تكاثرها مختلفة. ورغم أنها تشبه الأشجار الخشبية فإن لها <b>ساقًا طرية</b> تتكوّن غالبًا من نسيج خازن (الشكل 5-12). تعيش في المناطق الاستوائية وشبه الاستوائية، وقد انتشرت بوفرة قبل 200 مليون سنة.</p></div>
+    <div class="card"><h3>ماذا قرأت؟</h3><p style="margin:0">قارني بين مخروط السيكادا وحامل الأبواغ في النباتات اللابذرية.</p>
+      <details class="reveal"><summary>إجابة مقترحة</summary><p style="margin:0">كلاهما تركيب تكاثري يحمله الطور البوغي. لكن الحامل البوغي في النباتات اللابذرية يطلق أبواغًا تنمو في التربة الرطبة نباتات مشيجية مستقلة، أما مخروط السيكادا فالذكري منه ينتج حبوب اللقاح (نباتات مشيجية ذكرية)، والأنثوي يحمل النباتات المشيجية الأنثوية التي تبقى عليه وتتكوّن منها البذور، والمخروطان على نباتين منفصلين.</p></details></div>
+  </div>
+</div></section>
+
+<style>
+.gen{display:grid;gap:12px;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center}
+@media(max-width:700px){.gen{grid-template-columns:1fr}}
+.desert{background:linear-gradient(180deg,light-dark(#fbefd6,#2a2416),light-dark(#f3dcae,#3a2f1a));border-radius:16px}
+.pick{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.pick button{text-align:start;display:block;width:100%;padding:12px;border-radius:16px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.pick button svg{width:100%;height:auto;display:block}
+.pick button.sel{border-color:var(--g);background:var(--gl)}
+</style>
+<section class="band alt" id="gneto"><div class="wrap">
+  <h2>قسم النيتوفايت Gnetophyta</h2>
+  <p>من معرّاة البذور، وتستطيع نباتات هذا القسم أن تعيش بين 1500 و2000 سنة. يضم ثلاثة أجناس فقط، لكل منها تكيّفات تركيبية غير عادية.</p>
+  <div class="card">
+    <div class="chips" id="gnChips"></div>
+    <div class="gen">
+      <div class="fig desert"><svg id="gnSvg" viewBox="0 0 340 230" role="img" aria-label="رسم للجنس المختار"></svg></div>
+      <div><h3 id="gnT"></h3><p id="gnP" style="margin:0"></p><div class="row" style="margin-top:10px"><button class="btn o" id="windW" hidden>حرّكي الريح</button></div></div>
+    </div>
+  </div>
+
+  <h2 id="ginkgo" style="margin-top:36px">قسم النباتات الجنكية Ginkgophyta</h2>
+  <p>يشمل نوعًا واحدًا فقط هو جنكو بيلوبا <i dir="ltr">Ginkgo biloba</i>. أوراقه صغيرة تشبه المروحة، وأجهزته التكاثرية الذكرية والأنثوية على <b>أشجار منفصلة</b> مثل السيكادا: الشجرة المذكرة تنتج حبوب اللقاح في مخاريط تنمو من قاعدة تجمعات الأوراق، والشجرة المؤنثة تنتج مخاريط تعطي عند إخصابها بذرة ذات غلاف لحمي ذي رائحة نتنة (الشكل 5-14).</p>
+  <div class="card">
+    <h3>نشاط: أنتِ مسؤولة تشجير شارع في المدينة</h3>
+    <p class="mut" style="margin-top:0">الجنكة تتحمّل التلوث. أي الشجرتين تختارين للرصيف؟</p>
+    <div class="pick" id="gkPick">
+      <button data-k="m"><svg viewBox="0 0 220 120" id="gkM"></svg><b>شجرة مذكرة</b></button>
+      <button data-k="f"><svg viewBox="0 0 220 120" id="gkF"></svg><b>شجرة مؤنثة</b></button>
+    </div>
+    <div class="info" id="gkInfo" aria-live="polite">اختاري شجرة.</div>
+    <details class="reveal"><summary>توقّعي: كيف تنتقل حبوب اللقاح إلى التراكيب التكاثرية الأنثوية؟</summary><p style="margin:0">بما أن الشجرتين منفصلتان، تنتقل حبوب اللقاح بوساطة <b>الرياح</b> من مخاريط الشجرة المذكرة إلى الشجرة المؤنثة.</p></details>
+  </div>
+</div></section>
+
+<style>
+.snow{background:linear-gradient(180deg,light-dark(#e6eef6,#14202c),light-dark(#f7fafc,#1a2834));border-radius:16px}
+input[type=range]{width:100%;height:44px;accent-color:var(--g)}
+.cones{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.cones .card{text-align:center;padding:12px}.cones svg{width:100%;max-width:140px;height:auto;margin:auto;display:block}.cones b{font-family:"Readex Pro";color:var(--g2);display:block}
+.season{background:light-dark(#f0f5ea,#142014);border-radius:16px}
+.key{display:grid;gap:10px}
+.leafq{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:center}
+.leafq svg{width:96px;height:96px;background:var(--gl);border-radius:14px}
+.leafq .fb{grid-column:1/-1;margin:0;font-size:15px}.leafq.ok{border-color:var(--ok)}.leafq.bad{border-color:var(--no)}
+</style>
+<section class="band" id="conifer"><div class="wrap">
+  <h2>قسم النباتات المخروطية Coniferophyta</h2>
+  <p>تتباين المخروطيات من شجيرات طولها بضعة سنتيمترات إلى أشجار باسقة يزيد طولها على 50 m، ومنها الصنوبر والسرو والتنوب والخشب الأحمر والعرعر. وهي <b>أهم معرّاة البذور اقتصاديًّا</b>: مصدر للأخشاب ولبّ الورق والمواد الراتنجية مثل زيت التربنتين.</p>
+  <div class="two">
+    <div class="card">
+      <h3>مخروطان على الشجرة نفسها</h3>
+      <div class="fig"><svg id="pineSvg" viewBox="0 0 340 280" role="img" aria-label="شجرة صنوبر عليها مخاريط ذكرية صغيرة ومخاريط أنثوية كبيرة"></svg></div>
+      <div class="chips" id="pineParts"></div>
+      <div class="info" id="pineInfo" aria-live="polite">لمعظم المخروطيات مخاريط مذكرة ومؤنثة على أغصان مختلفة من الشجرة نفسها. اضغطي على مخروط.</div>
+    </div>
+    <div class="card">
+      <h3>تجربة: الثلج على الأغصان</h3>
+      <p class="mut" style="margin-top:0">معظم المخروطيات أغصانها متدلّية، والعديد منها ينمو في مناخ كثير الثلوج. زيدي الثلج وقارني.</p>
+      <div class="fig snow"><svg id="snowSvg" viewBox="0 0 340 200" role="img" aria-label="غصن أفقي وغصن متدلٍّ يتراكم عليهما الثلج"></svg></div>
+      <label for="snowR">كمية الثلج: <b id="snowV">٠٪</b></label>
+      <input type="range" id="snowR" min="0" max="100" value="0">
+      <p class="status" id="snowTxt" aria-live="polite"></p>
+      <p class="note" style="margin:0">نموذج توضيحي مبسّط.</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:22px">المخاريط الأنثوية: خشبية أم لحمية أم عنبية؟ (الشكل 5-15)</h3>
+  <div class="cones" id="cones"></div>
+
+  <div class="card" style="margin-top:16px">
+    <h3>دائمة الخضرة أم متساقطة الأوراق؟</h3>
+    <p class="mut" style="margin-top:0">اختاري فصلًا وراقبي الشجرتين.</p>
+    <div class="chips" id="seasonChips"></div>
+    <div class="fig season"><svg id="seasonSvg" viewBox="0 0 640 220" role="img" aria-label="صنوبر دائم الخضرة ولاركس متساقط الأوراق في الفصل المختار"></svg></div>
+    <p id="seasonTxt" style="margin-bottom:0"></p>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h3>استقصاء 5-1: ما أوجه الاختلاف والتشابه بين أوراق المخروطيات؟</h3>
+    <p class="mut" style="margin-top:0">صفي كل ورقة بخاصية مهمة، فهذه الخصائص تساعد على تعرّف المخروطيات. (عينات افتراضية بدل العينات التي يحددها المعلم.)</p>
+    <div class="key" id="leafKey"></div>
+    <p class="status" id="leafScore"></p>
+    <details class="reveal"><summary>التحليل: كيف تبنين نظامًا تصنيفيًّا؟</summary><p style="margin:0">ابدئي بخاصية تقسم العينات قسمين واضحين (إبرية أم حرشفية؟)، ثم أضيفي خاصية لكل قسم (منفردة أم في حزم؟ تبقى أم تسقط في الخريف؟). يكون النظام فعّالًا عندما تصل كل عينة إلى اسم واحد فقط، ويستطيع غيرك اتباعه والوصول إلى النتيجة نفسها.</p></details>
+  </div>
+  <p class="note" style="margin-top:12px">تكيّف آخر: طبقة شمعية خارجية من <b>الكيوتين</b> تغطي أوراق المخروطيات الإبرية أو الحرشفية وتقلّل فقد الماء.</p>
+</div></section>
+
+<style>
+.coty{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.coty .card{text-align:center}.coty svg{max-width:220px;margin:auto}
+.yrs{background:light-dark(#f4f6ec,#141d14);border-radius:16px}
+.sorts{display:grid;gap:10px}
+.sort{display:grid;gap:8px;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+@media(max-width:640px){.sort{grid-template-columns:1fr}}
+.sort .opts{display:flex;gap:6px;flex-wrap:wrap}.sort.ok{border-color:var(--ok)}.sort.bad{border-color:var(--no)}.sort .fb{grid-column:1/-1;font-size:15px;margin:0}
+.big{font:700 clamp(40px,8vw,64px)/1 "Readex Pro";color:#c2477a}
+</style>
+<section class="band alt" id="antho"><div class="wrap">
+  <h2>قسم النباتات الزهرية Anthophyta</h2>
+  <div class="two">
+    <div>
+      <p>النباتات الزهرية أوسع النباتات انتشارًا بسبب تكيّفاتها التي وهبها الله لها لتنمو في البيئات اليابسة والمائية، وتسمى أيضًا <b>مغطّاة البذور</b>.</p>
+      <p><span class="big">٧٥٪</span><br>تقريبًا من المملكة النباتية اليوم نباتات زهرية.</p>
+    </div>
+    <div>
+      <p style="margin-top:0">صنّفها العلماء تقليديًّا بعدد الفلقات في بذورها:</p>
+      <div class="coty">
+        <div class="card"><svg id="mono" viewBox="0 0 160 120" aria-label="بذرة بفلقة واحدة" role="img"></svg><b>ذات الفلقة الواحدة</b><br><span class="mut">فلقة واحدة</span></div>
+        <div class="card"><svg id="di" viewBox="0 0 160 120" aria-label="بذرة بفلقتين" role="img"></svg><b>ذات الفلقتين</b><br><span class="mut">فلقتان</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" id="cycles" style="margin-top:16px">
+    <h3>دورات الحياة: تابعي ثلاثة نباتات على مدى ثلاث سنوات</h3>
+    <p class="mut" style="margin-top:0">حرّكي المؤشر عبر الفصول. يتم التحكم في دورة الحياة وراثيًّا، لكنها تتأثر بظروف البيئة.</p>
+    <div class="fig yrs"><svg id="lifeSvg" viewBox="0 0 660 250" role="img" aria-label="ثلاثة نباتات سنوي وثنائي الحول ومعمر في الفصل المختار"></svg></div>
+    <label for="lifeR">الزمن: <b id="lifeV"></b></label>
+    <input type="range" id="lifeR" min="0" max="11" value="0">
+    <div class="two" id="lifeNotes" style="gap:8px"></div>
+  </div>
+
+  <h3 style="margin-top:22px">نشاط: سنوي أم ثنائي الحول أم معمّر؟</h3>
+  <div class="sorts" id="lifeSort"></div>
+  <p class="status" id="lifeScore"></p>
+
+  <h3 style="margin-top:22px">نشاط: معرّاة البذور أم مغطّاة البذور أم كلاهما؟</h3>
+  <div class="sorts" id="gaSort"></div>
+  <p class="status" id="gaScore"></p>
+</div></section>
+
+<footer class="band" style="padding-top:0"><div class="wrap note">مصدر المحتوى: كتاب الأحياء، الدرس 5-3 «النباتات الوعائية البذرية» (الصفحات 133–139). الرسوم تخطيطية وليست بمقياس حقيقي.</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const T=(x,y,t,o='')=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="14" fill="currentColor" ${o}>${t}</text>`;
+const LB=(x,y,t)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="16" font-weight="600" fill="#fff" stroke="#1b2418" stroke-width="4" paint-order="stroke">${t}</text>`;
+
+/* ---------- drawing helpers ---------- */
+function pine(x,y,h,col='#2f6b3a',trunk='#6b4a2a'){
+  let s=`<path d="M${x} ${y} V${y-h*.25}" stroke="${trunk}" stroke-width="${h*.06}" />`;
+  for(let i=0;i<4;i++){const w=h*(.42-i*.08),top=y-h*(.2+i*.2)-h*.22,bot=y-h*(.2+i*.2);s+=`<path d="M${x} ${top} L${x+w} ${bot} L${x-w} ${bot}Z" fill="${col}"/>`;}
+  return s;
+}
+function cycad(x,y,h,cone){
+  let s=`<rect x="${x-10}" y="${y-h*.45}" width="20" height="${h*.45}" rx="6" fill="#8a6a3e"/>`;
+  for(let k=0;k<6;k++)s+=`<path d="M${x-10} ${y-h*.42+k*h*.07} h20" stroke="#6b4f2b" stroke-width="2"/>`;
+  [-70,-40,-15,15,40,70].forEach(a=>{const r=(a-90)*Math.PI/180,L=h*.6,ex=x+Math.cos(r)*L,ey=y-h*.45+Math.sin(r)*L*.7+L*.25;
+    s+=`<path d="M${x} ${y-h*.45} Q${x+Math.cos(r)*L*.5} ${y-h*.45+Math.sin(r)*L*.6} ${ex} ${ey}" stroke="#2f6b3a" stroke-width="3" fill="none"/>`;
+    for(let t=.2;t<1;t+=.1){const px=x+(ex-x)*t,py=y-h*.45+(ey-y+h*.45)*t-Math.sin(t*Math.PI)*L*.18;s+=`<path d="M${px} ${py} l${-6} ${-9} M${px} ${py} l${6} ${-9}" stroke="#3f8a45" stroke-width="2.5" stroke-linecap="round"/>`;}});
+  if(cone==='m')s+=`<g id="mCone"><ellipse cx="${x}" cy="${y-h*.45-18}" rx="11" ry="26" fill="#c9a04a"/>${[0,1,2,3,4].map(i=>`<path d="M${x-10} ${y-h*.45-34+i*8} q10 5 20 0" stroke="#8a6d2a" fill="none" stroke-width="1.5"/>`).join('')}</g>`;
+  if(cone==='f')s+=`<ellipse cx="${x}" cy="${y-h*.45-10}" rx="24" ry="22" fill="#b98a4a"/>${[0,1,2].map(i=>`<path d="M${x-22} ${y-h*.45-22+i*10} q22 8 44 0" stroke="#7a5a2a" fill="none" stroke-width="2"/>`).join('')}`;
+  return s;
+}
+function gleaf(x,y,s=1,rot=0,col='#e4c23a'){return `<path transform="translate(${x} ${y}) rotate(${rot}) scale(${s})" d="M0 0 L-14 -20 Q0 -28 14 -20Z M0 0 V8" fill="${col}" stroke="#6b5a20" stroke-width="1"/>`;}
+function flower(x,y,h,col='#c2477a'){
+  let s=`<path d="M${x} ${y} V${y-h}" stroke="#3f8a45" stroke-width="4"/><path d="M${x} ${y-h*.4} q-22 -8 -30 4 q16 6 30 -4z M${x} ${y-h*.6} q22 -8 30 4 q-16 6 -30 -4z" fill="#4f9a45"/>`;
+  for(let i=0;i<6;i++){const a=i*60*Math.PI/180;s+=`<ellipse cx="${x+Math.cos(a)*11}" cy="${y-h+Math.sin(a)*11}" rx="9" ry="6" transform="rotate(${i*60} ${x+Math.cos(a)*11} ${y-h+Math.sin(a)*11})" fill="${col}"/>`;}
+  return s+`<circle cx="${x}" cy="${y-h}" r="6" fill="#f0c03a"/>`;
+}
+
+/* ---------- hero ---------- */
+{
+  let s=`<defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5c37"/><stop offset="1" stop-color="#5b3b22"/></linearGradient><radialGradient id="sun" cx=".85" cy=".1" r=".6"><stop offset="0" stop-color="#fff3c0" stop-opacity=".7"/><stop offset="1" stop-color="#fff3c0" stop-opacity="0"/></radialGradient></defs>
+  <rect width="900" height="330" fill="url(#sun)"/><path d="M0 272 Q220 252 450 270 T900 264 V330 H0Z" fill="url(#hg)"/>`;
+  s+=cycad(130,272,190,'m');
+  s+=pine(360,272,250)+pine(430,272,190,'#3b7a45');
+  s+=`<path d="M620 272 V140" stroke="#7a5a3a" stroke-width="10"/><path d="M620 190 l-40 -30 M620 170 l38 -34 M620 150 l-26 -30" stroke="#7a5a3a" stroke-width="5"/>`;
+  [[580,160],[600,140],[640,132],[660,150],[590,120],[630,108],[612,96],[650,118],[570,140],[670,170]].forEach(([a,b],i)=>s+=gleaf(a,b,1.1,i*31-60,i%2?'#e4c23a':'#7cb342'));
+  s+=flower(780,272,110)+flower(820,272,80,'#e06f3a')+flower(750,272,70,'#8a4fbf');
+  s+=LB(130,305,'سيكادا')+LB(395,305,'مخروطيات')+LB(620,305,'جنكة')+LB(790,305,'نباتات زهرية');
+  $('#heroSvg').innerHTML=s;
+}
+
+/* ---------- vocab ---------- */
+const VOC=[['الفلقة','cotyledon','تركيب في البذرة يخزّن الغذاء أو يساعد النبات البوغي الصغير على امتصاص الغذاء.'],
+ ['المخروط','cone','تركيب يحمل التراكيب التكاثرية الذكرية أو الأنثوية في معرّاة البذور، مثل السيكادا والصنوبر.'],
+ ['السنوي','annual','نبات يكمل دورة حياته (ينمو من بذرة، ويكبر، وينتج بذورًا، ثم يموت) في فصل نمو واحد أو أقل.'],
+ ['ثنائي الحول','biennial','نبات تمتد دورة حياته عامين: أوراق وجذور قوية في السنة الأولى، وسيقان وأزهار وبذور في الثانية.'],
+ ['المعمّر','perennial','نبات يعيش سنوات عديدة، وينتج عادة أزهارًا وبذورًا كل عام.'],
+ ['التكيّف (مراجعة)','adaptation','صفة موروثة تنتج عن استجابة المخلوق الحي لعامل بيئي ما.',1]];
+$('#flips').innerHTML=VOC.map(v=>`<button class="flip${v[3]?' rev':''}" aria-pressed="false"><span class="in"><span class="f"><strong>${v[0]}</strong><i>${v[1]}</i><span class="mut" style="font-size:13px">اضغطي للقلب</span></span><span class="b">${v[2]}</span></span></button>`).join('');
+$$('.flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+
+/* ---------- KWL ---------- */
+['k1','k2','k3'].forEach(id=>{const t=$('#'+id);try{t.value=localStorage.getItem('vsp-'+id)||''}catch(e){}t.oninput=()=>{try{localStorage.setItem('vsp-'+id,t.value)}catch(e){}}});
+
+/* ---------- seed parts ---------- */
+{
+  const s=`<g class="hl" data-p="coat"><ellipse cx="170" cy="120" rx="140" ry="95" fill="#a8763e"/><ellipse cx="170" cy="120" rx="128" ry="84" fill="#f3e3bf"/></g>
+  <g class="hl" data-p="coty"><path d="M60 120 C70 50 150 44 176 104 C150 112 110 124 60 120Z" fill="#e8cf86" stroke="#b5953f" stroke-width="2"/><path d="M60 124 C70 196 150 198 176 136 C150 128 110 122 60 124Z" fill="#e2c574" stroke="#b5953f" stroke-width="2"/></g>
+  <g class="hl" data-p="emb"><path d="M176 112 C210 104 240 112 262 120 C240 128 210 136 176 128Z" fill="#9ccc65" stroke="#5f8f2a" stroke-width="2"/><path d="M262 120 q16 -2 22 6" stroke="#5f8f2a" stroke-width="4" fill="none"/></g>`;
+  $('#seedSvg').innerHTML=s;
+  const P={coat:['نسيج واقٍ','يحيط بالطور البوغي الصغير ويحميه إلى أن تصبح الظروف البيئية ملائمة للنمو، كما يحمي المغلّفُ الرسالة.'],
+   emb:['طور بوغي صغير','النبات الجديد داخل البذرة؛ فالبذرة تحتوي عادة على طور بوغي صغير.'],
+   coty:['الفلقة','تخزّن الغذاء أو تساعد النبات البوغي الصغير على امتصاصه. للبذرة فلقة واحدة أو أكثر (في الرسم فلقتان).']};
+  $('#seedParts').innerHTML=Object.entries(P).map(([k,v])=>`<button class="chip" aria-pressed="false" data-k="${k}">${v[0]}</button>`).join('');
+  $$('#seedParts .chip').forEach(c=>c.onclick=()=>{$$('#seedParts .chip').forEach(x=>x.setAttribute('aria-pressed',x===c));const sv=$('#seedSvg');sv.classList.add('dim');sv.querySelectorAll('.hl').forEach(g=>g.classList.toggle('on',g.dataset.p===c.dataset.k));$('#seedInfo').innerHTML=`<b>${P[c.dataset.k][0]}:</b> ${P[c.dataset.k][1]}`;});
+  $('#domSvg').innerHTML=pine(110,112,100)+T(110,12,'')+`<text x="110" y="118" text-anchor="middle" font-size="0"></text>`+
+    `<rect x="210" y="20" width="410" height="84" rx="14" fill="none" stroke="currentColor" opacity=".2"/>`+
+    T(330,48,'الطور البوغي (السائد): الشجرة كلها')+T(330,78,'← ينتج أبواغًا بانقسام منصّف')+
+    `<circle cx="500" cy="64" r="5" fill="#d9a92b"/><circle cx="512" cy="70" r="5" fill="#d9a92b"/>`+T(510,96,'حبوب لقاح','font-size="12"')+
+    `<ellipse cx="580" cy="64" rx="9" ry="7" fill="#8a4fbf"/>`+T(580,96,'بويضة','font-size="12"');
+}
+
+/* ---------- dispersal matching ---------- */
+{
+  const OPT=['الرياح','الحيوانات','الماء','القذف'];
+  const icon={
+    cock:`<ellipse cx="36" cy="38" rx="20" ry="12" fill="#8a6a3e"/>${[...Array(14)].map((_,i)=>{const a=i/14*Math.PI*2;return `<path d="M${36+Math.cos(a)*18} ${38+Math.sin(a)*10} l${Math.cos(a)*8} ${Math.sin(a)*8} l${-Math.sin(a)*3} ${Math.cos(a)*3}" stroke="#5b3b22" stroke-width="1.6" fill="none"/>`}).join('')}`,
+    witch:`<path d="M20 50 q16 -30 32 0z" fill="#8a6a3e"/><circle cx="30" cy="38" r="4" fill="#3b2a18"/><circle cx="42" cy="38" r="4" fill="#3b2a18"/><path d="M36 30 q10 -18 26 -20 M36 30 q-10 -18 -26 -20" stroke="#b7791f" stroke-width="2" stroke-dasharray="3 3" fill="none"/>`,
+    pine:`<ellipse cx="28" cy="46" rx="7" ry="5" fill="#6b4a2a"/><path d="M33 44 C46 30 62 28 64 36 C58 44 44 48 33 48Z" fill="#c9a77a" stroke="#8a6d3b"/>`,
+    coco:`<path d="M4 54 q8 -5 16 0 t16 0 t16 0 t16 0 V72 H4Z" fill="#3b8fd6" opacity=".6"/><ellipse cx="36" cy="44" rx="18" ry="15" fill="#7a5232"/><circle cx="30" cy="40" r="2" fill="#3b2a18"/><circle cx="38" cy="38" r="2" fill="#3b2a18"/>`,
+    milk:`<ellipse cx="36" cy="58" rx="4" ry="7" fill="#7a5232"/><path d="M36 51 V30" stroke="#a99f93"/>${[...Array(9)].map((_,i)=>{const a=(-160+i*17.5)*Math.PI/180;return `<path d="M36 30 l${Math.cos(a)*24} ${Math.sin(a)*20}" stroke="#bdb6aa" stroke-width="1.3"/>`}).join('')}`};
+  const M=[['cock','الكوكل الشائك Cocklebur','له خطاطيف تتعلّق بفراء الحيوانات أو ملابس الإنسان.',1],
+    ['witch','بندق الساحرة Witch hazel','يقذف بذرتيه أكثر من 12 m بعيدًا عن النبات الأم.',3],
+    ['pine','بذور الصنوبر','لها تراكيب تشبه الأجنحة تمكّنها من الانتقال.',0],
+    ['coco','ثمرة جوز الهند','تطفو مع البذرة داخلها لمسافات كبيرة مع تيارات المحيط.',2],
+    ['milk','حشائش الحليب Milkweed','تراكيب تشبه المظلة تساعد على انتشار بذورها.',0]];
+  let right=0,done=0;
+  $('#match').innerHTML=M.map((m,i)=>`<div class="card m" data-i="${i}"><svg viewBox="0 0 72 72" aria-hidden="true">${icon[m[0]]}</svg><div><b>${m[1]}</b><div class="opts">${OPT.map((o,j)=>`<button class="chip" data-j="${j}">${o}</button>`).join('')}</div></div><p class="fb" hidden></p></div>`).join('');
+  $$('.m').forEach(card=>{const m=M[card.dataset.i];card.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(card.dataset.done)return;card.dataset.done=1;done++;const ok=+b.dataset.j===m[3];if(ok)right++;
+    b.classList.add(ok?'right':'wrong');if(!ok)card.querySelector(`[data-j="${m[3]}"]`).classList.add('right');card.classList.add(ok?'ok':'bad');const fb=card.querySelector('.fb');fb.hidden=false;fb.textContent=(ok?'صحيح: ':`الإجابة: ${OPT[m[3]]}. `)+m[2];
+    if(done===M.length)$('#matchScore').textContent=`أصبتِ في ${AR(right)} من ${AR(M.length)}.`;});});
+}
+/* spread sim */
+{
+  const svg=$('#spreadSvg');const P0={x:320,y:170};
+  function rnd(seed){return()=>{seed=(seed*9301+49297)%233280;return seed/233280}}
+  function draw(spread){
+    const r=rnd(spread?7:3),pts=[];
+    for(let i=0;i<24;i++){let a=r()*Math.PI*2,d=spread?60+r()*240:18+r()*60;pts.push({x:P0.x+Math.cos(a)*d*1.6,y:Math.min(212,Math.max(150,P0.y+Math.sin(a)*d*.18+12))});}
+    pts.forEach(p=>{p.x=Math.max(14,Math.min(626,p.x))});
+    pts.forEach((p,i)=>{p.bad=Math.abs(p.x-P0.x)<70||pts.some((q,j)=>j!==i&&Math.hypot(q.x-p.x,(q.y-p.y)*3)<26)});
+    let s=`<rect y="160" width="640" height="70" fill="#7a5232" opacity=".45"/>`+pine(P0.x,170,150);
+    s+=`<ellipse cx="${P0.x}" cy="176" rx="80" ry="10" fill="#000" opacity=".15"/>`;
+    pts.forEach((p,i)=>{const c=p.bad?'#9c9a7a':'#4fbf6a';s+=`<g opacity="0" style="transition:opacity .4s ${RM?0:i*40}ms" class="sd"><path d="M${p.x} ${p.y} v-12" stroke="${c}" stroke-width="2"/><path d="M${p.x} ${p.y-10} q-8 -6 -10 0 q6 4 10 0z M${p.x} ${p.y-12} q8 -6 10 0 q-6 4 -10 0z" fill="${c}"/></g>`});
+    svg.innerHTML=s;requestAnimationFrame(()=>svg.querySelectorAll('.sd').forEach(g=>g.setAttribute('opacity','1')));
+    const ok=pts.filter(p=>!p.bad).length;
+    $('#spreadTxt').innerHTML=spread?`مع الانتشار: <b>${AR(ok)}</b> من ٢٤ بادرة تجد مكانًا دون تزاحم. الانتشار يمنع التنافس بين النباتات الجديدة وآبائها، وبين الأبناء أنفسها.`:`دون انتشار: <b>${AR(ok)}</b> فقط من ٢٤ بادرة بعيدة عن التزاحم؛ الباقي يتنافس مع الشجرة الأم ومع بعضه على الضوء والماء.`;
+    $('#noSpread').setAttribute('aria-pressed',!spread);$('#yesSpread').setAttribute('aria-pressed',spread);
+  }
+  $('#noSpread').onclick=()=>draw(false);$('#yesSpread').onclick=()=>draw(true);draw(false);
+}
+
+/* ---------- cladogram ---------- */
+{
+  const G=['طحالب خضراء','لاوعائية','وعائية لابذرية','معرّاة البذور','مغطّاة البذور'];
+  const TR=['حماية الجنين','نسيج وعائي','بذور','أزهار'];const TRx=['مخاريط'];
+  const TX=['أقرب أقارب النباتات، ولا تحمي الجنين.','تحمي الجنين لكنها بلا نسيج وعائي.','لها نسيج وعائي وتحمي الجنين، لكنها لا تكوّن بذورًا.','لها نسيج وعائي وبذور، وتحمل تراكيبها التكاثرية في مخاريط، لكن بلا أزهار.','لها نسيج وعائي وبذور وأزهار، وتكون بذورها جزءًا من الثمرة.'];
+  let sel=3;
+  const tips=G.map((g,i)=>({x:600-i*130+20,y:40}));
+  function draw(){
+    let s='';const base={x:600,y:270};
+    // spine from bottom-right to top-left
+    const sp=i=>({x:600-(i)*110,y:270-i*45});
+    s+=`<path d="M${sp(0).x} ${sp(0).y} L${sp(4).x-20} ${sp(4).y-20}" stroke="currentColor" stroke-width="3" opacity=".5"/>`;
+    G.forEach((g,i)=>{const a=sp(i),tip={x:a.x+ (i===4?-20:60),y:a.y-(i===4?20:120)};const on=i===sel;
+      const tx=i===4?a.x-40:a.x+60,ty=i===4?a.y-40:Math.max(30,a.y-130);
+      s+=`<path d="M${a.x} ${a.y} L${tx} ${ty}" stroke="${on?'var(--g)':'currentColor'}" stroke-width="${on?5:2.5}" opacity="${on?1:.55}"/>`;
+      s+=`<text x="${tx}" y="${ty-8}" text-anchor="middle" font-size="15" font-weight="${on?700:400}" fill="${on?'var(--g)':'currentColor'}">${g}</text>`;});
+    // trait markers between branches
+    TR.forEach((t,i)=>{const a=sp(i),b=sp(i+1),m={x:(a.x+b.x)/2,y:(a.y+b.y)/2};const has=sel>i;
+      s+=`<rect x="${m.x-6}" y="${m.y-14}" width="12" height="28" rx="3" fill="${has?'var(--acc)':'var(--line)'}" transform="rotate(25 ${m.x} ${m.y})"/>`;
+      s+=`<text x="${m.x+14}" y="${m.y+24}" text-anchor="end" font-size="13" fill="currentColor" opacity="${has?1:.5}">${t}</text>`;});
+    // cones marker on gymno branch
+    const g3=sp(3);s+=`<circle cx="${g3.x+30}" cy="${g3.y-65}" r="7" fill="${sel===3?'#8a6a3e':'var(--line)'}"/><text x="${g3.x+44}" y="${g3.y-60}" font-size="13" text-anchor="start" fill="currentColor" opacity="${sel===3?1:.5}">مخاريط</text>`;
+    $('#cladSvg').innerHTML=s;$('#cladTxt').textContent=TX[sel];
+    $('#cladChips').innerHTML=G.map((g,i)=>`<button class="chip" aria-pressed="${i===sel}" data-i="${i}">${g}</button>`).join('');
+    $$('#cladChips .chip').forEach(c=>c.onclick=()=>{sel=+c.dataset.i;draw()});
+  }
+  draw();
+}
+
+/* ---------- cycad pollen ---------- */
+{
+  const svg=$('#cycSvg');
+  const base=`<rect y="250" width="640" height="30" fill="#7a5232" opacity=".45"/>`+cycad(470,252,200,'m')+cycad(170,252,200,'f')+T(470,276,'نبات مذكر','fill="#fff"')+T(170,276,'نبات مؤنث','fill="#fff"')+`<g id="pl"></g>`;
+  svg.innerHTML=base;let busy=false;
+  $('#pollenBtn').onclick=()=>{if(busy)return;busy=true;const g=$('#pl');g.innerHTML='';const N=40,ps=[];
+    for(let i=0;i<N;i++){const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('r','3');c.setAttribute('fill','#e4b93a');g.append(c);ps.push({c,t:0,sp:.006+Math.random()*.006,dy:(Math.random()-.5)*80,ph:Math.random()*6})}
+    let n=0;const tick=()=>{let live=0;ps.forEach(p=>{if(p.t>=1)return;p.t=RM?1:Math.min(1,p.t+p.sp);live++;
+      const x=470-(470-190)*p.t*(0.6+Math.abs(Math.sin(p.ph))*.5),y=95+p.dy*p.t+Math.sin(p.t*7+p.ph)*12;p.c.setAttribute('cx',x.toFixed(1));p.c.setAttribute('cy',y.toFixed(1));if(p.t>=1){p.c.setAttribute('opacity','.4');if(Math.abs(x-170)<45&&Math.abs(y-145)<70)n++;}});
+      if(live)requestAnimationFrame(tick);else{busy=false;$('#pollenTxt').innerHTML=`وصلت ${AR(n||3)} حبة لقاح تقريبًا إلى منطقة المخروط الأنثوي، والباقي تبعثر. لأن المخروطين على نباتين منفصلين، يُنتج المخروط الذكري <b>غيمة</b> كبيرة من حبوب اللقاح.`}};
+    requestAnimationFrame(tick);};
+}
+
+/* ---------- gnetophyta ---------- */
+{
+  const ground=`<rect y="196" width="340" height="34" fill="#d9b77a"/>`;
+  const G=[['إفيدرا Ephedra','يحتوي على مادة الإفيدرين، وهو مركب يوجد طبيعيًّا فيه، وقد يكون في دواء تناولتِه للرشح أو الحساسية.',()=>ground+[...Array(11)].map((_,i)=>`<path d="M170 198 q${(i-5)*6} -60 ${(i-5)*16} -${100+(i%3)*20}" stroke="#5f8f2a" stroke-width="3" fill="none"/>`).join('')+[...Array(6)].map((_,i)=>`<circle cx="${110+i*24}" cy="${100+(i%2)*14}" r="5" fill="#d9661f"/>`).join('')],
+   ['جنتم Gnetum','نحو 30 نوعًا من أشجار استوائية ونباتات متسلقة تشبه سيقان العنب.',()=>`<rect y="196" width="340" height="34" fill="#6b4a2a" opacity=".6"/><rect x="60" y="20" width="26" height="180" fill="#7a5a3a"/><path d="M190 200 C150 160 230 140 190 100 C150 70 210 40 180 14" stroke="#4f8a3a" stroke-width="5" fill="none"/>`+[[178,150],[200,110],[176,70],[196,36]].map(([x,y],i)=>`<ellipse cx="${x+(i%2?18:-18)}" cy="${y}" rx="18" ry="8" fill="#3f8a45" transform="rotate(${i%2?-20:20} ${x} ${y})"/>`).join('')],
+   ['ولويتشيا Welwitschia','له نوع واحد مظهره غريب تمامًا، ويوجد خصوصًا في صحاري جنوب غرب إفريقيا. له جذور خازنة كبيرة و<b>ورقتان فقط</b> تستمران في النمو وقد يزيد طولهما على 6 m، ويحصل على الرطوبة من الضباب أو الندى أو المطر بوساطة أوراقه.',null]];
+  let gi=2,split=0;
+  const wel=()=>{let s=ground+`<ellipse cx="170" cy="196" rx="36" ry="14" fill="#6b4a2a"/>`;
+    const strips=split?5:1;for(const d of[-1,1])for(let k=0;k<strips;k++){const off=(k-(strips-1)/2)*7,w=strips===1?20:5;
+      s+=`<path d="M${170+d*30} ${192+off*.3} C${170+d*90} ${182+off} ${170+d*130} ${200+off} ${170+d*155} ${206+off*1.2}" stroke="#4f7a2a" stroke-width="${w}" stroke-linecap="round" fill="none"/>`;}
+    s+=`<path d="M170 208 v20" stroke="#6b4a2a" stroke-width="12"/>`;return s;};
+  const draw=()=>{$('#gnChips').innerHTML=G.map((g,i)=>`<button class="chip" aria-pressed="${i===gi}" data-i="${i}">${g[0]}</button>`).join('');
+    $$('#gnChips .chip').forEach(c=>c.onclick=()=>{gi=+c.dataset.i;split=0;draw()});
+    $('#gnT').textContent=G[gi][0];$('#gnP').innerHTML=G[gi][1]+(gi===2&&split?'<br><b>ماذا حدث؟</b> حرّكت الريح الورقتين فتشقّقتا عدة مرات، فبدتا كأنهما أوراق عديدة (الشكل 5-13).':'');
+    $('#gnSvg').innerHTML=gi===2?wel():G[gi][2]();$('#windW').hidden=gi!==2;$('#windW').textContent=split?'أعيدي الورقتين':'حرّكي الريح';};
+  $('#windW').onclick=()=>{split=split?0:1;draw()};draw();
+}
+/* ginkgo pick */
+{
+  const tree=f=>{let s=`<rect y="104" width="220" height="16" fill="#9a9a9a" opacity=".5"/><path d="M110 108 V40" stroke="#7a5a3a" stroke-width="8"/>`;
+    for(let i=0;i<14;i++)s+=gleaf(60+(i*37)%100+(i%3)*6,30+(i*13)%40,.9,i*27-60,'#7cb342');
+    if(f)for(let i=0;i<7;i++)s+=`<circle cx="${30+i*26}" cy="${104-(i%2)*4}" r="6" fill="#e0b84a" stroke="#9a7a20"/>`;else s+=`<g fill="#d9c25a">${[0,1,2].map(i=>`<rect x="${78+i*26}" y="${44+i*6}" width="5" height="14" rx="2"/>`).join('')}</g>`;return s};
+  $('#gkM').innerHTML=tree(false);$('#gkF').innerHTML=tree(true);
+  const msg={m:'<b>اختيار موفّق.</b> الشجرة المذكرة مفضّلة عادة في المدن لأنها لا تعطي المخاريط اللحمية النتنة الرائحة، والجنكة عمومًا تتحمل التلوث.',f:'<b>فكّري مرة أخرى.</b> الشجرة المؤنثة تُسقط على الرصيف بذورًا ذات غلاف لحمي نتن الرائحة؛ لذلك تُفضَّل الشجرة المذكرة عادة.'};
+  $$('#gkPick button').forEach(b=>b.onclick=()=>{$$('#gkPick button').forEach(x=>x.classList.toggle('sel',x===b));$('#gkInfo').innerHTML=msg[b.dataset.k]});
+}
+
+/* ---------- conifer parts ---------- */
+{
+  let s=`<rect y="262" width="340" height="18" fill="#7a5232" opacity=".45"/>`+pine(170,264,250);
+  s+=`<g class="hl" data-p="m">${[[120,150],[230,170],[150,96]].map(([x,y])=>`<g>${[0,1,2].map(k=>`<ellipse cx="${x+k*7}" cy="${y}" rx="3" ry="7" fill="#e4b93a"/>`).join('')}</g>`).join('')}</g>`;
+  s+=`<g class="hl" data-p="f">${[[90,200],[250,210],[200,120]].map(([x,y])=>`<g transform="translate(${x} ${y})"><ellipse rx="11" ry="20" fill="#8a5c2e"/>${[0,1,2,3,4].map(k=>`<path d="M-10 ${-14+k*7} q10 5 20 0" stroke="#5b3b1a" fill="none"/>`).join('')}</g>`).join('')}</g>`;
+  s+=`<g class="hl" data-p="p"><circle cx="292" cy="62" r="36" fill="var(--card)" stroke="var(--g)" stroke-width="2"/><ellipse cx="292" cy="64" rx="16" ry="12" fill="#e4b93a"/><circle cx="270" cy="62" r="9" fill="#f3d98a" stroke="#b7791f"/><circle cx="314" cy="62" r="9" fill="#f3d98a" stroke="#b7791f"/><circle cx="288" cy="62" r="3" fill="#7a4a10"/><circle cx="297" cy="66" r="3" fill="#7a4a10"/><text x="292" y="114" text-anchor="middle" font-size="12" fill="currentColor">حبة لقاح مكبّرة</text></g>`;
+  $('#pineSvg').innerHTML=s;
+  const P={m:['المخاريط الذكرية','صغيرة، تتكوّن من حراشف تكاثرية تحتوي مئات من محافظ الأبواغ، تنقسم فيها الخلايا انقسامًا منصّفًا لتكوّن أبواغًا صغيرة.'],
+   f:['المخاريط الأنثوية','كبيرة، تبقى على النبات إلى أن تنضج البذور. وخصائصها تساعد على تحديد نوع المخروطي.'],
+   p:['حبوب اللقاح','هي الطور المشيجي الذكري، تتألف من أربع خلايا تنمو من البوغ الصغير، وتنتشر بوساطة الرياح.']};
+  $('#pineParts').innerHTML=Object.entries(P).map(([k,v])=>`<button class="chip" aria-pressed="false" data-k="${k}">${v[0]}</button>`).join('');
+  $$('#pineParts .chip').forEach(c=>c.onclick=()=>{$$('#pineParts .chip').forEach(x=>x.setAttribute('aria-pressed',x===c));const sv=$('#pineSvg');sv.classList.add('dim');sv.querySelectorAll('.hl').forEach(g=>g.classList.toggle('on',g.dataset.p===c.dataset.k));$('#pineInfo').innerHTML=`<b>${P[c.dataset.k][0]}:</b> ${P[c.dataset.k][1]}`;});
+}
+/* snow */
+{
+  const draw=v=>{const t=v/100,broke=v>=85;
+    const bendH=Math.min(40,t*46);
+    let s=`<path d="M20 20 V190" stroke="#6b4a2a" stroke-width="10"/>`;
+    // horizontal branch
+    if(!broke){s+=`<path d="M24 60 Q90 ${60+bendH*.5} 150 ${60+bendH}" stroke="#6b4a2a" stroke-width="6" fill="none"/>`;
+      for(let x=34;x<150;x+=10){const y=60+bendH*((x-24)/126)**2;s+=`<path d="M${x} ${y} l-4 8 M${x} ${y} l4 8" stroke="#2f6b3a" stroke-width="2"/>`;}
+      s+=`<path d="M28 ${56} Q90 ${56+bendH*.5-t*14} 150 ${56+bendH-t*12} L150 ${58+bendH} Q90 ${58+bendH*.5} 28 58Z" fill="#fff" stroke="#cfd8e0"/>`;}
+    else{s+=`<path d="M24 60 L60 66" stroke="#6b4a2a" stroke-width="6"/><path d="M64 70 L120 184" stroke="#6b4a2a" stroke-width="6"/><path d="M60 180 h90" stroke="#fff" stroke-width="10" stroke-linecap="round"/>`}
+    // drooping branch
+    s+=`<path d="M190 20 V190" stroke="#6b4a2a" stroke-width="10"/><path d="M194 50 Q250 70 300 130" stroke="#6b4a2a" stroke-width="6" fill="none"/>`;
+    for(let k=0;k<12;k++){const u=k/12,x=194+106*u,y=50+80*u*u+20*u;s+=`<path d="M${x} ${y} l-5 7 M${x} ${y} l5 7" stroke="#2f6b3a" stroke-width="2"/>`;}
+    s+=`<path d="M196 46 Q230 54 250 70" stroke="#fff" stroke-width="${2+t*4}" stroke-linecap="round" fill="none"/>`;
+    const slid=Math.round(t*6);for(let k=0;k<slid;k++)s+=`<circle cx="${290+k*6-(k%2)*8}" cy="${188-(k%3)*4}" r="5" fill="#fff" stroke="#cfd8e0"/>`;
+    s+=T(85,20,'غصن أفقي')+T(255,20,'غصن متدلٍّ');
+    $('#snowSvg').innerHTML=s;$('#snowV').textContent=AR(v)+'٪';
+    $('#snowTxt').textContent=v<30?'زيدي الثلج وراقبي الغصنين.':broke?'انكسر الغصن الأفقي! أما الغصن المتدلّي فينزلق عنه الثلج، فلا يتراكم وزنه. هذا تكيّف مع المناخ الكثير الثلوج.':'يتراكم الثلج على الغصن الأفقي فينحني تحت وزنه، وينزلق عن الغصن المتدلّي.';};
+  $('#snowR').oninput=e=>draw(+e.target.value);draw(0);
+}
+/* cones */
+{
+  const C=[['خشبية','الصنوبر Pine',`<g transform="translate(70 70)"><ellipse rx="26" ry="44" fill="#8a5c2e"/>${[...Array(8)].map((_,k)=>`<path d="M-24 ${-34+k*10} q24 10 48 0" stroke="#4e3015" fill="none" stroke-width="2"/>`).join('')}</g>`],
+   ['لحمية','الطقسوس Pacific yew',`<path d="M20 60 q50 -30 100 0" stroke="#2f6b3a" stroke-width="4" fill="none"/>${[30,50,70,90,110].map(x=>`<path d="M${x} ${52+Math.abs(x-70)*.2} l-6 12 M${x} ${52+Math.abs(x-70)*.2} l6 12" stroke="#2f6b3a" stroke-width="3"/>`).join('')}<circle cx="60" cy="92" r="14" fill="#d32f2f"/><circle cx="60" cy="92" r="6" fill="#3b2a18"/><circle cx="90" cy="88" r="12" fill="#d32f2f"/><circle cx="90" cy="88" r="5" fill="#3b2a18"/>`],
+   ['عنبية','العرعر Juniper',`<path d="M70 120 V40 M70 60 l-30 -20 M70 80 l30 -24" stroke="#2f6b3a" stroke-width="4"/>${[[50,50],[80,46],[60,76],[92,70],[44,90],[76,96]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="9" fill="#5b6fa8"/><circle cx="${x-3}" cy="${y-3}" r="3" fill="#a9b8de"/>`).join('')}`]];
+  $('#cones').innerHTML=C.map(c=>`<div class="card"><svg viewBox="0 0 140 140" aria-hidden="true">${c[2]}</svg><b>${c[0]}</b><span class="mut">${c[1]}</span></div>`).join('');
+}
+/* seasons */
+{
+  const S=['الربيع','الصيف','الخريف','الشتاء'];let si=1;
+  const larch=si=>{let s=`<path d="M470 200 V70" stroke="#6b4a2a" stroke-width="8"/>`;
+    for(let k=0;k<5;k++){const y=90+k*22,w=30+k*12;s+=`<path d="M470 ${y} l${-w} 14 M470 ${y} l${w} 14" stroke="#6b4a2a" stroke-width="3"/>`;
+      const col=si===2?'#e0a52a':si===0?'#9ccc65':'#3f8a45';if(si!==3)for(let j=1;j<=4;j++){s+=`<circle cx="${470-w*j/4}" cy="${y+14*j/4}" r="5" fill="${col}"/><circle cx="${470+w*j/4}" cy="${y+14*j/4}" r="5" fill="${col}"/>`;}}
+    if(si===2)for(let j=0;j<10;j++)s+=`<circle cx="${420+j*11}" cy="${200+(j%2)*5}" r="3" fill="#e0a52a"/>`;
+    if(si===3)s+=`<rect x="380" y="196" width="180" height="10" rx="5" fill="#fff"/>`;return s};
+  const draw=()=>{let s=`<rect y="200" width="640" height="20" fill="#7a5232" opacity=".45"/>`+pine(170,202,180)+(si===3?`<path d="M90 162 h160" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".8"/>`:'')+larch(si)+T(170,20,'صنوبر')+T(470,20,'لاركس');
+    $('#seasonSvg').innerHTML=s;
+    $('#seasonChips').innerHTML=S.map((x,i)=>`<button class="chip" aria-pressed="${i===si}" data-i="${i}">${x}</button>`).join('');
+    $$('#seasonChips .chip').forEach(c=>c.onclick=()=>{si=+c.dataset.i;draw()});
+    $('#seasonTxt').innerHTML=si>=2?'<b>الصنوبر</b> دائم الخضرة: أوراقه خضراء طوال السنة، فيقوم بالبناء الضوئي متى كانت الظروف مناسبة. أما <b>اللاركس</b> (ومثله السرو الأصلع) فمخروطي <b>متساقط الأوراق</b>: يفقد أوراقه في نهاية فصل النمو.':'في فصل النمو تحمل الشجرتان أوراقًا خضراء. انتقلي إلى الخريف ثم الشتاء.';};
+  draw();
+}
+/* leaf key */
+{
+  const OPT=['إبرية في حزم','إبرية منفردة','حرشفية متراكبة','إبرية تسقط في الخريف'];
+  const L=[[`<path d="M48 84 V60" stroke="#6b4a2a" stroke-width="4"/>${[-24,-8,8,24].map(a=>`<path d="M48 62 l${a} -48" stroke="#2f6b3a" stroke-width="3"/>`).join('')}`,0,'الصنوبر: إبر في حزم (مجموعات) تخرج من نقطة واحدة.'],
+   [`<path d="M14 80 L82 20" stroke="#6b4a2a" stroke-width="3"/>${[...Array(9)].map((_,i)=>{const x=20+i*7,y=75-i*6;return `<path d="M${x} ${y} l-10 -10 M${x} ${y} l12 6" stroke="#2f6b3a" stroke-width="3"/>`}).join('')}`,1,'التنوب: كل إبرة متصلة بالغصن وحدها.'],
+   [`${[...Array(6)].map((_,i)=>`<path d="M48 ${84-i*12} l-7 -10 l7 -6 l7 6z" fill="#4f8a45" stroke="#2f6b3a"/>`).join('')}`,2,'العرعر والسرو: أوراق صغيرة كالحراشف تغطي الغصن.'],
+   [`<path d="M14 60 H82" stroke="#6b4a2a" stroke-width="3"/>${[30,60].map(x=>[...Array(7)].map((_,j)=>`<path d="M${x} 60 l${(j-3)*5} -26" stroke="#e0a52a" stroke-width="2"/>`).join('')).join('')}`,3,'اللاركس: إبر طرية في عناقيد، تصفرّ وتسقط في الخريف.']];
+  let r=0,d=0;
+  $('#leafKey').innerHTML=L.map((l,i)=>`<div class="card leafq" data-i="${i}"><svg viewBox="0 0 96 96" aria-label="العينة ${AR(i+1)}" role="img">${l[0]}</svg><div><b>العينة ${AR(i+1)}</b><div class="row" style="margin-top:6px">${OPT.map((o,j)=>`<button class="chip" data-j="${j}">${o}</button>`).join('')}</div></div><p class="fb" hidden></p></div>`).join('');
+  $$('.leafq').forEach(c=>{const l=L[c.dataset.i];c.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(c.dataset.done)return;c.dataset.done=1;d++;const ok=+b.dataset.j===l[1];if(ok)r++;b.classList.add(ok?'right':'wrong');if(!ok)c.querySelector(`[data-j="${l[1]}"]`).classList.add('right');c.classList.add(ok?'ok':'bad');const fb=c.querySelector('.fb');fb.hidden=false;fb.textContent=l[2];if(d===L.length)$('#leafScore').textContent=`وصفتِ ${AR(r)} من ${AR(L.length)} عينات وصفًا صحيحًا.`;})});
+}
+
+/* ---------- flowering ---------- */
+$('#mono').innerHTML=`<ellipse cx="80" cy="60" rx="52" ry="40" fill="#f0d98a" stroke="#b5953f" stroke-width="2"/><path d="M60 40 C90 30 110 60 96 92 C80 80 64 66 60 40Z" fill="#c2477a" opacity=".85"/>`;
+$('#di').innerHTML=`<ellipse cx="80" cy="60" rx="52" ry="40" fill="#f0d98a" stroke="#b5953f" stroke-width="2"/><path d="M34 58 C40 28 74 26 84 56Z" fill="#c2477a" opacity=".85"/><path d="M34 62 C40 92 74 94 84 64Z" fill="#c2477a" opacity=".6"/>`;
+{
+  const SEA=['الربيع','الصيف','الخريف','الشتاء'];
+  const stem=(x,h,leaves,fl,col='#3f8a45')=>{let s=`<path d="M${x} 200 V${200-h}" stroke="${col}" stroke-width="4"/>`;for(let i=0;i<leaves;i++){const y=196-i*14;s+=`<path d="M${x} ${y} q${i%2?-22:22} -8 ${i%2?-30:30} 2 q${i%2?14:-14} 6 ${i%2?30:-30} -2z" fill="${col}"/>`}if(fl)s+=`<circle cx="${x}" cy="${200-h}" r="11" fill="#f0c03a"/><circle cx="${x}" cy="${200-h}" r="5" fill="#c2477a"/>`;return s;};
+  const rosette=x=>[...Array(6)].map((_,i)=>`<ellipse cx="${x+Math.cos(i)*16}" cy="${194}" rx="18" ry="6" fill="#4f9a45" transform="rotate(${i*30} ${x} 196)"/>`).join('');
+  const root=(x,big)=>`<path d="M${x} 202 L${x-(big?9:3)} 214 L${x} ${big?246:224} L${x+(big?9:3)} 214Z" fill="${big?'#e07a2a':'#c9a77a'}"/>`;
+  const seeds=x=>[0,1,2,3].map(i=>`<circle cx="${x-12+i*8}" cy="${206}" r="3" fill="#6b4a2a"/>`).join('');
+  function annual(y,s){if(y>0)return{svg:seeds(110),t:'مات بعد عامه الأول، وبقيت بذوره (والدورة تبدأ من جديد بنبات آخر).'};
+    return[{svg:stem(110,40,2,false),t:'ينبت من بذرة وينمو بسرعة.'},{svg:stem(110,90,5,true),t:'يزهر وينتج بذورًا في فصل النمو نفسه.'},{svg:stem(110,70,3,false,'#a89a5a')+seeds(110),t:'ينثر بذوره ثم يموت: اكتملت دورة حياته في فصل نمو واحد.'},{svg:seeds(110),t:'لم يبقَ إلا البذور.'}][s];}
+  function biennial(y,s){if(y===0)return[{svg:rosette(330)+root(330,false),t:'السنة الأولى: أوراق ونظام جذري قوي.'},{svg:rosette(330)+root(330,true),t:'يخزّن الغذاء في جذر لحمي (كالجزر والشمندر)، ويمكن جمعه بعد فصل النمو الأول.'},{svg:rosette(330)+root(330,true),t:'يكتمل الجذر الخازن.'},{svg:root(330,true),t:'يموت الجزء فوق التربة، ويبقى الجذر حيًّا تحت الأرض.'}][s];
+    if(y===1)return[{svg:rosette(330)+stem(330,40,2,false)+root(330,true),t:'السنة الثانية: تنمو الساق من الجذر الخازن.'},{svg:stem(330,110,5,true)+root(330,false),t:'يزهر ويكوّن البذور.'},{svg:stem(330,90,2,false,'#a89a5a')+seeds(330),t:'ينثر بذوره ويموت بنهاية العام الثاني.'},{svg:seeds(330),t:'انتهت دورة حياته في عامين.'}][s];
+    return{svg:seeds(330),t:'مات بنهاية العام الثاني؛ بقيت البذور.'};}
+  function perennial(y,s){const tr=(lv,fl,ft)=>{let o=`<path d="M550 200 V${110-y*10}" stroke="#6b4a2a" stroke-width="${8+y*2}"/>`;const cy=100-y*10,r=40+y*6;if(lv)o+=`<circle cx="550" cy="${cy}" r="${r}" fill="${s===2?'#e0a52a':'#4f9a45'}"/>`;else o+=`<path d="M550 ${cy+20} l-30 -30 M550 ${cy+10} l26 -32 M550 ${cy} l-4 -30" stroke="#6b4a2a" stroke-width="4"/>`;if(fl)for(let i=0;i<7;i++)o+=`<circle cx="${550+Math.cos(i)*r*.7}" cy="${cy+Math.sin(i*1.7)*r*.6}" r="6" fill="#f4a3c4"/>`;if(ft)for(let i=0;i<6;i++)o+=`<circle cx="${550+Math.cos(i*1.3)*r*.7}" cy="${cy+Math.sin(i*2)*r*.6}" r="6" fill="#d32f2f"/>`;return o};
+    return[{svg:tr(1,1,0),t:'يزهر من جديد كل ربيع.'},{svg:tr(1,0,1),t:'ينتج ثمارًا وبذورًا كل عام.'},{svg:tr(1,0,0),t:'بعض المعمّرات تُسقط أوراقها استجابة للظروف القاسية.'},{svg:tr(0,0,0),t:'يبقى حيًّا، ويستأنف النمو عندما تصبح الظروف مناسبة.'}][s];}
+  const draw=v=>{const y=Math.floor(v/4),s=v%4,a=annual(y,s),b=biennial(y,s),p=perennial(y,s);
+    $('#lifeSvg').innerHTML=`<rect y="200" width="660" height="50" fill="#7a5232" opacity=".4"/>`+a.svg+b.svg+p.svg+T(110,240,'سنوي','fill="#fff" font-weight="600"')+T(330,240+0,'ثنائي الحول','fill="#fff" font-weight="600"')+T(550,240,'معمّر (شجرة فاكهة)','fill="#fff" font-weight="600"')+`<text x="20" y="28" font-size="15" fill="currentColor" text-anchor="start" font-family="Readex Pro">السنة ${AR(y+1)} · ${SEA[s]}</text>`;
+    $('#lifeV').textContent=`السنة ${AR(y+1)} · ${SEA[s]}`;
+    $('#lifeNotes').innerHTML=[['سنوي',a.t],['ثنائي الحول',b.t],['معمّر',p.t]].map(n=>`<div class="info" style="min-height:0"><b>${n[0]}:</b> ${n[1]}</div>`).join('');};
+  $('#lifeR').oninput=e=>draw(+e.target.value);draw(0);
+}
+/* sort helper */
+function sorter(box,score,OPT,ST,msg){
+  let r=0,d=0;
+  $(box).innerHTML=ST.map((s,i)=>`<div class="card sort" data-i="${i}"><span>${s[0]}</span><div class="opts">${OPT.map((o,j)=>`<button class="chip" data-j="${j}">${o}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
+  $$(box+' .sort').forEach(row=>{const a=ST[row.dataset.i][1];row.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(row.dataset.done)return;row.dataset.done=1;d++;const ok=+b.dataset.j===a;if(ok)r++;
+    b.classList.add(ok?'right':'wrong');if(!ok)row.querySelector(`[data-j="${a}"]`).classList.add('right');row.classList.add(ok?'ok':'bad');const fb=row.querySelector('.fb');fb.hidden=false;fb.textContent=(ok?'صحيح. ':`الإجابة: ${OPT[a]}. `)+(ST[row.dataset.i][2]||'');
+    if(d===ST.length){$(score).textContent=`${msg} ${AR(r)} من ${AR(ST.length)}.`;if(box==='#gaSort'&&!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:Math.round(r/ST.length*100),tasks:ST.length},'*')}catch(e){}}}})});
+}
+sorter('#lifeSort','#lifeScore',['سنوي','ثنائي الحول','معمّر'],[
+ ['معظم الأعشاب',0,'تكمل دورة حياتها في فصل نمو واحد.'],['الجزر',1,'يكوّن جذرًا لحميًّا خازنًا في السنة الأولى.'],['الشمندر',1,''],['زهرة الربيع المسائية',1,'تزهر في السنة الثانية من النمو (الشكل 5-17).'],['الورد',2,''],['أشجار الفواكه',2,'تعيش سنوات وتثمر كل عام.'],['السوسن',2,''],['كثير من نباتات الحديقة',0,'']],'صنّفتِ صحيحًا');
+sorter('#gaSort','#gaScore',['معرّاة البذور','مغطّاة البذور','كلاهما'],[
+ ['بذورها جزء من ثمرة',1,''],['تحمل تراكيبها التكاثرية في مخاريط',0,''],['تنتج بذورًا تحوي طورًا بوغيًّا صغيرًا',2,''],['تضم الصنوبر والجنكة والسيكادا',0,''],['تُصنَّف إلى ذات فلقة واحدة وذات فلقتين',1,''],['الطور البوغي هو السائد',2,''],['معظمها لا يحتاج إلى طبقة ماء ليصل المشيج المذكر إلى البويضة',2,'']],'صنّفتِ صحيحًا');
+
+}
+</script>
+</body>
+</html>
