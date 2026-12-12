@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>النباتات الوعائية اللابذرية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: معلّمة أحياء هادئة ودقيقة، صيغة المؤنث، تجريب قبل الشرح
+   IDEA: كرّاسة ميدانية لنباتات الغابة الرطبة: كل قسم صفحة ملاحظة وتجربة
+   PICTURE: مشهد أرض غابة فيه سرخس وحزاز صولجاني وذيل حصان، وتجارب حيّة في كل قسم
+   COLOUR and TYPE: أخضر سرخسي عميق، تربة بنية، لمسة برتقالية للبثرات؛ Readex Pro + IBM Plex Sans Arabic
+   LAYOUT: عمود واحد حتى 980px، شريط أقسام علوي، كل قسم شريط عرضي كامل */
+:root{color-scheme:light dark;--bg:light-dark(#f6f8f1,#0f1712);--card:light-dark(#fff,#18231c);--ink:light-dark(#17231b,#e7efe6);--mut:light-dark(#4d5e52,#a9b9ac);--line:light-dark(#dbe4d6,#2b3a30);--g:light-dark(#1f7a3f,#5fcf84);--g2:light-dark(#0f4d27,#9be3b2);--gl:light-dark(#e3f2e4,#1d3324);--soil:light-dark(#7a5232,#b98a5e);--acc:light-dark(#d9661f,#ff9a52);--ok:light-dark(#1f7a3f,#5fcf84);--no:light-dark(#b3261e,#ff8a80);--mid:light-dark(#9a6b00,#ffd166)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:1.25;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(26px,4vw,34px);color:var(--g2)}h3{font-size:20px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:980px;margin:auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.btn{font:600 16px "IBM Plex Sans Arabic",sans-serif;min-height:44px;padding:8px 18px;border-radius:12px;border:1.5px solid var(--g);background:var(--g);color:light-dark(#fff,#0f1712);cursor:pointer}
+.btn.o{background:transparent;color:var(--g)}.btn:focus-visible,button:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.btn:active{transform:scale(.97)}.mut{color:var(--mut)}.tag{display:inline-block;font-size:14px;background:var(--gl);color:var(--g2);border-radius:99px;padding:2px 12px}
+.fig{position:relative}.fig svg{display:block;width:100%;height:auto}
+.note{font-size:14px;color:var(--mut)}html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(180deg,light-dark(#dcefd9,#14261a),var(--bg));padding-bottom:0}
+.hero .wrap{display:grid;gap:8px}
+.hero h1{font-size:clamp(34px,6vw,52px);color:var(--g2);line-height:1.08}
+.hero p{max-width:62ch;margin:0}
+.hero .fig{margin-top:8px}
+nav.scroll{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
+@media(min-width:900px){nav.scroll{justify-content:center;flex-wrap:wrap}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <span class="tag">الأحياء · الفصل 5 · الدرس 5-2</span>
+    <h1>النباتات الوعائية اللابذرية</h1>
+    <p>نباتات لها أنابيب تنقل الماء، لكنها لا تكوّن بذورًا: تتكاثر بالأبواغ. في هذا الدرس تطلقين الأبواغ مع الرياح، وتتبعين دورة حياة الخنشار، وتختبرين ساق ذيل الحصان بإصبعك.</p>
+    <div class="fig" aria-label="مشهد لأرض غابة رطبة فيها خنشار وحزاز صولجاني وذيل حصان">
+      <svg id="heroSvg" viewBox="0 0 900 330" role="img"></svg>
+    </div>
+  </div>
+</header>
+<nav class="scroll" aria-label="أقسام الدرس">
+  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#kwl">جدول التعلّم</a><a href="#place">أين تقع؟</a><a href="#strob">الحامل البوغي</a><a href="#lyco">الصولجانية</a><a href="#fern">الخنشار</a><a href="#horse">ذيل الحصان</a><a href="#compare">المقارنة</a><a href="#quiz">التقويم</a>
+</nav>
+
+<style>
+.goals{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.goals a{display:block;text-decoration:none;color:inherit}
+.goals b{display:block;color:var(--g);font-family:"Readex Pro";font-size:15px}
+</style>
+<section class="band" id="goals"><div class="wrap">
+  <h2>الأهداف</h2>
+  <p class="mut">بعد هذا الدرس ستكونين قادرة على أن:</p>
+  <div class="goals">
+    <a class="card" href="#place"><b>الهدف الأول</b>تحدّدي خصائص النباتات الوعائية اللابذرية وتحلّليها.</a>
+    <a class="card" href="#compare"><b>الهدف الثاني</b>تقارني بين خصائص قسم النباتات الصولجانية وقسم السرخسيات.</a>
+  </div>
+</div></section>
+
+<style>
+.flips{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}
+.flip{perspective:900px;border:0;background:none;padding:0;min-height:170px;cursor:pointer;font:inherit;color:inherit;text-align:start}
+.flip .in{position:relative;display:block;height:100%;min-height:170px;transition:transform .5s;transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;padding:16px;display:flex;flex-direction:column;justify-content:center;gap:4px;border:1px solid var(--line)}
+.flip .f{background:var(--card)}.flip .f strong{font-family:"Readex Pro";font-size:21px;color:var(--g2)}.flip .f i{font-style:normal;color:var(--mut);font-size:14px;direction:ltr;text-align:end}
+.flip .b{background:var(--gl);transform:rotateY(180deg);font-size:15px;line-height:1.6}
+.flip.rev .f{background:light-dark(#fff4e8,#2a1f14)}
+</style>
+<section class="band" id="vocab"><div class="wrap">
+  <h2>المفردات</h2>
+  <p class="mut">اضغطي على كل بطاقة لتقلبيها. البطاقة البرتقالية مراجعة لمفردة سابقة.</p>
+  <div class="flips" id="flips"></div>
+</div></section>
+
+<style>
+.kwl{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.kwl label{font-family:"Readex Pro";color:var(--g2);display:block;margin-bottom:6px}
+textarea{width:100%;min-height:120px;font:16px/1.6 "IBM Plex Sans Arabic",sans-serif;border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--bg);color:var(--ink);resize:vertical}
+</style>
+<section class="band" id="kwl"><div class="wrap">
+  <h2>جدول التعلّم</h2>
+  <div class="kwl">
+    <div class="card"><label for="k1">ماذا أعرف؟</label><textarea id="k1" placeholder="ماذا تعرفين عن السرخس أو الأبواغ؟"></textarea></div>
+    <div class="card"><label for="k2">ماذا أريد أن أعرف؟</label><textarea id="k2" placeholder="اكتبي سؤالًا تريدين إجابته"></textarea></div>
+    <div class="card"><label for="k3">ماذا تعلّمت؟</label><textarea id="k3" placeholder="عودي إليه في نهاية الدرس"></textarea></div>
+  </div>
+  <p class="note">يبقى ما تكتبينه في هذا الجهاز فقط.</p>
+</div></section>
+
+<style>
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{min-height:44px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:15px "IBM Plex Sans Arabic";cursor:pointer}
+.chip[aria-pressed=true]{background:var(--g);border-color:var(--g);color:light-dark(#fff,#0f1712)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:center}
+th:first-child,td:first-child{text-align:start}
+td.sel,th.sel{background:var(--gl);font-weight:600}
+.yes{color:var(--ok);font-weight:700}.nop{color:var(--mut)}
+.pipe path.flow{stroke-dasharray:6 10;animation:flow 1.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-32}}
+.reveal{margin-top:10px}.reveal summary{cursor:pointer;color:var(--g);font-weight:600;min-height:44px;display:flex;align-items:center}
+</style>
+<section class="band" id="place"><div class="wrap">
+  <h2>أين تقع في المملكة النباتية؟</h2>
+  <div class="two">
+    <div class="card">
+      <h3>خصائص المجموعات النباتية</h3>
+      <p class="mut" style="margin:0">اختاري مجموعة لتظهر خصائصها في الجدول (عن الشكل 5-2).</p>
+      <div class="chips" id="grpChips"></div>
+      <div class="scroll"><table id="grpTable"></table></div>
+      <p id="grpTxt" style="margin-bottom:0"></p>
+    </div>
+    <div class="card">
+      <h3>الربط مع الحياة: أنابيب الماء</h3>
+      <div class="fig pipe">
+        <svg viewBox="0 0 320 210" role="img" aria-label="مقارنة بين أنابيب الماء في المنزل والأنسجة الوعائية في النبات">
+          <rect x="20" y="170" width="120" height="26" rx="6" fill="#6aa9d8" opacity=".35"/>
+          <path d="M80 170 V60 H120" stroke="#8aa0b3" stroke-width="12" fill="none" stroke-linecap="round"/>
+          <path class="flow" d="M80 168 V60 H118" stroke="#2f86d0" stroke-width="5" fill="none"/>
+          <path d="M120 52 v18 h14 v-18z" fill="#8aa0b3"/>
+          <text x="80" y="30" text-anchor="middle" font-size="14" fill="currentColor">المنزل</text>
+          <rect x="180" y="178" width="120" height="20" rx="6" fill="#7a5232" opacity=".45"/>
+          <path d="M240 180 C238 140 242 100 240 50" stroke="#2e8b4e" stroke-width="12" fill="none" stroke-linecap="round"/>
+          <path class="flow" d="M240 178 C238 140 242 100 240 52" stroke="#2f86d0" stroke-width="4" fill="none"/>
+          <path d="M240 90 q30 -16 50 -6 q-26 14 -50 6z M240 70 q-30 -16 -50 -6 q26 14 50 6z" fill="#2e8b4e"/>
+          <text x="240" y="30" text-anchor="middle" font-size="14" fill="currentColor">النبات</text>
+        </svg>
+      </div>
+      <p style="margin:6px 0 0">كما تحمل الأنابيب الماء إلى صنبور منزلك، تنقل <b>الأنسجة الوعائية</b> الماء والمواد المذابة خلال جسم النبات.</p>
+      <details class="reveal"><summary>لماذا تكون النباتات الوعائية اللابذرية أكبر حجمًا من الحزازيات؟</summary>
+        <p style="margin:0">لأنها تحوي أنسجة وعائية تنقل الماء إلى مسافات طويلة، فلا تعتمد على انتقاله البطيء من خلية إلى خلية؛ لذلك تكون عمومًا أكبر حجمًا، وأفضل تكيّفًا للعيش في البيئات الجافة من النباتات اللاوعائية.</p>
+      </details>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.sim{background:light-dark(#eef6ff,#122030);border-radius:16px;overflow:hidden}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+.stat{flex:1 1 120px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 12px}
+.stat b{display:block;font:700 clamp(24px,4vw,32px) "Readex Pro";color:var(--g)}
+.stat span{font-size:14px;color:var(--mut)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+</style>
+<section class="band" id="strob"><div class="wrap">
+  <h2>الحامل البوغي: كيف تنتشر الأبواغ؟</h2>
+  <p>في بعض النباتات الوعائية اللابذرية يحمل الطور البوغي <b>حاملًا بوغيًا (strobilus)</b>: تجمّعًا متراصًّا من التراكيب الحاملة للأبواغ. تنتشر الأبواغ الصغيرة عادة بوساطة الرياح، وعندما يستقر البوغ في بيئة مناسبة ينمو ليكوّن <b>النبات المشيجي</b>.</p>
+  <div class="card">
+    <h3>تجربة: أطلقي الأبواغ مع الرياح</h3>
+    <div class="fig sim"><svg id="windSvg" viewBox="0 0 640 300" role="img" aria-label="محاكاة انتشار الأبواغ من الحامل البوغي إلى ثلاث بيئات"></svg></div>
+    <div class="stats">
+      <div class="stat"><b id="sOut">0</b><span>بوغًا انطلق</span></div>
+      <div class="stat"><b id="sGrow">0</b><span>نما إلى طور مشيجي</span></div>
+    </div>
+    <div class="row"><button class="btn" id="windBtn">هبّت الرياح</button><button class="btn o" id="windReset">ابدئي من جديد</button></div>
+    <p id="windMsg" class="mut" style="margin-bottom:0">اضغطي «هبّت الرياح» وراقبي أين تستقر الأبواغ.</p>
+  </div>
+</div></section>
+
+<style>
+.parts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.info{background:var(--gl);border-radius:14px;padding:12px 14px;margin-top:10px;min-height:96px}
+.hl{transition:opacity .3s}.dim .hl{opacity:.25}.dim .hl.on{opacity:1}
+.steps{display:flex;gap:6px;margin:8px 0}
+.steps i{flex:1;height:6px;border-radius:9px;background:var(--line)}.steps i.on{background:var(--g)}
+.coal svg{max-height:200px}
+</style>
+<section class="band" id="lyco" style="background:light-dark(#eef5e8,#121d15)"><div class="wrap">
+  <h2>قسم النباتات الصولجانية Lycophyta</h2>
+  <p>تُسمى أيضًا <b>حزازيات السنبلة</b> أو <b>الصنوبريات الأرضية</b> لأنها تشبه أشجار صنوبر صغيرة، وهي تختلف عن الحزازيات الحقيقية: <b>الطور البوغي هو السائد</b> فيها، ولها جذور وسيقان. تنتمي معظمها إلى جنسين: ليكوبوديوم <i dir="ltr">Lycopodium</i> (مخلب الذئب) وسيلاجينيلا <i dir="ltr">Selaginella</i>.</p>
+  <div class="two">
+    <div class="card">
+      <h3>استكشفي أجزاء مخلب الذئب</h3>
+      <div class="fig"><svg id="lycoSvg" viewBox="0 0 360 300" role="img" aria-label="رسم لنبات مخلب الذئب بأجزائه"></svg></div>
+      <div class="parts" id="lycoParts"></div>
+      <div class="info" id="lycoInfo" aria-live="polite">اضغطي على اسم جزء لتعرفي وصفه.</div>
+    </div>
+    <div class="card">
+      <h3>جنسان من الصولجانيات</h3>
+      <div class="chips" id="genChips"></div>
+      <div class="info" id="genInfo"></div>
+      <h3 style="margin-top:18px">النبات الهوائي epiphyte</h3>
+      <p style="margin:0">معظم الحزازيات الصولجانية نباتات هوائية: <b>النبات الهوائي</b> يعيش متعلقًا بنبات آخر أو جسم آخر. وعندما تنمو النباتات الهوائية عند قمم الأشجار تصبح بيئة مناسبة للحشرات والحيوانات الصغيرة هناك.</p>
+    </div>
+  </div>
+  <div class="card coal" style="margin-top:16px">
+    <h3>من غابة قديمة إلى وقود</h3>
+    <div class="steps" id="coalSteps"><i></i><i></i><i></i></div>
+    <div class="fig"><svg id="coalSvg" viewBox="0 0 600 200" role="img" aria-label="مراحل تحوّل بقايا الصولجانيات القديمة إلى فحم حجري"></svg></div>
+    <p id="coalTxt" style="margin:6px 0"></p>
+    <div class="row"><button class="btn o" id="coalPrev">السابق</button><button class="btn" id="coalNext">التالي</button></div>
+    <details class="reveal"><summary>ماذا قرأت؟ حدّدي أهمية النباتات الصولجانية الاقتصادية.</summary>
+      <p style="margin:0">شكّلت الصولجانيات القديمة (وبعضها وصل طوله إلى 30 m) جزءًا كبيرًا من الغطاء النباتي للغابات، وعندما ماتت تحوّلت بقاياها مع مرور الزمن إلى جزء من <b>الفحم الحجري</b> الذي يستخرجه الإنسان ويستعمله وقودًا.</p>
+    </details>
+  </div>
+</div></section>
+
+<style>
+.cycle{display:grid;gap:14px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center}
+@media(max-width:700px){.cycle{grid-template-columns:1fr}}
+.cyc-svg{background:light-dark(#f1f8ee,#132018);border-radius:16px}
+.envs{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.envs .card{padding:14px}.envs b{display:block;font-family:"Readex Pro";color:var(--g2)}
+input[type=range]{width:100%;height:44px;accent-color:var(--g)}
+.status{font-weight:600;font-size:18px}
+.frondFlip{cursor:pointer}
+</style>
+<section class="band" id="fern"><div class="wrap">
+  <h2>قسم السرخسيات Pterophyta: الخنشار</h2>
+  <p>يضم هذا القسم <b>الخنشاريات</b> و<b>النباتات المجنحة (ذيل الحصان)</b>. وُضع ذيل الحصان مرة في قسم خاص به، لكن الدراسات الكيميائية الحيوية الحديثة بيّنت أن علاقته بالسرخسيات قوية، فجُمع معها.</p>
+
+  <div class="card">
+    <h3>دورة حياة الخنشار</h3>
+    <p class="mut" style="margin-top:0">الطور البوغي الناضج أكبر من الطور المشيجي مرات عديدة (الشكل 5-8). تنقّلي بين المراحل.</p>
+    <div class="steps" id="cycSteps"></div>
+    <div class="cycle">
+      <div class="fig cyc-svg"><svg id="cycSvg" viewBox="0 0 360 260" role="img" aria-label="مرحلة من دورة حياة الخنشار"></svg></div>
+      <div>
+        <span class="tag" id="cycTag"></span>
+        <h3 id="cycTitle" style="margin-top:8px"></h3>
+        <p id="cycTxt"></p>
+        <div class="row"><button class="btn o" id="cycPrev">السابق</button><button class="btn" id="cycNext">التالي</button></div>
+      </div>
+    </div>
+    <details class="reveal"><summary>تكيّف يساعد الخنشار في المناطق الجافة</summary>
+      <p style="margin:0">يستطيع بعض الخنشار إنتاج الطور البوغي <b>دون إخصاب</b>، فلا يحتاج إلى ماء تسبح فيه الأمشاج الذكرية.</p>
+    </details>
+  </div>
+
+  <div class="two" style="margin-top:16px">
+    <div class="card">
+      <h3>تجربة: الخنشار والجفاف</h3>
+      <div class="fig"><svg id="dryFern" viewBox="0 0 320 220" role="img" aria-label="خنشار يتغيّر شكله حسب الماء المتوافر"></svg></div>
+      <label for="water">الماء المتوافر: <b id="wv">80٪</b></label>
+      <input type="range" id="water" min="0" max="100" value="80">
+      <p class="status" id="wStatus" aria-live="polite"></p>
+      <p class="note" style="margin:0">نموذج توضيحي: حدود الماء في المحاكاة تقريبية.</p>
+    </div>
+    <div class="card">
+      <h3>اقلبي الورقة (السعفة)</h3>
+      <p class="mut" style="margin-top:0">اضغطي على الورقة لتري سطحها السفلي.</p>
+      <div class="fig frondFlip" id="frondBox" role="button" tabindex="0" aria-label="اقلبي الورقة"><svg id="frondSvg" viewBox="0 0 320 220"></svg></div>
+      <div class="info" id="frondInfo">الأوراق (السعفات) جزء من الطور البوغي، تقوم بالبناء الضوئي، وبها أنسجة وعائية متفرعة، وهي شديدة التباين في الحجم.</div>
+    </div>
+  </div>
+
+  <h3 style="margin-top:22px">خنشاريات في بيئات متباينة (الشكل 5-7)</h3>
+  <div class="envs" id="envs"></div>
+  <p class="note">الربط مع علوم الأرض: كانت الخنشاريات قبل 359–300 مليون سنة أكثر نباتات اليابسة وفرة، ووُجدت غابات واسعة من خنشاريات تشبه الأشجار، وأنتج بعضها تراكيب تشبه البذور.</p>
+</div></section>
+
+<style>
+.rub{touch-action:none;cursor:grab;user-select:none}
+.meter{height:14px;border-radius:9px;background:var(--line);overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--g),var(--acc));transition:width .15s}
+</style>
+<section class="band" id="horse" style="background:light-dark(#eef5e8,#121d15)"><div class="wrap">
+  <h2>ذيل الحصان (النباتات المجنحة)</h2>
+  <div class="two">
+    <div class="card">
+      <h3>نوعان من السيقان في الطور البوغي</h3>
+      <div class="fig"><svg id="horseSvg" viewBox="0 0 360 300" role="img" aria-label="ذيل الحصان بساقيه الخضرية والتكاثرية"></svg></div>
+      <div class="parts" id="horseParts"></div>
+      <div class="info" id="horseInfo" aria-live="polite">اضغطي على اسم جزء.</div>
+    </div>
+    <div class="card">
+      <h3>لماذا سُمّي «نباتات التنظيف»؟</h3>
+      <p class="mut" style="margin-top:0">مرّري إصبعك (أو الفأرة) على الساق ذهابًا وإيابًا.</p>
+      <div class="fig rub" id="rubBox"><svg id="rubSvg" viewBox="0 0 320 120" aria-label="ساق ذيل الحصان للتجربة"></svg></div>
+      <div class="meter" aria-hidden="true"><i id="rubBar"></i></div>
+      <p id="rubTxt" aria-live="polite">لم تلمسي الساق بعد.</p>
+      <p style="margin:0">ينمو معظم ذيل الحصان في المناطق الرطبة كالسبخات والمستنقعات وضفاف الجداول. وتنمو بعض أنواعه في التربة الجافة في الحقول وجوانب الطرق؛ لأن جذورها تصل إلى التربة المشبعة بالماء تحتها.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.sorts{display:grid;gap:10px}
+.sort{display:grid;gap:8px;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+@media(max-width:640px){.sort{grid-template-columns:1fr}}
+.sort .opts{display:flex;gap:6px;flex-wrap:wrap}
+.sort.ok{border-color:var(--ok)}.sort.bad{border-color:var(--no)}
+.sort .fb{grid-column:1/-1;font-size:15px;margin:0}
+.opt.right{background:var(--ok);border-color:var(--ok);color:light-dark(#fff,#0f1712)}
+.opt.wrong{background:var(--no);border-color:var(--no);color:#fff}
+</style>
+<section class="band" id="compare"><div class="wrap">
+  <h2>المقارنة: صولجانية أم سرخسية أم كلاهما؟</h2>
+  <p class="mut">صنّفي كل عبارة. هذا النشاط يساعدك على رسم مخطط فن للقسمين.</p>
+  <div class="sorts" id="sorts"></div>
+  <p id="sortScore" class="status"></p>
+</div></section>
+
+<style>
+.sum{display:grid;gap:8px;padding:0;list-style:none}
+.sum li{background:var(--gl);border-radius:12px;padding:10px 14px}
+.q{margin-top:12px}.q .opts{display:grid;gap:6px;margin-top:8px}
+.q .opt{text-align:start;width:100%}
+.q .why{margin:8px 0 0;font-size:15px}
+.result{text-align:center;padding:24px}
+.result b{display:block;font:700 clamp(40px,8vw,56px) "Readex Pro";color:var(--g)}
+</style>
+<section class="band" id="quiz"><div class="wrap">
+  <h2>التقويم 5-2</h2>
+  <h3>الخلاصة</h3>
+  <ul class="sum">
+    <li>للنباتات الوعائية اللابذرية أنسجة وعائية متخصصة، وتتكاثر بالأبواغ.</li>
+    <li>النبات البوغي هو الطور السائد في النباتات الوعائية.</li>
+    <li>النباتات الصولجانية والسرخسيات نباتات وعائية لابذرية.</li>
+  </ul>
+  <h3 style="margin-top:20px">اختبري نفسك</h3>
+  <p class="mut">تُحسب الدرجة من محاولتك الأولى لكل سؤال.</p>
+  <div id="qs"></div>
+  <div class="card result" id="result" hidden></div>
+  <details class="reveal card" style="margin-top:14px"><summary>التفكير الناقد: صمّمي تجربة تختبر نمو الطور المشيجي للخنشار في ترب مختلفة</summary>
+    <p style="margin:0">إجابة مقترحة: ازرعي عددًا متساويًا من أبواغ الخنشار في أوعية متماثلة فيها ترب مختلفة (رملية، طينية، دبالية). ثبّتي الضوء والحرارة وكمية الماء (المتغيرات الثابتة)، واجعلي نوع التربة هو المتغير المستقل. قيسي عدد الأطوار المشيجية التي نمت وحجمها بعد مدة محددة (المتغير التابع)، وكرّري التجربة لتتأكدي من النتائج.</p>
+  </details>
+  <details class="reveal card" style="margin-top:10px"><summary>التفكير الناقد: ما فوائد تفرّع الأنسجة الوعائية في أوراق الخنشار؟</summary>
+    <p style="margin:0">التفرّع يوصل الماء والمواد المذابة إلى كل أجزاء الورقة الكبيرة، وينقل الغذاء الناتج عن البناء الضوئي منها، ويدعم الورقة؛ لذلك يمكن أن تكون أوراق الخنشار كبيرة ومتنوعة الحجم.</p>
+  </details>
+</div></section>
+
+<footer class="band" style="padding-top:0"><div class="wrap note">مصدر المحتوى: كتاب الأحياء، الدرس 5-2 «النباتات الوعائية اللابذرية» (الصفحات 129–132). الرسوم تخطيطية وليست بمقياس حقيقي.</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const NS='http://www.w3.org/2000/svg';
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+
+/* ---------- drawing helpers ---------- */
+function frond(x,y,L,rot,col='#2e8b4e',n=14){
+  const P1=[L*.15,-L*.5],P2=[L*.35,-L];let s=`<g transform="translate(${x} ${y}) rotate(${rot})">`;
+  s+=`<path d="M0 0 Q${P1} ${P2}" stroke="${col}" stroke-width="${Math.max(1.5,L/60)}" fill="none"/>`;
+  for(let i=1;i<=n;i++){const t=i/(n+1),u=1-t;
+    const bx=2*u*t*P1[0]+t*t*P2[0],by=2*u*t*P1[1]+t*t*P2[1];
+    const tx=2*u*P1[0]+2*t*(P2[0]-P1[0]),ty=2*u*P1[1]+2*t*(P2[1]-P1[1]);
+    const th=Math.atan2(ty,tx)*180/Math.PI,rx=Math.sin(Math.PI*(t*.85+.12))*L*.1+2;
+    for(const sd of[-1,1]){const ph=th+sd*68,r=ph*Math.PI/180;
+      s+=`<ellipse cx="${(bx+rx*Math.cos(r)).toFixed(1)}" cy="${(by+rx*Math.sin(r)).toFixed(1)}" rx="${rx.toFixed(1)}" ry="${Math.max(2.4,rx*.32).toFixed(1)}" transform="rotate(${ph.toFixed(1)} ${(bx+rx*Math.cos(r)).toFixed(1)} ${(by+rx*Math.sin(r)).toFixed(1)})" fill="${col}"/>`;}
+  }
+  return s+'</g>';
+}
+function fern(x,y,L,col){let s='';[-78,-50,-22,6,34,62].forEach((a,i)=>s+=frond(x,y,L*(i%2?.92:1),a,col));return s;}
+function lycoStem(x,y,h,lean=0,cone=true,cls=''){
+  let s=`<g class="${cls}"><path d="M${x} ${y} q${lean} ${-h/2} ${lean*1.5} ${-h}" stroke="#3f7d3a" stroke-width="3" fill="none"/>`;
+  for(let i=0;i<h;i+=5){const t=i/h,px=x+lean*1.5*t*t+lean*(2*t*(1-t))*.7,py=y-i;
+    s+=`<path d="M${px} ${py} l-7 -5 M${px} ${py} l7 -5" stroke="#4f9a45" stroke-width="2" stroke-linecap="round"/>`;}
+  if(cone){const tx=x+lean*1.5,ty=y-h;s+=`<g class="cone"><ellipse cx="${tx}" cy="${ty-14}" rx="6" ry="16" fill="#c9b25a"/>`;
+    for(let k=0;k<5;k++)s+=`<path d="M${tx-6} ${ty-24+k*5} h12" stroke="#9c8636" stroke-width="1.2"/>`;s+='</g>';}
+  return s+'</g>';
+}
+function horsetail(x,y,h,col='#4f9a45',branches=true){
+  let s=`<path d="M${x} ${y} V${y-h}" stroke="${col}" stroke-width="7" stroke-linecap="round"/>`;
+  for(let i=18;i<h-8;i+=22){const py=y-i;s+=`<path d="M${x-5} ${py} h10" stroke="#2f5f2a" stroke-width="2.5"/>`;
+    if(branches){const len=Math.max(14,40*(1-i/h));for(const d of[-1,1]){s+=`<path d="M${x} ${py-2} q${d*len*.5} ${-6} ${d*len} ${10}" stroke="${col}" stroke-width="1.8" fill="none"/>`;s+=`<path d="M${x} ${py-2} q${d*len*.3} ${-10} ${d*len*.6} ${-4}" stroke="${col}" stroke-width="1.5" fill="none"/>`;}}}
+  return s;
+}
+
+/* ---------- hero ---------- */
+{
+  let s=`<defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5c37"/><stop offset="1" stop-color="#5b3b22"/></linearGradient>
+  <radialGradient id="sun" cx=".85" cy=".1" r=".6"><stop offset="0" stop-color="#fff6c8" stop-opacity=".7"/><stop offset="1" stop-color="#fff6c8" stop-opacity="0"/></radialGradient></defs>
+  <rect width="900" height="330" fill="url(#sun)"/>
+  <path d="M0 270 Q220 250 450 268 T900 262 V330 H0Z" fill="url(#hg)"/>
+  <path d="M0 270 Q220 250 450 268 T900 262" stroke="#4a3a1e" stroke-width="3" fill="none" opacity=".4"/>`;
+  s+=fern(470,272,150,'#2e8b4e')+fern(470,272,110,'#3fa35f');
+  s+=fern(790,268,90,'#357f4a');
+  [120,145,165,185,205].forEach((x,i)=>s+=lycoStem(x,272,60+i%3*18,(i%2?6:-6),i%2===0));
+  [640,660,690].forEach((x,i)=>s+=horsetail(x,266,90+i*22));
+  s+=`<path d="M705 266 V196" stroke="#d9c7a3" stroke-width="7" stroke-linecap="round"/><ellipse cx="705" cy="184" rx="9" ry="18" fill="#a8864e"/>`;
+  const lab=(x,y,t)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="17" font-weight="600" fill="#fff" stroke="#17231b" stroke-width="4" paint-order="stroke">${t}</text>`;
+  s+=lab(165,305,'حزاز صولجاني')+lab(470,305,'خنشار')+lab(675,305,'ذيل الحصان');
+  $('#heroSvg').innerHTML=s;
+}
+
+/* ---------- vocab ---------- */
+const VOC=[
+ ['الحامل البوغي','strobilus','تجمّع متراص من التراكيب الحاملة للأبواغ، يحمله الطور البوغي في بعض النباتات الوعائية اللابذرية.'],
+ ['النبات الهوائي','epiphyte','نبات يعيش متعلقًا بنبات آخر أو جسم آخر، مثل معظم الحزازيات الصولجانية ونبات قرن الأيل.'],
+ ['الرايزوم','rhizome','ساق سميكة تحت الأرض في الخنشار، وهي عضو لخزن الغذاء.'],
+ ['محفظة الأبواغ','sporangium','التركيب الذي تتكوّن فيه أبواغ الخنشار.'],
+ ['الكيس البوغي (البثرة)','sorus','تكتّل لمحافظ الأبواغ، يقع عادة على السطح السفلي لأوراق الخنشار.'],
+ ['البوغ (مراجعة)','spore','خلية تكاثرية أحادية المجموعة الكروموسومية لها غلاف خارجي صلب، تنتج مخلوقًا جديدًا دون أن تتحد بمشيج.',1]];
+$('#flips').innerHTML=VOC.map(v=>`<button class="flip${v[3]?' rev':''}" aria-pressed="false"><span class="in"><span class="f"><strong>${v[0]}</strong><i>${v[1]}</i><span class="mut" style="font-size:13px">اضغطي للقلب</span></span><span class="b">${v[2]}</span></span></button>`).join('');
+document.querySelectorAll('.flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+
+/* ---------- KWL ---------- */
+['k1','k2','k3'].forEach(id=>{const t=$('#'+id);try{t.value=localStorage.getItem('svp-'+id)||''}catch(e){}
+  t.oninput=()=>{try{localStorage.setItem('svp-'+id,t.value)}catch(e){}}});
+
+/* ---------- groups ---------- */
+const GR=['طحالب خضراء','نباتات لاوعائية','وعائية لابذرية','معرّاة البذور','مغطّاة البذور'];
+const TR=[['حماية الجنين',1],['نسيج وعائي',2],['بذور',3],['أزهار',4]];
+const GTXT=['أقرب أقارب النباتات، لكنها ليست من المملكة النباتية: لا تحمي الجنين.','تحمي الجنين لكنها بلا أنسجة وعائية؛ لذلك تبقى صغيرة.','لها أنسجة وعائية تنقل الماء، لكنها لا تكوّن بذورًا: تتكاثر بالأبواغ. هي موضوع درسنا.','لها أنسجة وعائية وبذور، لكن بلا أزهار.','لها أنسجة وعائية وبذور وأزهار.'];
+let gsel=2;
+function drawGr(){
+  $('#grpChips').innerHTML=GR.map((g,i)=>`<button class="chip" aria-pressed="${i===gsel}" data-i="${i}">${g}</button>`).join('');
+  $('#grpTable').innerHTML=`<tr><th>الخاصية</th>${GR.map((g,i)=>`<th class="${i===gsel?'sel':''}">${g}</th>`).join('')}</tr>`+
+   TR.map(t=>`<tr><td>${t[0]}</td>${GR.map((g,i)=>`<td class="${i===gsel?'sel':''}">${i>=t[1]?'<span class="yes">✓</span>':'<span class="nop">–</span>'}</td>`).join('')}</tr>`).join('');
+  $('#grpTxt').textContent=GTXT[gsel];
+  document.querySelectorAll('#grpChips .chip').forEach(c=>c.onclick=()=>{gsel=+c.dataset.i;drawGr()});
+}
+drawGr();
+
+/* ---------- spore wind sim ---------- */
+const W=$('#windSvg');
+const ZONES=[{x0:20,x1:210,n:'صخر جاف مشمس',ok:0,c:'#a99f93'},{x0:220,x1:430,n:'تربة رطبة ظليلة',ok:1,c:'#5b3b22'},{x0:440,x1:630,n:'طريق إسفلتي',ok:0,c:'#6b6f74'}];
+let sOut=0,sGrow=0,busy=false;
+function windBase(){
+  let s=`<rect width="640" height="300" fill="transparent"/>`;
+  ZONES.forEach(z=>{s+=`<rect x="${z.x0}" y="250" width="${z.x1-z.x0}" height="40" rx="8" fill="${z.c}"/><text x="${(z.x0+z.x1)/2}" y="276" text-anchor="middle" font-size="15" fill="#fff" font-family="IBM Plex Sans Arabic">${z.n}</text>`});
+  s+=`<path d="M300 250 q-6 -30 0 -60" stroke="#2e8b4e" stroke-width="0" fill="none"/>`;
+  s+=lycoStem(560,250,0,0,false)+`<g transform="translate(70 0)">`+lycoStem(0,250,150,4,true)+`</g>`;
+  s+=`<g id="windLines" opacity="0"><path d="M120 60 h80 M140 80 h60 M110 100 h90" stroke="#7aa7c7" stroke-width="3" stroke-linecap="round"/></g><g id="sporeLayer"></g><g id="growLayer"></g>`;
+  W.innerHTML=s;
+}
+windBase();
+function grow(x){const g=document.createElementNS(NS,'g');g.innerHTML=`<path d="M0 -2 C10 -14,22 -4,0 10 C-22 -4,-10 -14,0 -2Z" fill="#4fbf6a" stroke="#2e8b4e"/>`;g.setAttribute('transform',`translate(${x} 248) scale(0)`);$('#growLayer').append(g);
+  let k=0;const step=()=>{k=Math.min(1,k+.06);g.setAttribute('transform',`translate(${x} 244) scale(${k})`);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step);}
+$('#windBtn').onclick=()=>{
+  if(busy)return;busy=true;$('#windLines').setAttribute('opacity','1');
+  const L=$('#sporeLayer'),N=10,sp=[];
+  for(let i=0;i<N;i++){const c=document.createElementNS(NS,'circle');c.setAttribute('r','4');c.setAttribute('fill','#c9b25a');c.setAttribute('stroke','#7a6420');L.append(c);
+    sp.push({c,x:74,y:96,tx:40+Math.random()*580,t:0,sp:.008+Math.random()*.006,ph:Math.random()*6});}
+  const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const tick=()=>{let live=0;sp.forEach(p=>{if(p.t>=1)return;p.t=reduce?1:Math.min(1,p.t+p.sp);live++;
+    const x=p.x+(p.tx-p.x)*p.t+Math.sin(p.t*8+p.ph)*10,y=p.y+(246-p.y)*p.t*p.t-Math.sin(p.t*3.1)*40;
+    p.c.setAttribute('cx',x.toFixed(1));p.c.setAttribute('cy',y.toFixed(1));
+    if(p.t>=1){sOut++;const z=ZONES.find(z=>p.tx>=z.x0&&p.tx<=z.x1)||ZONES[0];if(z.ok){sGrow++;grow(p.tx)}p.c.setAttribute('opacity','.45');}});
+    $('#sOut').textContent=AR(sOut);$('#sGrow').textContent=AR(sGrow);
+    if(live)requestAnimationFrame(tick);else{busy=false;$('#windLines').setAttribute('opacity','0');
+      $('#windMsg').textContent=sGrow?`نما ${AR(sGrow)} من ${AR(sOut)} بوغًا، كلها في التربة الرطبة الظليلة. البيئة المناسبة شرط لنمو البوغ إلى طور مشيجي؛ لذلك تنتج النباتات أعدادًا كبيرة من الأبواغ.`:'لم يستقر أي بوغ في بيئة مناسبة هذه المرة. أطلقي مزيدًا من الأبواغ.';}};
+  requestAnimationFrame(tick);
+};
+$('#windReset').onclick=()=>{if(busy)return;sOut=sGrow=0;$('#sOut').textContent='٠';$('#sGrow').textContent='٠';windBase();$('#windMsg').textContent='اضغطي «هبّت الرياح» وراقبي أين تستقر الأبواغ.'};
+
+/* ---------- lyco parts ---------- */
+{
+  let s=`<rect x="0" y="262" width="360" height="38" fill="#7a5232" opacity=".5" rx="6"/>`;
+  s+=`<g class="hl" data-p="stem"><path d="M40 258 C120 262 220 254 320 258" stroke="#3f7d3a" stroke-width="5" fill="none"/></g>`;
+  s+=`<g class="hl" data-p="root">`;[70,140,210,280].forEach(x=>s+=`<path d="M${x} 260 q-6 14 -2 30 M${x} 260 q8 12 10 26" stroke="#c9a77a" stroke-width="2.4" fill="none"/>`);s+='</g>';
+  s+=`<g class="hl" data-p="leaf">`;[100,180,250].forEach((x,i)=>s+=lycoStem(x,258,120+i*25,i%2?8:-6,false));s+='</g>';
+  s+=`<g class="hl" data-p="cone">`;[100,180,250].forEach((x,i)=>{const h=120+i*25,l=i%2?8:-6,tx=x+l*1.5,ty=258-h;s+=`<ellipse cx="${tx}" cy="${ty-16}" rx="7" ry="18" fill="#c9b25a" stroke="#9c8636"/>`;for(let k=0;k<6;k++)s+=`<path d="M${tx-7} ${ty-28+k*5} h14" stroke="#9c8636" stroke-width="1.2"/>`;});s+='</g>';
+  s+=`<g class="hl" data-p="leaf"><circle cx="306" cy="80" r="40" fill="var(--card)" stroke="var(--g)" stroke-width="2"/><path d="M306 50 C290 70 292 100 306 116 C320 100 322 70 306 50Z" fill="#4f9a45"/><path d="M306 54 V112" stroke="#d6f0c4" stroke-width="2.4"/><text x="306" y="138" text-anchor="middle" font-size="12" fill="currentColor">ورقة حرشفية مكبّرة</text></g>`;
+  $('#lycoSvg').innerHTML=s;
+  const P={stem:['الساق','تكون السيقان متفرعة أو غير متفرعة، وتنمو عموديًّا أو زاحفة على سطح التربة.'],
+    root:['الجذور','للحزازيات الصولجانية جذور حقيقية تنمو من قاعدة الساق.'],
+    leaf:['أشباه الأوراق','تراكيب حرشفية صغيرة تشبه الأوراق، يمتد عرق من النسيج الوعائي في منتصف كل ورقة حرشفية.'],
+    cone:['الحامل البوغي','التراكيب التكاثرية التي تنتج الأبواغ، تكون صولجانية الشكل أو تشبه السنبلة؛ ومنها جاء اسم القسم.']};
+  $('#lycoParts').innerHTML=Object.entries(P).map(([k,v])=>`<button class="chip" aria-pressed="false" data-k="${k}">${v[0]}</button>`).join('');
+  document.querySelectorAll('#lycoParts .chip').forEach(c=>c.onclick=()=>{
+    document.querySelectorAll('#lycoParts .chip').forEach(x=>x.setAttribute('aria-pressed',x===c));
+    const svg=$('#lycoSvg');svg.classList.add('dim');svg.querySelectorAll('.hl').forEach(g=>g.classList.toggle('on',g.dataset.p===c.dataset.k));
+    $('#lycoInfo').innerHTML=`<b>${P[c.dataset.k][0]}:</b> ${P[c.dataset.k][1]}`;});
+}
+{
+  const G=[['ليكوبوديوم Lycopodium','يُعرف أحد أنواعه باسم «مخلب الذئب» (الشكل 5-5). ينتج الأبواغ في حوامل بوغية (مخاريط) بدلًا من البذور، وتتكوّن عند أطراف الفروع.'],
+   ['سيلاجينيلا Selaginella','يحتوي الحامل البوغي فيه على نوعين من الأبواغ: أبواغ كبيرة وأبواغ صغيرة (الشكل 5-6).']];
+  let gi=0;const d=()=>{$('#genChips').innerHTML=G.map((g,i)=>`<button class="chip" aria-pressed="${i===gi}" data-i="${i}">${g[0]}</button>`).join('');$('#genInfo').textContent=G[gi][1];
+    document.querySelectorAll('#genChips .chip').forEach(c=>c.onclick=()=>{gi=+c.dataset.i;d()})};d();
+}
+/* coal stepper */
+{
+  const C=[['غابة قديمة','بعض الصولجانيات القديمة وصل طولها إلى 30 m، وشكّلت جزءًا كبيرًا من الغطاء النباتي للغابات.'],
+   ['موت النباتات ودفنها','عندما مات هذا الغطاء النباتي دُفنت بقاياه طبقات فوق طبقات.'],
+   ['فحم حجري','مع مرور الزمن تحوّلت البقايا وأصبحت جزءًا من الفحم الحجري الذي يستخرجه الإنسان وقودًا.']];
+  let ci=0;
+  const draw=()=>{let s=`<rect y="150" width="600" height="50" fill="#7a5232" opacity=".55"/>`;
+    if(ci===0){[60,150,240,330,420,510].forEach((x,i)=>{s+=`<path d="M${x} 150 V${40+i%2*16}" stroke="#5c4a2a" stroke-width="10"/>`;for(let y=50+i%2*16;y<140;y+=14)s+=`<path d="M${x} ${y} l-22 8 M${x} ${y} l22 8" stroke="#4f9a45" stroke-width="3"/>`;});}
+    if(ci===1){[60,180,300,420].forEach((x,i)=>s+=`<path d="M${x} ${140-i%2*4} h${110}" stroke="#5c4a2a" stroke-width="9" transform="rotate(${i%2?4:-3} ${x} 140)"/>`);s+=`<rect y="100" width="600" height="20" fill="#b68b5d" opacity=".5"/><rect y="70" width="600" height="20" fill="#c9a77a" opacity=".45"/>`;}
+    if(ci===2){s+=`<rect y="40" width="600" height="60" fill="#c9a77a" opacity=".5"/><rect y="100" width="600" height="40" fill="#25211d"/><text x="300" y="126" text-anchor="middle" font-size="16" fill="#fff" font-family="IBM Plex Sans Arabic">طبقة فحم حجري</text>`;}
+    $('#coalSvg').innerHTML=s;$('#coalTxt').innerHTML=`<b>${C[ci][0]}:</b> ${C[ci][1]}`;
+    document.querySelectorAll('#coalSteps i').forEach((e,i)=>e.classList.toggle('on',i<=ci));
+    $('#coalPrev').disabled=ci===0;$('#coalNext').disabled=ci===2;};
+  $('#coalPrev').onclick=()=>{if(ci>0){ci--;draw()}};$('#coalNext').onclick=()=>{if(ci<2){ci++;draw()}};draw();
+}
+
+/* ---------- fern life cycle ---------- */
+{
+  const heart=(x,y,k=1,f='#7fd18f')=>`<path transform="translate(${x} ${y}) scale(${k})" d="M0 -20 C24 -52,62 -20,0 34 C-62 -20,-24 -52,0 -20Z" fill="${f}" stroke="#2e8b4e" stroke-width="2"/>`;
+  const soil=`<rect y="200" width="360" height="60" fill="#7a5232" opacity=".55"/>`;
+  const S=[
+   ['أحادي المجموعة (n)','البوغ','ينطلق البوغ من الكيس البوغي، وعندما يستقر في بيئة رطبة مناسبة ينمو.',()=>{let s=soil;for(let i=0;i<9;i++)s+=`<circle cx="${100+i*20}" cy="${90+Math.sin(i)*24}" r="7" fill="#c9a04a" stroke="#7a6420" stroke-width="2"/>`;return s+`<circle cx="180" cy="196" r="7" fill="#c9a04a" stroke="#7a6420" stroke-width="2"/>`}],
+   ['أحادي المجموعة (n)','الطور المشيجي','نبات دقيق على شكل قلب، أصغر من الدبوس عادة. له تراكيب تكاثرية ذكرية وأخرى أنثوية.',()=>soil+heart(180,150,1.6)+`<g fill="#e07a3a">${[0,1,2].map(i=>`<circle cx="${150+i*12}" cy="${172+i*3}" r="5"/>`).join('')}</g><g fill="#8a4fbf"><path d="M176 112 h8 v16 h-8z"/><path d="M190 108 h8 v16 h-8z"/></g>`+`<text x="96" y="236" font-size="13" fill="#fff">تراكيب ذكرية</text><text x="230" y="236" font-size="13" fill="#fff">تراكيب أنثوية</text>`],
+   ['الإخصاب','الإخصاب','تسبح الأمشاج الذكرية في الماء إلى البيضة فتُخصبها، فيتكوّن زيجوت ثنائي المجموعة (2n).',()=>soil+heart(180,150,1.6)+`<path d="M150 70 q30 10 40 40" stroke="#6aa9d8" stroke-width="16" fill="none" opacity=".5"/>`+[0,1,2].map(i=>`<path d="M${140+i*14} ${70+i*10} q6 -6 12 0 t12 0" stroke="#e07a3a" stroke-width="3" fill="none"/>`).join('')+`<circle cx="194" cy="118" r="9" fill="#8a4fbf"/>`],
+   ['ثنائي المجموعة (2n)','طور بوغي صغير','ينمو الطور البوغي من الطور المشيجي، ويكون معتمدًا عليه لفترة وجيزة حتى يكوّن جذوره وأوراقه.',()=>soil+heart(180,170,1.4)+frond(182,150,70,-10,'#2e8b4e',8)+`<path d="M182 168 q-6 22 -14 36 M182 168 q8 20 16 34" stroke="#c9a77a" stroke-width="2.5" fill="none"/>`],
+   ['ثنائي المجموعة (2n)','طور بوغي ناضج','يكوّن جذورًا وساقًا سميكة تحت الأرض تسمى الرايزوم، وأوراقًا (سعفات) تقوم بالبناء الضوئي. هذا الطور هو السائد.',()=>soil+`<path d="M90 214 C150 206 220 220 290 210" stroke="#6b4a2a" stroke-width="12" stroke-linecap="round" fill="none"/>`+[110,170,230,280].map(x=>`<path d="M${x} 216 q-4 16 -10 30 M${x} 216 q6 16 12 28" stroke="#c9a77a" stroke-width="2" fill="none"/>`).join('')+fern(180,210,150)+`<text x="300" y="196" font-size="13" fill="currentColor">رايزوم</text>`],
+   ['ثنائي المجموعة (2n)','الأكياس البوغية','تتكوّن الأبواغ في محافظ الأبواغ، وتتكتّل المحافظ في أكياس بوغية (بثرات) على السطح السفلي للأوراق، ثم تنطلق الأبواغ فتبدأ الدورة من جديد.',()=>{let s=frond(180,240,220,0,'#2e8b4e',10);for(let i=0;i<10;i++){const y=210-i*19,x=180+i*6;s+=`<circle cx="${x-18+i*.5}" cy="${y}" r="4" fill="#d9661f"/><circle cx="${x+18}" cy="${y-4}" r="4" fill="#d9661f"/>`;}return s;}]];
+  let k=0;
+  $('#cycSteps').innerHTML=S.map(()=>'<i></i>').join('');
+  const d=()=>{const st=S[k];$('#cycSvg').innerHTML=st[3]();$('#cycTag').textContent=st[0];$('#cycTitle').textContent=`${AR(k+1)}. ${st[1]}`;$('#cycTxt').textContent=st[2];
+    document.querySelectorAll('#cycSteps i').forEach((e,i)=>e.classList.toggle('on',i<=k));$('#cycPrev').disabled=k===0;$('#cycNext').textContent=k===S.length-1?'ابدئي الدورة من جديد':'التالي';};
+  $('#cycPrev').onclick=()=>{if(k>0){k--;d()}};$('#cycNext').onclick=()=>{k=(k+1)%S.length;d()};d();
+}
+/* drought */
+{
+  const svg=$('#dryFern');
+  const draw=v=>{const t=v/100,col=`hsl(${40+t*100} ${30+t*35}% ${32+t*8}%)`,droop=(1-t)*45;
+    let s=`<rect y="190" width="320" height="30" fill="#7a5232" opacity="${.35+t*.3}"/>`;
+    [-60,-36,-12,12,36,60].forEach((a,i)=>s+=frond(160,192,130*(i%2?.9:1),a+(a<0?-droop:droop),col,12));
+    svg.innerHTML=s;$('#wv').textContent=AR(v)+'٪';
+    $('#wStatus').textContent=v>55?'ينمو الخنشار ويقوم بعملياته الحيوية بنشاط.':v>20?'يتباطأ النمو مع قلّة الماء.':'تتباطأ عملياته الحيوية جدًّا حتى يبدو ميتًا، لكنه حي: عندما يتوافر الماء يستأنف نموه.';};
+  $('#water').oninput=e=>draw(+e.target.value);draw(80);
+}
+/* frond flip */
+{
+  let under=false;const box=$('#frondBox');
+  const draw=()=>{let s=frond(70,212,240,38,under?'#5d9a62':'#2e8b4e',12);
+    if(under){for(let i=1;i<=12;i++){const t=i/13,u=1-t,L=250,bx=2*u*t*L*.15+t*t*L*.35,by=2*u*t*-L*.5+t*t*-L;const r=38*Math.PI/180;const X=70+bx*Math.cos(r)-by*Math.sin(r),Y=212+bx*Math.sin(r)+by*Math.cos(r);s+=`<circle cx="${(X-9).toFixed(1)}" cy="${(Y-5).toFixed(1)}" r="4.5" fill="#d9661f"/><circle cx="${(X+7).toFixed(1)}" cy="${(Y+8).toFixed(1)}" r="4.5" fill="#d9661f"/>`;}}
+    $('#frondSvg').innerHTML=s;
+    $('#frondInfo').innerHTML=under?'<b>السطح السفلي:</b> النقاط البرتقالية <b>أكياس بوغية (بثرات) sorus</b>؛ كل منها تكتّل من <b>محافظ الأبواغ sporangium</b> التي تتكوّن فيها أبواغ الخنشار. في خنشار عش الطائر تشكّل خطوطًا على السطح السفلي للورقة (الشكل 5-9).':'الأوراق (السعفات) جزء من الطور البوغي، تقوم بالبناء الضوئي، وبها أنسجة وعائية متفرعة، وهي شديدة التباين في الحجم.';};
+  const f=()=>{under=!under;draw()};box.onclick=f;box.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}};draw();
+}
+$('#envs').innerHTML=[['الخنشار المائي Azolla','يعيش تكافليًّا مع البكتيريا الخضراء المزرقة.'],['الخنشار Dryopteris','ينمو على أفضل صورة في البيئات الجافة الظليلة.'],['أشجار الخنشار','تنتشر بشكل كبير في الغابات الاستوائية، ويصل طول بعضها إلى نحو 25 m.'],['قرن الأيل','ينمو نباتًا هوائيًّا على النباتات الأخرى.']].map(e=>`<div class="card"><b>${e[0]}</b>${e[1]}</div>`).join('');
+
+/* ---------- horsetail ---------- */
+{
+  let s=`<rect y="262" width="360" height="38" fill="#7a5232" opacity=".5" rx="6"/>`;
+  s+=`<g class="hl" data-p="green">${horsetail(110,262,200)}</g>`;
+  s+=`<g class="hl" data-p="repro"><path d="M240 262 V110" stroke="#d9c7a3" stroke-width="9" stroke-linecap="round"/>${[150,190,230].map(y=>`<path d="M234 ${y} h12" stroke="#8a6d3b" stroke-width="3"/>`).join('')}</g>`;
+  s+=`<g class="hl" data-p="cone"><ellipse cx="240" cy="88" rx="13" ry="28" fill="#a8864e"/>${[0,1,2,3,4,5].map(i=>`<path d="M228 ${70+i*7} h24" stroke="#6e5530" stroke-width="1.4"/>`).join('')}</g>`;
+  s+=`<g class="hl" data-p="scale"><circle cx="305" cy="200" r="38" fill="var(--card)" stroke="var(--g)" stroke-width="2"/><rect x="295" y="166" width="20" height="68" fill="#4f9a45"/>${[0,1,2,3].map(i=>`<path d="M${298+i*5} 170 v60" stroke="#2f5f2a" stroke-width="1.4"/>`).join('')}<path d="M291 200 h28" stroke="#2f5f2a" stroke-width="3"/>${[0,1,2,3,4].map(i=>`<path d="M${293+i*6} 200 l2 -9" stroke="#6e5530" stroke-width="2"/>`).join('')}<text x="305" y="252" text-anchor="middle" font-size="12" fill="currentColor">عقدة مكبّرة</text></g>`;
+  $('#horseSvg').innerHTML=s;
+  const P={green:['الساق الخضرية','ساق خضراء تقوم بالبناء الضوئي، عليها دوائر من الفروع.'],
+    repro:['الساق التكاثرية','ساق ثانية في الطور البوغي تحمل المخروط في قمتها.'],
+    cone:['المخروط','يُنتج ذيل الحصان الأبواغ في مخاريط عند قمة الساق التكاثرية، كما في الحزازيات الصولجانية. وعندما تنطلق الأبواغ في بيئة مناسبة تنمو إلى نبات مشيجي.'],
+    scale:['الساق والأوراق الحرشفية','الساق جوفاء مضلّعة، عليها دوائر من أوراق حرشفية صغيرة عند كل عقدة.']};
+  $('#horseParts').innerHTML=Object.entries(P).map(([k,v])=>`<button class="chip" aria-pressed="false" data-k="${k}">${v[0]}</button>`).join('');
+  document.querySelectorAll('#horseParts .chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('#horseParts .chip').forEach(x=>x.setAttribute('aria-pressed',x===c));
+    const sv=$('#horseSvg');sv.classList.add('dim');sv.querySelectorAll('.hl').forEach(g=>g.classList.toggle('on',g.dataset.p===c.dataset.k));
+    $('#horseInfo').innerHTML=`<b>${P[c.dataset.k][0]}:</b> ${P[c.dataset.k][1]}`;});
+}
+{
+  let r=`<rect x="10" y="44" width="300" height="34" rx="17" fill="#4f9a45"/>`;
+  for(let x=24;x<300;x+=12)r+=`<path d="M10 ${50} M${x} 46 v30" stroke="#2f5f2a" stroke-width="1.2" opacity=".7"/>`;
+  for(let i=0;i<60;i++)r+=`<circle cx="${14+Math.random()*292}" cy="${48+Math.random()*26}" r="1.1" fill="#e9f5df"/>`;
+  [90,190].forEach(x=>r+=`<path d="M${x} 42 v38" stroke="#2f5f2a" stroke-width="4"/>`);
+  $('#rubSvg').innerHTML=r;
+  let dist=0,last=null,done=false;const box=$('#rubBox');
+  box.onpointerdown=e=>{last=e.clientX;box.setPointerCapture(e.pointerId)};
+  box.onpointermove=e=>{if(last===null||done)return;dist+=Math.abs(e.clientX-last);last=e.clientX;const p=Math.min(100,dist/12);$('#rubBar').style.width=p+'%';
+    $('#rubTxt').textContent=p<40?'تشعرين بخشونة على الساق…':p<100?'الخشونة واضحة! ما سببها؟':'';
+    if(p>=100){done=true;$('#rubTxt').innerHTML='يحتوي ذيل الحصان على مادة كاشطة تسمى <b>السيليكا</b>؛ لذلك كان يُستعمل قديمًا في تنظيف القدور وأواني الطبخ، ومن أسمائه الشائعة «نباتات التنظيف».';}};
+  box.onpointerup=box.onpointercancel=()=>{last=null};
+}
+
+/* ---------- sorting ---------- */
+{
+  const OPT=['الصولجانية','السرخسيات','كلاهما'];
+  const ST=[['تُسمى أيضًا الصنوبريات الأرضية',0],['لها أشباه أوراق حرشفية يمتد في منتصف كل منها عرق وعائي',0],['شكّلت بقاياها القديمة جزءًا من الفحم الحجري (حسب الدرس)',0],['أوراقها سعفات بها أنسجة وعائية متفرعة',1],['تتكتّل محافظ الأبواغ في بثرات على السطح السفلي للأوراق',1],['لها ساق أرضية تخزن الغذاء تسمى الرايزوم',1],['تضم ذيل الحصان ذا الساق الجوفاء المضلّعة',1],['نباتات لها أنسجة وعائية وتتكاثر بالأبواغ',2],['الطور البوغي هو السائد',2]];
+  let right=0,ans=0;
+  $('#sorts').innerHTML=ST.map((s,i)=>`<div class="card sort" data-i="${i}"><span>${s[0]}</span><div class="opts">${OPT.map((o,j)=>`<button class="chip opt" data-j="${j}">${o}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
+  document.querySelectorAll('.sort').forEach(row=>{const a=ST[row.dataset.i][1];
+    row.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(row.dataset.done)return;row.dataset.done=1;ans++;const j=+b.dataset.j,ok=j===a;if(ok)right++;
+      b.classList.add(ok?'right':'wrong');if(!ok)row.querySelector(`[data-j="${a}"]`).classList.add('right');row.classList.add(ok?'ok':'bad');
+      const fb=row.querySelector('.fb');fb.hidden=false;fb.textContent=ok?'إجابة صحيحة.':`الإجابة: ${OPT[a]}.`;
+      if(ans===ST.length)$('#sortScore').textContent=`صنّفتِ ${AR(right)} من ${AR(ST.length)} تصنيفًا صحيحًا.`;});});
+}
+
+/* ---------- quiz ---------- */
+{
+  const Q=[
+   ['ما الذي يجعل النباتات الوعائية اللابذرية أكبر حجمًا وأفضل تكيّفًا للبيئات الجافة من النباتات اللاوعائية؟',['احتواؤها على أنسجة وعائية','إنتاجها البذور','احتواؤها على أزهار','عيشها في الماء دائمًا'],0,'الأنسجة الوعائية تنقل الماء والمواد المذابة خلال جسم النبات كأنابيب الماء.'],
+   ['الحامل البوغي هو:',['ساق أرضية تخزن الغذاء','تجمّع متراص من التراكيب الحاملة للأبواغ','بذرة صغيرة','مشيج ذكري'],1,'يحمله الطور البوغي في بعض النباتات الوعائية اللابذرية، وتنتشر أبواغه بالرياح.'],
+   ['النبات الهوائي هو نبات:',['ينمو في الهواء دون تربة ولا سند','يعيش متعلقًا بنبات آخر أو جسم آخر','يعيش في الماء','ليس له أنسجة وعائية'],1,'معظم الحزازيات الصولجانية نباتات هوائية، ومثلها نبات قرن الأيل.'],
+   ['ما الأهمية الاقتصادية للنباتات الصولجانية القديمة؟',['تُصنع منها الأقمشة','كوّنت بقاياها جزءًا من الفحم الحجري','تُستعمل في تنظيف القدور','تُستخرج منها السيليكا'],1,'تحوّلت بقايا غاباتها القديمة مع الزمن إلى جزء من الفحم الحجري المستعمل وقودًا.'],
+   ['ما الطور السائد في الحزازيات الصولجانية والسرخسيات؟',['الطور المشيجي','الطور البوغي','الطوران متساويان','لا يوجد تعاقب أجيال'],1,'على عكس الحزازيات الحقيقية التي يسود فيها الطور المشيجي.'],
+   ['الرايزوم في الخنشار هو:',['ورقة تقوم بالبناء الضوئي','ساق سميكة تحت الأرض تخزن الغذاء','كيس بوغي','الطور المشيجي'],1,'عندما يبدأ النمو يتحلل الغذاء المخزّن فيه ليحرر الطاقة اللازمة.'],
+   ['أين تقع الأكياس البوغية (البثرات) عادة في الخنشار؟',['على الجذور','على السطح السفلي للأوراق','داخل الرايزوم','على الطور المشيجي'],1,'كل كيس بوغي تكتّل من محافظ الأبواغ.'],
+   ['لماذا يعتمد الطور البوغي الصغير للخنشار على الطور المشيجي في البداية؟',['لأنه لا يحتاج إلى غذاء أبدًا','لأنه ينمو منه ولم يكوّن بعد جذورًا وأوراقًا تكفيه','لأنه أكبر من الطور المشيجي','لأنه يعيش في الهواء'],1,'يعتمد عليه لفترة وجيزة حتى يكوّن جذوره وأوراقه فيستقل.'],
+   ['لماذا سُمّي ذيل الحصان «نباتات التنظيف»؟',['لأنه ينمو قرب الماء','لأن ساقه تحتوي على السيليكا الكاشطة','لأن رائحته عطرية','لأنه يمتص الأوساخ من التربة'],1,'كان يُستعمل قديمًا في تنظيف القدور وأواني الطبخ.']];
+  let first=0,answered=0;
+  $('#qs').innerHTML=Q.map((q,i)=>`<div class="card q" data-i="${i}"><b>${AR(i+1)}. ${q[0]}</b><div class="opts">${q[1].map((o,j)=>`<button class="chip opt" data-j="${j}">${o}</button>`).join('')}</div><p class="why" hidden></p></div>`).join('');
+  document.querySelectorAll('.q').forEach(card=>{const q=Q[card.dataset.i];let tried=false;
+    card.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(card.dataset.done)return;const j=+b.dataset.j,ok=j===q[2];
+      if(!tried){tried=true;answered++;if(ok)first++;}
+      b.classList.add(ok?'right':'wrong');const w=card.querySelector('.why');w.hidden=false;
+      if(ok){card.dataset.done=1;w.textContent='صحيح. '+q[3];}else{b.disabled=true;w.textContent='حاولي مرة أخرى.';}
+      if(answered===Q.length&&!$('#result').dataset.shown){$('#result').dataset.shown=1;finish();}});});
+  function finish(){const r=$('#result');r.hidden=false;const pct=Math.round(first/Q.length*100);
+    r.innerHTML=`<span class="mut">درجتك من المحاولة الأولى</span><b>${AR(first)} / ${AR(Q.length)}</b><p style="margin:0">${pct>=80?'أحسنتِ! أتقنتِ خصائص النباتات الوعائية اللابذرية.':pct>=50?'جيد. راجعي الأقسام التي أخطأتِ في أسئلتها.':'راجعي الدرس ثم أعيدي المحاولة لاحقًا.'}</p><p class="note">عودي إلى خانة «ماذا تعلّمت؟» في جدول التعلّم.</p>`;
+    if(!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:pct,tasks:Q.length},'*')}catch(e){}}}
+}
+}
+</script>
+</body>
+</html>
