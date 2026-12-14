@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مستويات بناء جسم الحيوان</title>
+<meta name="claude:search" content="درس أحياء تفاعلي باللغة العربية عن مستويات بناء جسم الحيوان: الأنسجة، والتناظر، وتجاويف الجسم، وبدائية الفم وثانوية الفم، والتقسيم. تستكشف الطالبة مخطط العلاقات التركيبية التصنيفية، وتقطع الحيوانات بمستويات لتختبر تناظرها، وتقارن مقاطع عرضية ملوّنة بالطبقات الجنينية، وتتابع التكوين الجنيني خطوة بخطوة، ثم تجيب عن أسئلة التقويم. صفحة بألوان البحر الفيروزية والمرجانية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* IDEA: كرّاسة عالم الحيوان — فيروزي البحر، مرجاني للتمييز، وألوان الطبقات الجنينية الثلاث (أزرق فاتح، أحمر، بيج) كما في الكتاب */
+:root{color-scheme:light dark;--bg:light-dark(#f4f8f7,#0c1617);--card:light-dark(#fff,#142224);--ink:light-dark(#14211f,#e4efed);--mut:light-dark(#4f615e,#a3b5b2);--line:light-dark(#d9e4e2,#26393b);--g:light-dark(#0f6e6a,#5fd0c6);--g2:light-dark(#0b4a47,#a5ebe3);--gl:light-dark(#e1f1ee,#17302f);--acc:light-dark(#c9512f,#ff9a74);--ok:light-dark(#1f7a3a,#6fd27a);--no:light-dark(#b3261e,#ff8a80);--ecto:#8fcde3;--meso:#d4465a;--endo:#e8cfa2;--fluid:light-dark(#d8eff8,#20414c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:1.25;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(26px,4vw,34px);color:var(--g2)}h3{font-size:20px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1040px;margin:auto}.alt{background:light-dark(#e8f2f0,#101d1e)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.btn{font:600 16px "IBM Plex Sans Arabic",sans-serif;min-height:44px;padding:8px 18px;border-radius:12px;border:1.5px solid var(--g);background:var(--g);color:light-dark(#fff,#0c1617);cursor:pointer}
+.btn.o{background:transparent;color:var(--g)}.btn:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.mut{color:var(--mut)}.tag{display:inline-block;font-size:14px;background:var(--gl);color:var(--g2);border-radius:99px;padding:2px 12px}.note{font-size:14px;color:var(--mut)}
+.fig svg{display:block;width:100%;height:auto}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:start}
+.chips,.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.chips{margin:8px 0}
+.chip{min-height:44px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:15px "IBM Plex Sans Arabic";cursor:pointer}
+.chip[aria-pressed=true]{background:var(--g);border-color:var(--g);color:light-dark(#fff,#0c1617)}
+.chip.right{background:var(--ok);border-color:var(--ok);color:light-dark(#fff,#0c1617)}.chip.wrong{background:var(--no);border-color:var(--no);color:#fff}
+.info{background:var(--gl);border-radius:14px;padding:12px 14px;margin-top:10px;min-height:80px}
+.reveal{margin-top:10px}.reveal summary{cursor:pointer;color:var(--g);font-weight:600;min-height:44px;display:flex;align-items:center}
+.status{font-weight:600}input[type=range]{width:100%;height:44px;accent-color:var(--g)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(180deg,light-dark(#d6efea,#0f2a2b),var(--bg));padding-bottom:0}
+.hero h1{font-size:clamp(34px,6vw,52px);color:var(--g2);line-height:1.08}
+.hero p{max-width:64ch;margin:0}
+nav.scroll{position:sticky;top:0;z-index:5;display:flex;gap:6px;padding:8px max(5vw,16px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
+@media(min-width:900px){nav.scroll{justify-content:center;flex-wrap:wrap}}
+</style>
+<header class="band hero">
+  <div class="wrap" style="display:grid;gap:8px">
+    <span class="tag">الأحياء · الدرس 6-2</span>
+    <h1>مستويات بناء جسم الحيوان</h1>
+    <p>كيف يعرف العلماء أن الدودة أقرب إلى الحلزون منها إلى قنديل البحر؟ يقرؤون «مخطط بناء» كل جسم: هل له أنسجة؟ ما نوع تناظره؟ هل فيه تجويف؟ وكيف تكوّن فمه؟ في هذا الدرس تقطعين الحيوانات بمستويات، وتفتحين مقاطعها، وتتابعين نمو أجنتها.</p>
+    <div class="fig"><svg id="heroSvg" viewBox="0 0 900 300" role="img" aria-label="حيوانات من شعب مختلفة: إسفنج وقنديل بحر ودودة مفلطحة ودودة أرض وحلزون ونجم بحر وطائر"></svg></div>
+  </div>
+</header>
+<nav class="scroll" aria-label="أقسام الدرس">
+  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#plans">مستويات البناء</a><a href="#clad">مخطط العلاقات</a><a href="#sym">التناظر</a><a href="#cav">تجاويف الجسم</a><a href="#dev">التكوين الجنيني</a><a href="#seg">التقسيم</a><a href="#lab">التجربة 6-2</a><a href="#quiz">التقويم</a>
+</nav>
+
+<style>
+.goals{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.goals a{display:block;text-decoration:none;color:inherit}.goals b{display:block;color:var(--g);font-family:"Readex Pro";font-size:15px}
+</style>
+<section class="band" id="goals"><div class="wrap">
+  <h2>الأهداف</h2>
+  <p class="mut">بعد هذا الدرس ستكونين قادرة على أن:</p>
+  <div class="goals">
+    <a class="card" href="#clad"><b>الهدف الأول</b>توضّحي كيف تُوظَّف الصفات التشريحية في مستويات بناء أجسام الحيوانات في التصنيف.</a>
+    <a class="card" href="#cav"><b>الهدف الثاني</b>تبيّني كيف تُوظَّف التجاويف الجسمية في تصنيف الحيوانات.</a>
+    <a class="card" href="#dev"><b>الهدف الثالث</b>تميّزي بين نوعي النمو الجنيني للحيوانات الحقيقية التجويف الجسمي (السيلومي).</a>
+  </div>
+</div></section>
+
+<style>
+.flips{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr))}
+.flip{perspective:900px;border:0;background:none;padding:0;min-height:170px;cursor:pointer;font:inherit;color:inherit;text-align:start}
+.flip .in{position:relative;display:block;height:100%;min-height:170px;transition:transform .5s;transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;padding:16px;display:flex;flex-direction:column;justify-content:center;gap:4px;border:1px solid var(--line)}
+.flip .f{background:var(--card)}.flip .f strong{font-family:"Readex Pro";font-size:20px;color:var(--g2)}.flip .f i{font-style:normal;color:var(--mut);font-size:14px;direction:ltr;text-align:end}
+.flip .b{background:var(--gl);transform:rotateY(180deg);font-size:15px;line-height:1.6}
+.flip.rev .f{background:light-dark(#fde9e1,#2e1d17)}
+.use{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));margin-top:16px}
+</style>
+<section class="band alt" id="vocab"><div class="wrap">
+  <h2>المفردات</h2>
+  <p class="mut">اضغطي على كل بطاقة لتقلبيها. البطاقة المرجانية مراجعة لمفردة سابقة.</p>
+  <div class="flips" id="flips"></div>
+  <div class="use">
+    <div class="card"><h3>المستوى Plane: الاستعمال العلمي</h3><p style="margin:0">خط وهمي يقسم الجسم إلى جزأين. فالأرنب يُقسَم جسمه إلى جزأين: ظهري وبطني، بخط وهمي مُنصِّف.</p></div>
+    <div class="card"><h3>الاستعمال الشائع</h3><p style="margin:0">مستوى الشيء يعني مقداره، كأن نقول: مستوى الطالبة في القراءة ممتاز.</p></div>
+  </div>
+</div></section>
+
+<style>
+.trio{display:grid;gap:10px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.trio .card{text-align:center;padding:10px}.trio svg{width:100%;max-width:150px;height:auto;margin:auto;display:block}
+.shelf{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));margin-top:10px}
+.shelf div{border-radius:12px;padding:10px;background:var(--gl);font-size:15px}.shelf b{display:block;font-family:"Readex Pro";color:var(--g2)}
+</style>
+<section class="band" id="plans"><div class="wrap">
+  <h2>لماذا نقرأ «مخطط بناء» الجسم؟</h2>
+  <div class="two">
+    <div>
+      <p style="margin-top:0"><b>الربط مع الحياة:</b> يصنّف الناس الأشياء في مجموعات بناءً على صفاتها المشتركة. فإذا أردتِ أن تشتري كتابًا في علم الحشرات فلن تبحثي عنه بين كتب الأدب. وكذلك يصنّف علماء الأحياء الحيوانات في مجموعات لأن لها صفات متشابهة.</p>
+      <div class="shelf">
+        <div><b>رف الكتب العلمية</b>كتاب الحشرات هنا</div>
+        <div><b>رف الكتب الأدبية</b>لن تجديه هنا</div>
+      </div>
+      <p>تُوظَّف <b>الصفات التشريحية</b> في مستويات بناء أجسام الحيوانات في التصنيف: فالحيوانات التي ليس لها أنسجة تُجمع في مجموعة منفصلة عن التي لها أنسجة، وذات الأجسام المقسّمة في مجموعة غير التي أجسامها غير مقسّمة.</p>
+      <p>ما زال كثير من العلماء يستخدمون هذه العلاقات التركيبية التقليدية التي قُسِّمت بموجبها الحيوانات إلى شُعب. لكن <b>البيانات الجزيئية</b> (مقارنة DNA و RNA الرايبوسومي والبروتينات) أظهرت علاقات أخرى؛ فقد تكون العلاقة بين مفصليات الأرجل والديدان الأسطوانية، وبين الديدان المفلطحة والدوّارات، أكثر مما توحي به صفاتها التشريحية.</p>
+    </div>
+    <div class="card">
+      <h3>الشكل 7-6: ثلاثة حيوانات مختلفة المظهر</h3>
+      <div class="trio" id="trio"></div>
+      <p class="mut" style="margin:8px 0 0">على الرغم من اختلافها الكبير، تشترك جميعًا في صفات تضعها في <b>شعبة الحبليات</b>.</p>
+      <details class="reveal"><summary>ماذا قرأت؟ ما أهمية دراسة مخطط العلاقات التركيبية التصنيفية؟</summary><p style="margin:0">يبيّن المخطط الصفات المشتركة بين الشُّعب ونقاط تفرّعها، فيساعدنا على تصنيف الحيوانات ومعرفة مدى قرابة بعضها من بعض اعتمادًا على مستويات بناء أجسامها.</p></details>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.clad text{font-family:"IBM Plex Sans Arabic";fill:currentColor}
+.clad .tip{cursor:pointer}
+.cladbox{background:light-dark(#f7fbfa,#0f1c1d);border-radius:16px}
+</style>
+<section class="band alt" id="clad"><div class="wrap">
+  <h2>مخطط العلاقات التركيبية التصنيفية</h2>
+  <p>كل نقطة تفرّع في المخطط (الشكل 8-6) هي صفة تشريحية جديدة. تتبّعي الفروع من «تركيب الجسم» في الأسفل حتى الشعب العشر في الأعلى.</p>
+  <div class="card">
+    <p class="mut" style="margin-top:0"><b>اختاري شعبة</b> لتري طريقها في المخطط والصفات التي تحملها:</p>
+    <div class="chips" id="phyChips"></div>
+    <p class="mut" style="margin:0"><b>أو اختاري صفة</b> لتري كل الشعب التي تشترك فيها:</p>
+    <div class="chips" id="trChips"></div>
+    <div class="scroll"><div class="fig clad cladbox" style="min-width:620px"><svg id="cladSvg" viewBox="0 0 720 470" role="img" aria-label="مخطط العلاقات التركيبية التصنيفية للشعب الحيوانية العشر"></svg></div></div>
+    <div class="info" id="cladInfo" aria-live="polite">اختاري شعبة أو صفة.</div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>الأنسجة Tissues: أول نقطة تفرّع</h3>
+    <p style="margin-top:0">يُعدّ تكوّن الأنسجة الصفة التشريحية الأولى التي أشارت إلى اختلاف رئيس في مستويات بناء الجسم. اختاري «أنسجة» في المخطط: كل الشعب تضيء إلا واحدة.</p>
+    <h3 style="margin-top:14px">استنتجي: أي الشعب أكثر صلة بشعبة مفصليات الأرجل؟</h3>
+    <div class="chips" id="arthQ"></div>
+    <p id="arthFb" aria-live="polite" style="margin:0"></p>
+  </div>
+</div></section>
+
+<style>
+.symgrid{display:grid;gap:16px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+@media(max-width:760px){.symgrid{grid-template-columns:1fr}}
+.cutbox{background:light-dark(#eef7fb,#0f2026);border-radius:16px;max-width:380px;margin:auto}
+.res{font-weight:600;min-height:3.2em}
+.sorts{display:grid;gap:10px}
+.sort{display:grid;gap:8px;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+@media(max-width:640px){.sort{grid-template-columns:1fr}}
+.sort .opts{display:flex;gap:6px;flex-wrap:wrap}.sort.ok{border-color:var(--ok)}.sort.bad{border-color:var(--no)}.sort .fb{grid-column:1/-1;font-size:15px;margin:0}
+</style>
+<section class="band" id="sym"><div class="wrap">
+  <h2>التناظر Symmetry</h2>
+  <p>نقطة التفرّع التالية بعد الأنسجة هي <b>التناظر</b>: التشابه أو الاتزان بين تراكيب جسم المخلوق الحي. ويمكّن نوع التناظر الحيوانَ من الحركة بطرائق معينة.</p>
+  <div class="card">
+    <h3>تجربة: اقطعي الحيوان بمستوى</h3>
+    <div class="symgrid">
+      <div>
+        <p class="mut" style="margin-top:0">١. اختاري حيوانًا (منظر علوي):</p>
+        <div class="chips" id="animChips"></div>
+        <p class="mut" style="margin-bottom:0">٢. اختاري اتجاه المستوى الذي يمر بالمركز:</p>
+        <div class="chips" id="angChips"></div>
+        <p class="note" style="margin:0">الخط المرجاني المتقطّع هو صورة أحد النصفين في المرآة. إذا انطبق على النصف الآخر فالنصفان متماثلان.</p>
+        <p class="res" id="symRes" aria-live="polite"></p>
+        <p id="symAll" class="mut" style="margin:0"></p>
+      </div>
+      <div class="fig cutbox"><svg id="cutSvg" viewBox="0 0 300 300" role="img" aria-label="الحيوان المختار ومستوى القطع وصورته في المرآة"></svg></div>
+    </div>
+  </div>
+  <div class="two" style="margin-top:16px">
+    <div class="card"><h3>عديم التناظر Asymmetry</h3><p style="margin:0">لا يحتوي <b>الإسفنج</b> (الشكل 9-6) على أنسجة، وشكله غير منتظم؛ فلا يملك تناظرًا أو انتظامًا في تراكيب جسمه. أما الحيوانات التي لها أنسجة فقد تكون شعاعية أو جانبية التناظر.</p></div>
+    <div class="card"><h3>التناظر الشعاعي Radial symmetry</h3><p style="margin:0">يمكن تقسيم الحيوان عبر <b>أي مستوى</b> يمر من خلال محوره المركزي إلى نصفين متساويين، مثل قنديل البحر. تخرج اللوامس من فمه في جميع الاتجاهات، فيرصد الفرائس التي تتحرك من أي اتجاه ويمسك بها. وأغلب هذه الحيوانات تنمو من <b>طبقتين</b> جنينيتين: خارجية وداخلية.</p></div>
+    <div class="card"><h3>التناظر الجانبي Bilateral symmetry</h3><p style="margin:0">يمكن تقسيم الحيوان إلى نصفين متماثلين كل منهما صورة للآخر في المرآة، <b>على طول واحد فقط</b> من الفم إلى نهاية الجسم وعبر المحور المركزي، مثل الطائر الطنّان. ولجميع هذه الحيوانات <b>ثلاث</b> طبقات خلوية جنينية: خارجية وداخلية ومتوسطة.</p></div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h3>تميّز الرأس Cephalization</h3>
+    <div class="symgrid">
+      <div>
+        <p style="margin-top:0">للحيوانات ذات التناظر الجانبي طرف <b>أمامي</b> anterior أو رأس، وطرف <b>خلفي</b> posterior أو ذيل. ويتركز النسيج العصبي وأعضاء الحس في الجهة الأمامية، وهذا هو <b>تميّز الرأس</b>؛ فهي تتحرك غالبًا والطرف الأمامي في المقدمة، باحثة عن الغذاء ومستكشفة المؤثرات. ولها كذلك جانبان: <b>ظهري</b> dorsal و<b>بطني</b> ventral.</p>
+        <div class="chips" id="dirChips"></div>
+        <div class="info" id="dirInfo" aria-live="polite" style="min-height:56px">اضغطي على اتجاه.</div>
+      </div>
+      <div class="fig"><svg id="dirSvg" viewBox="0 0 360 220" role="img" aria-label="حيوان جانبي التناظر من الجانب، مع الجهات الأمامية والخلفية والظهرية والبطنية"></svg></div>
+    </div>
+  </div>
+
+  <h3 style="margin-top:22px">نشاط: ما نوع تناظر كل حيوان؟</h3>
+  <div class="sorts" id="symSort"></div>
+  <p class="status" id="symScore"></p>
+</div></section>
+
+<style>
+.cs{display:grid;gap:16px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center}
+@media(max-width:760px){.cs{grid-template-columns:1fr}}
+.key{display:flex;flex-wrap:wrap;gap:6px}
+.key button{display:flex;align-items:center;gap:8px}.key i{width:18px;height:18px;border-radius:50%;display:inline-block;border:1px solid #0003}
+.dimmable .ly{transition:opacity .3s}.dimmable.dim .ly{opacity:.15}.dimmable.dim .ly.on{opacity:1}
+.guts{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.guts .card{text-align:center;padding:10px}
+</style>
+<section class="band alt" id="cav"><div class="wrap">
+  <h2>تجاويف الجسم Body cavities</h2>
+  <p>لمعرفة نقطة التفرّع التالية، ننظر إلى ما يحويه جسم الحيوان ذي التناظر الجانبي من <b>قناة هضمية</b> تهضم الطعام وتمتصه وتخزّنه وتتخلص من غير المهضوم. وهذه القناة إمّا كيس داخل الجسم، أو أنبوب يمر في الجسم.</p>
+  <div class="card">
+    <h3>كيس أم أنبوب؟</h3>
+    <div class="guts">
+      <div class="card"><svg id="sacSvg" viewBox="0 0 200 170" role="img" aria-label="قناة هضمية كيسية بفتحة واحدة"></svg><b>تركيب كيسي</b><br><span class="mut" style="font-size:15px">فتحة واحدة هي الفم: يُدخل الغذاء ويُخرج الفضلات.</span></div>
+      <div class="card"><svg id="tubeSvg" viewBox="0 0 200 170" role="img" aria-label="قناة هضمية أنبوبية بفتحتين"></svg><b>تركيب أنبوبي</b><br><span class="mut" style="font-size:15px">فتحتان عند طرفي القناة: الفم والشرج.</span></div>
+    </div>
+    <div class="row" style="margin-top:10px;justify-content:center"><button class="btn" id="feedBtn">قدّمي الغذاء</button></div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h3>افتحي مقطعًا عرضيًّا (الشكل 10-6)</h3>
+    <div class="chips" id="cavChips"></div>
+    <div class="cs">
+      <div class="fig dimmable" id="csWrap"><svg id="csSvg" viewBox="0 0 300 300" role="img" aria-label="مقطع عرضي يبين الطبقات الجنينية والتجويف"></svg></div>
+      <div>
+        <h3 id="cavT" style="margin-bottom:4px"></h3>
+        <p id="cavP" style="margin-top:0"></p>
+        <p class="mut" style="margin-bottom:4px">المفتاح: اضغطي على طبقة لإبرازها.</p>
+        <div class="key" id="layerKey"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="two" style="margin-top:16px">
+    <div class="card"><h3>لماذا يهمّ التجويف الحقيقي؟</h3><p style="margin:0">التجويف الجسمي الحقيقي (السيلوم) coelom تجويف مملوء بسائل بين القناة الهضمية وجدار الجسم الخارجي، تبطّنه أنسجة من الطبقة الوسطى وتغلّف الأعضاء. خلقه الله في معظم الحيوانات الجانبية التناظر، ومنها الحشرات والأسماك. ويتيح تكوين تراكيب جسمية أكبر وأكثر تخصصًا، وأعضاء وأجهزة أكثر كفاءة، مثل <b>جهاز الدوران والجهاز العضلي</b>، فتزداد أحجامها وتصبح أكثر نشاطًا.</p></div>
+    <div class="card"><h3>وفي عديمة التجويف؟</h3><p style="margin:0">لها جسم مصمت غير ممتلئ بسوائل بين القناة الهضمية وجدار الجسم؛ لذا <b>تنتشر المواد الغذائية والفضلات من خلية إلى أخرى</b>؛ لعدم وجود جهاز الدوران. وفي الكاذبة التجويف تحدّ الطبقة الداخلية من تعقّد الأنسجة والأعضاء والأجهزة، لأن التجويف يفصل الطبقة الوسطى عنها.</p></div>
+  </div>
+
+  <h3 style="margin-top:22px">نشاط: حقيقي أم كاذب أم عديم التجويف؟</h3>
+  <div class="sorts" id="cavSort"></div>
+  <p class="status" id="cavScore"></p>
+</div></section>
+
+<style>
+.emb{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.emb .card{padding:10px;text-align:center}.emb h3{font-size:17px;margin:0}
+.steps{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:10px 0}
+.steps button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--g);background:var(--card);color:var(--g);font:700 16px "Readex Pro";cursor:pointer}
+.steps button[aria-current=true]{background:var(--g);color:light-dark(#fff,#0c1617)}
+.legend{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;font-size:14px}.legend i{width:14px;height:14px;border-radius:50%;display:inline-block;vertical-align:-2px;margin-inline-end:4px}
+</style>
+<section class="band" id="dev"><div class="wrap">
+  <h2>التكوين الجنيني في ذوات التجويف الجسمي الحقيقي</h2>
+  <div class="two">
+    <div>
+      <p style="margin-top:0">تتفرّع الحيوانات ذات التجويف الجسمي الحقيقي في خطين رئيسين (الشكل 11-6)، ويحدّد علماء الأحياء الصلة بينها بناءً على أنماط تكوينها الجنيني:</p>
+      <p><b style="color:var(--acc)">بدائية الفم protostomes:</b> يتكوّن الفم من <b>أول فتحة</b> في الجاسترولا. مثل القواقع ودودة الأرض والعناكب.</p>
+      <p style="margin-bottom:0"><b style="color:var(--g)">ثانوية الفم deuterostomes:</b> يتكوّن <b>الشرج</b> من الفتحة الأولى، ويتكوّن الفم لاحقًا من فتحة أخرى. مثل قنفذ البحر والكلاب والطيور.</p>
+    </div>
+    <div class="card">
+      <h3>مقارنة سريعة</h3>
+      <div class="sorts" style="gap:6px" id="pdTable"></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>تابعي نمو الجنينين خطوة بخطوة (الشكل 12-6)</h3>
+    <div class="steps" id="stepBtns"></div>
+    <div class="emb">
+      <div class="card"><h3 style="color:var(--acc)">بدائية الفم</h3><svg id="protoSvg" viewBox="0 0 260 250" role="img" aria-label="الجنين في بدائية الفم"></svg><p id="protoCap" style="margin:0;font-size:15px"></p></div>
+      <div class="card"><h3 style="color:var(--g)">ثانوية الفم</h3><svg id="deutSvg" viewBox="0 0 260 250" role="img" aria-label="الجنين في ثانوية الفم"></svg><p id="deutCap" style="margin:0;font-size:15px"></p></div>
+    </div>
+    <div class="info" id="stepTxt" aria-live="polite" style="min-height:60px"></div>
+    <div class="legend" style="margin-top:8px"><span><i style="background:var(--ecto)"></i>الطبقة الخارجية</span><span><i style="background:var(--meso)"></i>الطبقة الوسطى</span><span><i style="background:var(--endo)"></i>الطبقة الداخلية</span></div>
+    <div class="row" style="justify-content:center;margin-top:8px"><button class="btn o" id="prevS">السابقة</button><button class="btn" id="nextS">التالية</button></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>ماذا قرأت؟ هل تستطيعين معرفة ما إذا كان الحصان من بدائيات الفم أم من ثانويات الفم؟</h3>
+    <div class="chips" id="horseQ"></div>
+    <p id="horseFb" aria-live="polite" style="margin:0"></p>
+  </div>
+  <h3 style="margin-top:22px">نشاط: بدائية الفم أم ثانوية الفم؟</h3>
+  <div class="sorts" id="pdSort"></div>
+  <p class="status" id="pdScore"></p>
+</div></section>
+
+<style>
+.segbox{background:linear-gradient(180deg,light-dark(#fbefe2,#2a2016),light-dark(#f1dcc0,#3a2c1c));border-radius:16px}
+</style>
+<section class="band alt" id="seg"><div class="wrap">
+  <h2>التقسيم Segmentation</h2>
+  <p>نقطة التفرّع الأخيرة (الشكل 13-6): يتكوّن جسم بعض الحيوانات ذات التجويف الجسمي من سلسلة حلقات أو <b>قطع متشابهة ومتكررة</b>. ويظهر التقسيم في الديدان الحلقية ومفصليات الأرجل، وفي الحبليات. وتقسيم العقرب إلى قطع يمكّنه من تحريك ذيله في اتجاهات مختلفة ليهاجم فريسته أو يدافع عن نفسه.</p>
+  <div class="card">
+    <h3>تجربة: قارني جسمًا مقسّمًا بجسم غير مقسّم</h3>
+    <div class="fig segbox"><svg id="segSvg" viewBox="0 0 640 240" role="img" aria-label="ذيل مقسم إلى قطع وذيل غير مقسم"></svg></div>
+    <label for="segR">حرّكي الذيلين: <b id="segV">٠</b></label>
+    <input type="range" id="segR" min="0" max="100" value="0">
+    <div class="row"><button class="btn o" id="hurtBtn">أتلفي قطعة واحدة</button></div>
+    <p id="segTxt" aria-live="polite" style="margin-bottom:0"></p>
+    <p class="note" style="margin:4px 0 0">نموذج توضيحي مبسّط.</p>
+  </div>
+  <div class="two" style="margin-top:16px">
+    <div class="card"><h3>الفائدة الأولى</h3><p style="margin:0">تستطيع الحيوانات المقسّمة إلى أجزاء أن تستمر في العيش عند تلف إحدى قطعها؛ لأن بعض القطع يمكن أن تنجز أعمال الجزء التالف.</p></div>
+    <div class="card"><h3>الفائدة الثانية</h3><p style="margin:0">تكون الحركة لديها أكثر كفاءة؛ لأن القطع يمكن أن تتحرك مستقلة بعضها عن بعض.</p></div>
+  </div>
+</div></section>
+
+<style>
+.scope{background:#0b0f10;border-radius:50%;aspect-ratio:1;max-width:340px;margin:auto;overflow:hidden;border:10px solid light-dark(#cfd8d6,#2a3a3b);box-shadow:inset 0 0 40px #000}
+.scope svg{width:100%;height:100%;display:block}
+.labq{display:grid;gap:10px;margin-top:12px}
+</style>
+<section class="band" id="lab"><div class="wrap">
+  <h2>تجربة 6-2: فحص مستويات بناء الجسم</h2>
+  <p>ما أهمية مستويات بناء الجسم من الطرائق المتّبعة في تصنيف الحيوانات؟ تفحّصي قطاعات عرضية لحيوانات مختلفة باستعمال المجهر الافتراضي، لتميّزي بين مستويات بناء الجسم.</p>
+  <div class="two">
+    <div class="card">
+      <h3>المجهر</h3>
+      <p class="mut" style="margin-top:0">اختاري الشريحة، ثم قوة التكبير.</p>
+      <div class="chips" id="slideChips"></div>
+      <div class="chips" id="magChips"></div>
+      <div class="scope"><svg id="scopeSvg" viewBox="0 0 300 300" role="img" aria-label="منظر الشريحة تحت المجهر"></svg></div>
+      <p id="scopeTxt" class="mut" aria-live="polite" style="margin-bottom:0"></p>
+    </div>
+    <div class="card">
+      <h3>خطوات العمل</h3>
+      <ol style="margin:0;padding-inline-start:1.3em">
+        <li>املئي بطاقة السلامة في دليل التجارب العملية.</li>
+        <li>افحصي شرائح محضّرة لقطاعات عرضية في دودة الأرض والهيدرا بقوة التكبير الصغرى.</li>
+        <li>ارسمي رسمًا تخطيطيًّا لكل قطاع.</li>
+        <li>قارني رسومك بالرسوم التخطيطية النموذجية (الشكل 10-6)، وأعدّي قائمة بأوجه التشابه والاختلاف.</li>
+      </ol>
+      <h3 style="margin-top:14px">التحليل</h3>
+      <div class="labq">
+        <details class="reveal" style="margin:0"><summary>١. قارني: ما نوع التجويف الجسمي في الحيوانين؟</summary><p style="margin:0">دودة الأرض لها <b>تجويف جسمي حقيقي</b> مملوء بسائل تحيط به الطبقة الوسطى من الجهتين. أما الهيدرا فلا تملك تجويفًا جسميًّا؛ فهي من اللاسعات ذات التناظر الشعاعي ولجسمها طبقتان فقط، وفراغها الداخلي هو تجويف الهضم نفسه. وهذا يتفق مع موقعيهما في مخطط العلاقات: الهيدرا تتفرّع قبل نقطة «تجويف الجسم»، ودودة الأرض بعدها.</p></details>
+        <details class="reveal" style="margin:0"><summary>٢. وضّحي الارتباط بين مستوى بناء الجسم وطريقة الحصول على الغذاء.</summary><p style="margin:0">الهيدرا تمسك فرائسها بلوامس تخرج حول فمها في كل الاتجاهات بفضل تناظرها الشعاعي، وقناتها الهضمية كيسية بفتحة واحدة. ودودة الأرض جانبية التناظر يتقدّمها رأسها وهي تشق التربة، وقناتها الهضمية أنبوبية من الفم إلى الشرج، فيمر الغذاء في اتجاه واحد ويُهضم ويُمتص على طول الأنبوب.</p></details>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.sum{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:0 0 18px;padding:0;list-style:none}
+.sum li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.q{margin-bottom:12px}.q p{margin:0 0 8px;font-weight:600}.q .fb{font-weight:400;font-size:15px;margin:8px 0 0}
+.q.ok{border-color:var(--ok)}.q.bad{border-color:var(--no)}
+.score{font:700 clamp(28px,5vw,40px) "Readex Pro";color:var(--g)}
+</style>
+<section class="band alt" id="quiz"><div class="wrap">
+  <h2>التقويم 6-2</h2>
+  <h3>الخلاصة</h3>
+  <ul class="sum">
+    <li>يمكن مقارنة العلاقات التركيبية التصنيفية في الحيوانات بمخطط يشبه الشجرة وفروعها.</li>
+    <li>تبيّن أفرع مخطط العلاقات التركيبية التصنيفية العلاقات بين الحيوانات.</li>
+    <li>يمكن تحديد العلاقات التصنيفية بصورة جزئية بناءً على وجود الأنسجة، والتناظر، ووجود التجويف الجسمي أو عدمه، وكذلك بناءً على نوعه.</li>
+    <li>يمكن تكوّن نوعين من التكوين الجنيني في الحيوانات الحقيقية التجويف الجسمي بعد تكوين الجاسترولا.</li>
+    <li>التقسيم صفة مهمة في بعض الحيوانات الحقيقية التجويف الجسمي.</li>
+  </ul>
+  <p class="mut">أجيبي عن الأسئلة. تُحسب الدرجة من المحاولة الأولى في كل سؤال.</p>
+  <div id="quizBox"></div>
+  <div class="card" id="quizEnd" hidden style="text-align:center"><div class="score" id="quizScore"></div><p id="quizMsg" style="margin:0"></p></div>
+  <h3 style="margin-top:22px">التفكير الناقد</h3>
+  <div class="two">
+    <div class="card"><b>٥. رسم تخطيطي:</b> ارسمي حيوانات لم تظهر في الشكل 8-6 لها تناظر شعاعي أو جانبي، وبيّني نوع التناظر بالمستويات التي تمر خلالها.
+      <details class="reveal"><summary>أمثلة مقترحة</summary><p style="margin:0"><b>شقائق النعمان البحرية</b> (من اللاسعات): تناظر شعاعي؛ أي مستوى رأسي يمر بمحورها المركزي يقسمها نصفين متماثلين. <b>الأرنب والفراشة والسمكة:</b> تناظر جانبي؛ مستوى واحد فقط يمر من الرأس إلى الذيل يقسم الجسم إلى نصف أيمن ونصف أيسر.</p></details></div>
+    <div class="card"><b>٦. الكتابة في علم الأحياء:</b> اكتبي فقرة تلخّصين فيها الاختلافات بين الحيوانات الحقيقية التجويف الجسمي، والكاذبة التجويف الجسمي، والعديمة التجويف الجسمي.
+      <details class="reveal"><summary>فقرة نموذجية</summary><p style="margin:0">تختلف الحيوانات الجانبية التناظر في الفراغ الموجود بين القناة الهضمية وجدار الجسم. فالحيوانات الحقيقية التجويف الجسمي، مثل دودة الأرض، لها تجويف مملوء بسائل تحيط به الطبقة الوسطى كليًّا، فتتكوّن فيها أعضاء متخصصة وأجهزة كفؤة كجهاز الدوران. أما الكاذبة التجويف الجسمي، مثل الديدان الأسطوانية، فتجويفها يقع بين الطبقة الوسطى والطبقة الداخلية، ويبطَّن جزئيًّا بالطبقة الوسطى، مما يحدّ من تعقّد أنسجتها وأعضائها. وأما العديمة التجويف الجسمي، مثل الديدان المفلطحة، فجسمها مصمت، وتنتقل فيه المواد الغذائية والفضلات بالانتشار من خلية إلى أخرى لعدم وجود جهاز دوران.</p></details></div>
+  </div>
+</div></section>
+
+<footer class="band" style="padding-top:0"><div class="wrap note">مصدر المحتوى: كتاب الأحياء، الدرس 6-2 «مستويات بناء جسم الحيوان» (الصفحات 154–161). الرسوم تخطيطية وليست بمقياس حقيقي.</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const T=(x,y,t,o='')=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="14" fill="currentColor" ${o}>${t}</text>`;
+const LB=(x,y,t)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="15" font-weight="600" fill="#fff" stroke="#0b2b2a" stroke-width="4" paint-order="stroke">${t}</text>`;
+const ECTO='#8fcde3',MESO='#d4465a',ENDO='#e8cfa2';
+
+/* ---------- animal drawings ---------- */
+const A={
+ sponge:(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-46 0 C-50 -40 -40 -70 -30 -90 C-20 -96 -14 -86 -16 -70 C-14 -50 -8 -46 -4 -60 C0 -100 10 -112 22 -104 C32 -96 28 -60 26 -40 C30 -54 40 -64 48 -56 C56 -46 50 -20 46 0Z" fill="#e8a23a"/><ellipse cx="-23" cy="-88" rx="6" ry="3" fill="#a35f12"/><ellipse cx="16" cy="-103" rx="7" ry="3" fill="#a35f12"/><ellipse cx="44" cy="-55" rx="5" ry="3" fill="#a35f12"/>${[[-30,-40],[-20,-20],[10,-70],[16,-40],[36,-24],[-6,-14],[0,-36]].map(([a,b])=>`<circle cx="${a}" cy="${b}" r="2.4" fill="#b8701c"/>`).join('')}</g>`,
+ jelly:(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-40 -40 Q-40 -90 0 -90 Q40 -90 40 -40 Q20 -34 0 -40 Q-20 -34 -40 -40Z" fill="#c9b6ec" opacity=".9"/>${[-30,-15,0,15,30].map((a,i)=>`<path d="M${a} -38 q${i%2?8:-8} 20 0 40 t0 36" stroke="#a08ad6" stroke-width="3" fill="none"/>`).join('')}</g>`,
+ flat:(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-60 -6 C-40 -22 20 -24 50 -14 L62 -24 L58 -6 C60 0 56 8 46 10 C10 18 -40 16 -60 -6Z" fill="#c7a76a"/><circle cx="48" cy="-12" r="2.4" fill="#222"/><circle cx="52" cy="-6" r="2.4" fill="#222"/></g>`,
+ worm:(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-70 0 C-50 -30 -20 -30 0 -10 S50 10 70 -20" stroke="#c76b6b" stroke-width="14" stroke-linecap="round" fill="none"/>${[-60,-48,-36,-24,-12,0,12,24,36,48,60].map(t=>{const u=(t+70)/140,px=-70+140*u,py=Math.sin(u*Math.PI*1.6)*-16;return `<circle cx="${px}" cy="${py}" r="1.6" fill="#8a3e3e"/>`}).join('')}</g>`,
+ snail:(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-50 0 Q0 -6 46 0 L56 -16 Q58 -6 52 4 Q0 10 -50 4Z" fill="#d9b48a"/><circle cx="0" cy="-26" r="26" fill="#b5652e"/><path d="M0 -26 m-18 0 a18 18 0 1 1 18 18 a12 12 0 1 1 -10 -12 a6 6 0 1 1 8 4" stroke="#7a3d14" stroke-width="2.4" fill="none"/></g>`,
+ star:(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="${[...Array(10)].map((_,i)=>{const r=i%2?16:44,a=(i*36-90)*Math.PI/180;return (i?'L':'M')+(Math.cos(a)*r).toFixed(1)+' '+(Math.sin(a)*r).toFixed(1)}).join(' ')}Z" fill="#e2603a"/>${[...Array(5)].map((_,i)=>{const a=(i*72-90)*Math.PI/180;return `<circle cx="${(Math.cos(a)*24).toFixed(1)}" cy="${(Math.sin(a)*24).toFixed(1)}" r="2.5" fill="#fff" opacity=".7"/>`}).join('')}</g>`,
+ bird:(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-40 6 Q-10 -20 30 -8 Q44 -4 40 8 Q10 22 -40 6Z" fill="#2f9a6a"/><path d="M-6 -6 Q-30 -60 -60 -70 Q-40 -30 -16 2Z" fill="#3fb07c"/><circle cx="36" cy="-6" r="10" fill="#2f9a6a"/><path d="M44 -6 L80 -10 L44 -2Z" fill="#333"/><circle cx="38" cy="-8" r="2" fill="#111"/><path d="M-40 6 L-62 0 L-60 14Z" fill="#1f6e4c"/><path d="M28 4 Q36 10 30 14" fill="#d83a5a"/></g>`,
+ mouse:(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="0" rx="36" ry="22" fill="#c9a37a"/><circle cx="30" cy="-12" r="16" fill="#c9a37a"/><circle cx="26" cy="-28" r="10" fill="#e8c7a6"/><circle cx="38" cy="-14" r="3" fill="#111"/><path d="M-36 4 Q-70 10 -80 -10" stroke="#b08a62" stroke-width="3" fill="none"/></g>`,
+ hyena:(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-44 -6 Q-10 -30 36 -20 L36 10 L-40 12Z" fill="#c9a160"/><path d="M30 -24 L60 -16 L62 0 L36 2Z" fill="#b38a4a"/><path d="M34 -24 l4 -12 l6 12" fill="#8a6230"/>${[-34,-20,24,34].map(a=>`<rect x="${a}" y="8" width="6" height="30" fill="#b38a4a"/>`).join('')}${[[-24,-6],[-6,-12],[10,-4],[-14,2],[20,-14]].map(([a,b])=>`<circle cx="${a}" cy="${b}" r="3" fill="#5a3a18"/>`).join('')}<circle cx="54" cy="-12" r="2" fill="#111"/></g>`,
+ chimp:(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="0" rx="22" ry="30" fill="#3a2e28"/><circle cx="0" cy="-40" r="16" fill="#3a2e28"/><ellipse cx="0" cy="-36" rx="10" ry="9" fill="#b58a6a"/><circle cx="-4" cy="-40" r="1.8" fill="#111"/><circle cx="4" cy="-40" r="1.8" fill="#111"/><path d="M-20 -14 Q-40 10 -30 34 M20 -14 Q40 10 30 34" stroke="#3a2e28" stroke-width="8" stroke-linecap="round" fill="none"/><path d="M-10 28 L-14 48 M10 28 L14 48" stroke="#3a2e28" stroke-width="9" stroke-linecap="round"/></g>`
+};
+
+/* ---------- hero ---------- */
+{
+ let s=`<defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fb3ad" stop-opacity=".25"/><stop offset="1" stop-color="#0f6e6a" stop-opacity=".45"/></linearGradient></defs>
+ <path d="M0 120 Q120 108 240 120 T480 118 V300 H0Z" fill="url(#sea)"/><path d="M480 118 Q560 150 600 230 H900 V300 H480Z" fill="#c9a876" opacity=".45"/><rect x="0" y="246" width="480" height="54" fill="#d8c08f" opacity=".55"/>`;
+ s+=A.sponge(70,250,1)+A.jelly(190,180,1)+A.star(300,250,.9)+A.flat(400,246,.8)+A.worm(560,250,.8)+A.snail(690,248,.9)+A.bird(820,110,1.1);
+ s+=LB(70,286,'إسفنج')+LB(190,286,'قنديل البحر')+LB(300,286,'نجم البحر')+LB(400,286,'دودة مفلطحة')+LB(560,286,'دودة الأرض')+LB(690,286,'حلزون')+LB(820,170,'طائر');
+ $('#heroSvg').innerHTML=s;
+}
+
+/* ---------- vocab ---------- */
+const VOC=[['التناظر','symmetry','التشابه أو الاتزان بين تراكيب جسم المخلوق الحي.'],
+ ['التناظر الشعاعي','radial symmetry','إمكانية تقسيم الحيوان عبر أي مستوى يمر بمحوره المركزي إلى نصفين متساويين.'],
+ ['التناظر الجانبي','bilateral symmetry','إمكانية تقسيم الحيوان إلى نصفين متماثلين، كل منهما صورة للآخر في المرآة، على طول واحد فقط.'],
+ ['أمامي','anterior','الطرف الذي فيه رأس الحيوان ذي التناظر الجانبي.'],
+ ['خلفي','posterior','الطرف الذي فيه ذيل الحيوان ذي التناظر الجانبي.'],
+ ['تميّز الرأس','cephalization','تركّز النسيج العصبي وأعضاء الحس في الجهة الأمامية من جسم الحيوان.'],
+ ['ظهري','dorsal','الجانب العلوي (جهة الظهر) من جسم الحيوان ذي التناظر الجانبي.'],
+ ['بطني','ventral','الجانب السفلي (جهة البطن) من جسم الحيوان ذي التناظر الجانبي.'],
+ ['التجويف الجسمي الحقيقي','coelom','تجويف مملوء بسائل بين القناة الهضمية وجدار الجسم، تحيط به أنسجة من الطبقة الوسطى.'],
+ ['التجويف الجسمي الكاذب','pseudocoelom','تجويف مملوء بسائل يتكوّن بين الطبقتين الوسطى والداخلية، ويُبطَّن جزئيًّا بالطبقة الوسطى.'],
+ ['عديمة التجويف الجسمي','acoelomate','حيوانات جسمها مصمت لا يحتوي على تجويف ممتلئ بسوائل بين القناة الهضمية وجدار الجسم.'],
+ ['بدائية الفم','protostome','حيوان يتكوّن فمه من أول فتحة في الجاسترولا.'],
+ ['ثانوية الفم','deuterostome','حيوان يتكوّن الشرج من أول فتحة في الجاسترولا، ويتكوّن الفم لاحقًا من فتحة أخرى.'],
+ ['التصنيف (مراجعة)','classification','وضع المخلوقات الحية في مجموعات بناءً على مجموعة من الخصائص المميّزة.',1]];
+$('#flips').innerHTML=VOC.map(v=>`<button class="flip${v[3]?' rev':''}" aria-pressed="false"><span class="in"><span class="f"><strong>${v[0]}</strong><i>${v[1]}</i><span class="mut" style="font-size:13px">اضغطي للقلب</span></span><span class="b">${v[2]}</span></span></button>`).join('');
+$$('.flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+
+/* ---------- trio ---------- */
+$('#trio').innerHTML=[['فأر',A.mouse(75,75,1)],['ضبع',A.hyena(65,70,1)],['شمبانزي',A.chimp(75,90,1)]].map(t=>`<div class="card"><svg viewBox="0 0 150 140" aria-hidden="true">${t[1]}</svg><b>${t[0]}</b></div>`).join('');
+
+/* ---------- cladogram ---------- */
+{
+ const L=[['الإسفنجيات','sp','لا نسيج حقيقي','مثل الإسفنج'],['اللاسعات (الجوفمعويات)','cn','تناظر شعاعي','مثل قنديل البحر والهيدرا'],['الديدان المفلطحة','fl','عديمة التجويف الجسمي','مثل البلاناريا'],['الديدان الأسطوانية','ro','',''],['الدوّارات (العجليات)','rt','',''],['الرخويات','mo','','مثل الحلزون'],['الديدان الحلقية','an','','مثل دودة الأرض'],['مفصليات الأرجل','ar','','مثل العقرب والحشرات'],['شوكيات الجلد','ec','','مثل نجم البحر وقنفذ البحر'],['الحبليات','ch','','مثل الطيور والفأر والإنسان']];
+ const short=[['الإسفنجيات'],['اللاسعات'],['الديدان','المفلطحة'],['الديدان','الأسطوانية'],['الدوّارات'],['الرخويات'],['الديدان','الحلقية'],['مفصليات','الأرجل'],['شوكيات','الجلد'],['الحبليات']];
+ const X=[662,596,530,464,398,332,266,200,134,68],TY=78;
+ // nodes: id, children, trait, depth
+ const N={multi:{c:['sp','tissue'],t:'متعددة الخلايا',d:0},tissue:{c:['cn','bilat'],t:'أنسجة',d:1},bilat:{c:['fl','cav'],t:'تناظر جانبي',d:2},cav:{c:['pseudo','coel'],t:'تجويف الجسم',d:3},
+  pseudo:{c:['ro','rt'],t:'تجويف جسمي كاذب',d:4},coel:{c:['proto','deut'],t:'تجويف جسمي حقيقي',d:4},proto:{c:['mo','seg1'],t:'بدائية الفم',d:5},deut:{c:['ec','seg2'],t:'ثانوية الفم',d:5},seg1:{c:['an','ar'],t:'التقسيم',d:6},seg2:{c:['ch'],t:'التقسيم',d:6}};
+ const LI={};L.forEach((l,i)=>LI[l[1]]={x:X[i],y:TY,i});
+ const Y=d=>440-d*48;
+ const pos=id=>{if(LI[id])return LI[id];const n=N[id];if(n.x==null){const xs=n.c.map(c=>pos(c).x);n.x=xs.reduce((a,b)=>a+b,0)/xs.length;n.y=Y(n.d)}return n};
+ const parent={};Object.entries(N).forEach(([k,n])=>n.c.forEach(c=>parent[c]=k));
+ const anc=id=>{const a=[];let p=id;while(parent[p]){p=parent[p];a.push(p)}return a};
+ const leavesOf=id=>LI[id]?[id]:N[id].c.flatMap(leavesOf);
+ const traits=['tissue','bilat','coel','proto','deut','seg'];
+ const trName={tissue:'أنسجة',bilat:'تناظر جانبي',coel:'تجويف جسمي حقيقي',proto:'بدائية الفم',deut:'ثانوية الفم',seg:'التقسيم'};
+ let selP=null,selT=null;
+ function draw(){
+  let litEdges=new Set(),litLeaves=new Set(),litNodes=new Set();
+  if(selP){litLeaves.add(selP);const a=anc(selP);a.forEach(n=>litNodes.add(n));[selP,...a].forEach(n=>litEdges.add(n))}
+  if(selT){const ids=selT==='seg'?['seg1','seg2']:[selT];ids.forEach(id=>{litNodes.add(id);leavesOf(id).forEach(l=>litLeaves.add(l));const walk=n=>{litEdges.add(n);(N[n]?.c||[]).forEach(walk)};walk(id)})}
+  const any=selP||selT;let s='';
+  const edge=(id)=>{const p=pos(parent[id]),c=pos(id),on=litEdges.has(id);
+   return `<path d="M${p.x} ${p.y} H${c.x} V${c.y}" fill="none" stroke="${on&&any?'var(--acc)':'#c98f7e'}" stroke-width="${on&&any?7:6}" stroke-linejoin="round" opacity="${any&&!on?.35:1}"/>`};
+  const m=pos('multi');s+=`<path d="M${m.x} 470 V${m.y}" stroke="${any?'var(--acc)':'#c98f7e'}" stroke-width="8"/>`;
+  [...Object.keys(N).filter(k=>k!=='multi'),...Object.keys(LI)].forEach(id=>s+=edge(id));
+  const pill=(x,y,t,on)=>{const w=t.length*7.2+18;return `<g><rect x="${x-w/2}" y="${y-13}" width="${w}" height="26" rx="13" fill="${on?'var(--acc)':'var(--card)'}" stroke="${on?'var(--acc)':'#c98f7e'}" stroke-width="1.5"/><text x="${x}" y="${y+5}" text-anchor="middle" font-size="13" ${on?'style="fill:#fff"':''}>${t}</text></g>`};
+  Object.entries(N).forEach(([k,n])=>{const p=pos(k);s+=pill(p.x,p.y,n.t,any&&litNodes.has(k))});
+  // leaf branch traits
+  [['sp',662,392],['cn',596,300],['fl',530,206]].forEach(([id,x,y])=>s+=pill(x,y,L[LI[id].i][2],any&&litLeaves.has(id)&&selP===id));
+  L.forEach((l,i)=>{const on=litLeaves.has(l[1]);s+=`<g class="tip" data-id="${l[1]}" tabindex="0" role="button" aria-label="${l[0]}"><circle cx="${X[i]}" cy="${TY}" r="10" fill="${on?'var(--acc)':'var(--card)'}" stroke="${on?'var(--acc)':'#c98f7e'}" stroke-width="3"/>${short[i].map((w,j)=>`<text x="${X[i]}" y="${short[i].length>1?30+j*17:44}" text-anchor="middle" font-size="13" font-weight="${on?700:400}" opacity="${any&&!on?.5:1}">${w}</text>`).join('')}</g>`});
+  s+=`<text x="${m.x-14}" y="466" text-anchor="end" font-size="13" font-weight="600">تركيب الجسم</text>`;
+  $('#cladSvg').innerHTML=s;
+  $$('#cladSvg .tip').forEach(g=>{g.onclick=()=>pickP(g.dataset.id);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pickP(g.dataset.id)}}});
+  $$('#phyChips .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.id===selP));
+  $$('#trChips .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.id===selT));
+  let info='اختاري شعبة أو صفة.';
+  if(selP){const l=L[LI[selP].i],a=anc(selP).reverse().map(n=>N[n].t).filter((t,i,arr)=>arr.indexOf(t)===i);if(l[2])a.push(l[2]);
+   const not=[];if(!a.includes('أنسجة'))not.push('بلا أنسجة حقيقية وبلا تناظر');else if(!a.includes('تناظر جانبي'))not.push('بلا تجويف جسمي');
+   info=`<b>${l[0]}</b>${l[3]?` (${l[3]})`:''}: ${a.join(' ← ')}${not.length?'. '+not[0]:''}.`}
+  if(selT){const ls=(selT==='seg'?['seg1','seg2']:[selT]).flatMap(leavesOf).map(id=>L[LI[id].i][0]);info=`<b>${trName[selT]}:</b> ${ls.join('، ')} (${AR(ls.length)} من ١٠ شعب).`+(selT==='tissue'?' الإسفنجيات وحدها بلا أنسجة.':'')+(selT==='seg'?' لاحظي أن التقسيم ظهر في فرعين منفصلين.':'')}
+  $('#cladInfo').innerHTML=info;
+ }
+ function pickP(id){selP=selP===id?null:id;selT=null;draw()}
+ $('#phyChips').innerHTML=L.map(l=>`<button class="chip" data-id="${l[1]}" aria-pressed="false">${l[0]}</button>`).join('');
+ $('#trChips').innerHTML=traits.map(t=>`<button class="chip" data-id="${t}" aria-pressed="false">${trName[t]}</button>`).join('');
+ $$('#phyChips .chip').forEach(c=>c.onclick=()=>pickP(c.dataset.id));
+ $$('#trChips .chip').forEach(c=>c.onclick=()=>{selT=selT===c.dataset.id?null:c.dataset.id;selP=null;draw()});
+ draw();
+ // arthropod question
+ const O=[['الديدان الحلقية',1],['الرخويات',0],['شوكيات الجلد',0],['الديدان الأسطوانية',0]];
+ $('#arthQ').innerHTML=O.map((o,i)=>`<button class="chip" data-i="${i}">${o[0]}</button>`).join('');
+ let done=false;$$('#arthQ .chip').forEach(b=>b.onclick=()=>{if(done)return;done=true;const ok=O[b.dataset.i][1];b.classList.add(ok?'right':'wrong');if(!ok)$$('#arthQ .chip')[0].classList.add('right');
+  $('#arthFb').innerHTML=(ok?'<b>صحيح.</b> ':'<b>الإجابة: الديدان الحلقية.</b> ')+'تقع مع مفصليات الأرجل على أقرب نقطة تفرّع «التقسيم»، وتشتركان قبلها في بدائية الفم والتجويف الجسمي الحقيقي.'});
+}
+
+/* ---------- symmetry cut ---------- */
+{
+ const C=150;
+ const SH={
+  sponge:{n:'الإسفنج',type:0,f:(fill,st,da)=>`<path d="M78 196 C60 150 84 96 110 82 C130 70 140 98 132 118 C150 90 176 60 204 76 C230 92 214 130 196 146 C226 150 238 186 220 214 C196 240 150 222 132 232 C104 246 88 222 78 196Z" fill="${fill}" stroke="${st}" stroke-width="3" ${da}/><circle cx="114" cy="98" r="8" fill="${fill==='none'?'none':'#a35f12'}" stroke="${st}" ${da}/><circle cx="196" cy="88" r="10" fill="${fill==='none'?'none':'#a35f12'}" stroke="${st}" ${da}/>`},
+  jelly:{n:'قنديل البحر',type:1,f:(fill,st,da)=>{let s=`<circle cx="150" cy="150" r="96" fill="${fill}" stroke="${st}" stroke-width="3" ${da}/>`;for(let k=0;k<8;k++){const a=k*45*Math.PI/180,b=(k*45+22.5)*Math.PI/180;s+=`<path d="M${150+Math.cos(a)*22} ${150+Math.sin(a)*22} L${150+Math.cos(a)*92} ${150+Math.sin(a)*92}" stroke="${fill==='none'?st:'#8a72c8'}" stroke-width="3" ${da}/><circle cx="${150+Math.cos(b)*104}" cy="${150+Math.sin(b)*104}" r="8" fill="${fill==='none'?'none':'#a08ad6'}" stroke="${st}" stroke-width="2" ${da}/>`}s+=`<circle cx="150" cy="150" r="20" fill="${fill==='none'?'none':'#fff'}" stroke="${st}" stroke-width="2" ${da}/>`;return s}},
+  bird:{n:'الطائر الطنّان',type:2,f:(fill,st,da)=>`<path d="M150 66 C166 66 170 84 166 98 C206 104 262 126 276 150 C246 156 200 150 170 158 C172 186 166 210 162 222 L184 262 L150 248 L116 262 L138 222 C134 210 128 186 130 158 C100 150 54 156 24 150 C38 126 94 104 134 98 C130 84 134 66 150 66Z" fill="${fill}" stroke="${st}" stroke-width="3" ${da}/><path d="M150 66 L150 28" stroke="${fill==='none'?st:'#333'}" stroke-width="4" ${da}/><circle cx="141" cy="82" r="3.5" fill="${fill==='none'?'none':'#111'}" stroke="${st}" ${da}/><circle cx="159" cy="82" r="3.5" fill="${fill==='none'?'none':'#111'}" stroke="${st}" ${da}/>`}};
+ const fills={sponge:'#e8a23a',jelly:'#d8c9f2',bird:'#3fb07c'};
+ const ANG=[[0,'أفقي'],[45,'مائل ↘'],[90,'عمودي'],[135,'مائل ↙']];
+ const ok={sponge:[0,0,0,0],jelly:[1,1,1,1],bird:[0,0,1,0]};
+ let an='bird',ai=0;const tried={};
+ const desc=['عديم التناظر: لا يوجد مستوى يقسمه إلى نصفين متماثلين.','تناظر شعاعي: كل المستويات التي تمر بمحوره المركزي تقسمه إلى نصفين متساويين.','تناظر جانبي: مستوى واحد فقط (من الرأس إلى الذيل) يقسمه إلى نصفين، كل منهما صورة للآخر في المرآة.'];
+ function draw(){const sh=SH[an],th=ANG[ai][0],r=th*Math.PI/180,dx=Math.cos(r)*150,dy=Math.sin(r)*150;
+  const m=`translate(${C} ${C}) rotate(${th}) scale(1 -1) rotate(${-th}) translate(${-C} ${-C})`;
+  const good=ok[an][ai];
+  let s=`<g>${sh.f(fills[an],'#0004','')}</g><g transform="${m}">${sh.f('none',good?'#1f7a3a':'#e0603a','stroke-dasharray="7 5"')}</g>`;
+  s+=`<path d="M${C-dx} ${C-dy} L${C+dx} ${C+dy}" stroke="var(--g)" stroke-width="3"/><circle cx="${C}" cy="${C}" r="4" fill="var(--g)"/>`;
+  $('#cutSvg').innerHTML=s;
+  $('#symRes').innerHTML=good?`<span style="color:var(--ok)">انطبقت الصورة على النصف الآخر: النصفان متماثلان.</span>`:`<span style="color:var(--no)">لم تنطبق الصورة: النصفان غير متماثلين.</span>`;
+  tried[an]=tried[an]||new Set();tried[an].add(ai);
+  $('#symAll').textContent=tried[an].size===4?desc[sh.type]:`جرّبتِ ${AR(tried[an].size)} من ٤ اتجاهات. جرّبي البقية.`;
+  $$('#animChips .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.k===an));$$('#angChips .chip').forEach(c=>c.setAttribute('aria-pressed',+c.dataset.i===ai));}
+ $('#animChips').innerHTML=Object.entries(SH).map(([k,v])=>`<button class="chip" data-k="${k}">${v.n}</button>`).join('');
+ $('#angChips').innerHTML=ANG.map((a,i)=>`<button class="chip" data-i="${i}">${a[1]}</button>`).join('');
+ $$('#animChips .chip').forEach(c=>c.onclick=()=>{an=c.dataset.k;ai=0;draw()});
+ $$('#angChips .chip').forEach(c=>c.onclick=()=>{ai=+c.dataset.i;draw()});
+ draw();
+}
+/* directions */
+{
+ const body=`<path d="M40 112 C70 70 170 58 250 74 C290 82 318 96 330 112 C318 130 290 144 250 150 C170 164 70 152 40 112Z" fill="#7fb8a8"/><path d="M40 112 L10 86 L18 112 L10 138Z" fill="#5a9a88"/><circle cx="300" cy="104" r="6" fill="#111"/><path d="M330 112 q-8 6 -16 4" stroke="#0b3b33" stroke-width="2" fill="none"/>`;
+ const Z={ant:`<rect x="250" y="40" width="110" height="140" fill="var(--acc)" opacity=".35"/>`,post:`<rect x="0" y="40" width="90" height="140" fill="var(--acc)" opacity=".35"/>`,dor:`<rect x="0" y="40" width="360" height="72" fill="var(--acc)" opacity=".35"/>`,ven:`<rect x="0" y="112" width="360" height="68" fill="var(--acc)" opacity=".35"/>`,
+  ceph:`<circle cx="292" cy="98" r="5" fill="#ffd23a" stroke="#7a5a00"/><circle cx="284" cy="110" r="4" fill="#ffd23a" stroke="#7a5a00"/><circle cx="300" cy="118" r="4" fill="#ffd23a" stroke="#7a5a00"/><path d="M286 112 C230 110 140 112 70 112" stroke="#ffd23a" stroke-width="3"/>`};
+ const I={ant:['أمامي','الطرف الذي فيه الرأس؛ يتقدم الحيوان به في حركته.'],post:['خلفي','الطرف الذي فيه الذيل.'],dor:['ظهري','جهة الظهر (الجانب العلوي).'],ven:['بطني','جهة البطن (الجانب السفلي).'],ceph:['تميّز الرأس','يتركز النسيج العصبي (الأصفر) وأعضاء الحس كالعينين في الجهة الأمامية، فيستكشف الحيوان الغذاء والمؤثرات أمامه.']};
+ const draw=k=>{$('#dirSvg').innerHTML=`<defs><clipPath id="bc">${body}</clipPath></defs>${body}${k&&k!=='ceph'?`<g clip-path="url(#bc)">${Z[k]}</g>`:''}${k==='ceph'?Z.ceph:''}<path d="M20 200 H340" stroke="currentColor" opacity=".3"/>`+T(320,212,'الرأس (أمامي)','font-size="13"')+T(44,212,'الذيل (خلفي)','font-size="13"')+T(180,30,'الظهر','font-size="13"');
+  $$('#dirChips .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.k===k));if(k)$('#dirInfo').innerHTML=`<b>${I[k][0]}:</b> ${I[k][1]}`;};
+ $('#dirChips').innerHTML=Object.entries(I).map(([k,v])=>`<button class="chip" data-k="${k}">${v[0]}</button>`).join('');
+ $$('#dirChips .chip').forEach(c=>c.onclick=()=>draw(c.dataset.k));draw(null);
+}
+
+/* ---------- sorter helper ---------- */
+function sorter(box,score,OPT,ST,msg){
+ let r=0,d=0;
+ $(box).innerHTML=ST.map((s,i)=>`<div class="card sort" data-i="${i}"><span>${s[0]}</span><div class="opts">${OPT.map((o,j)=>`<button class="chip" data-j="${j}">${o}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
+ $$(box+' .sort').forEach(row=>{const a=ST[row.dataset.i][1];row.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(row.dataset.done)return;row.dataset.done=1;d++;const ok=+b.dataset.j===a;if(ok)r++;
+  b.classList.add(ok?'right':'wrong');if(!ok)row.querySelector(`[data-j="${a}"]`).classList.add('right');row.classList.add(ok?'ok':'bad');const fb=row.querySelector('.fb');fb.hidden=false;fb.textContent=(ok?'صحيح. ':`الإجابة: ${OPT[a]}. `)+(ST[row.dataset.i][2]||'');
+  if(d===ST.length)$(score).textContent=`${msg} ${AR(r)} من ${AR(ST.length)}.`;})});
+}
+sorter('#symSort','#symScore',['عديم التناظر','شعاعي','جانبي'],[
+ ['الإسفنج',0,'شكله غير منتظم ولا يحتوي على أنسجة.'],['قنديل البحر',1,'لوامسه تخرج في جميع الاتجاهات.'],['الطائر الطنّان',2,''],['الأرنب',2,'يُقسم بمستوى واحد إلى نصف أيمن وأيسر.'],['دودة الأرض',2,''],['الهيدرا',1,'من اللاسعات مثل قنديل البحر.'],['الفراشة',2,'']],'صنّفتِ صحيحًا');
+
+/* ---------- gut animation ---------- */
+{
+ $('#sacSvg').innerHTML=`<path d="M70 20 V40 C30 50 30 150 100 152 C170 150 170 50 130 40 V20" fill="${ENDO}" stroke="#a8875a" stroke-width="3"/><path d="M86 20 V52 C56 62 58 134 100 136 C142 134 144 62 114 52 V20" fill="var(--card)" stroke="#a8875a" stroke-width="2"/><path id="sacP" d="M94 6 V60 C70 80 74 124 100 124 C126 124 130 80 106 60 V6" fill="none"/>`+T(100,14,'الفم','font-size="12"')+`<circle id="sacD" r="6" fill="var(--acc)" opacity="0"/>`;
+ $('#tubeSvg').innerHTML=`<path d="M86 10 V160 M114 10 V160" stroke="#a8875a" stroke-width="3"/><rect x="88" y="10" width="24" height="150" fill="${ENDO}" opacity=".6"/><path id="tubeP" d="M100 4 C92 50 108 110 100 166" fill="none"/>`+T(140,22,'الفم','font-size="12"')+T(140,158,'الشرج','font-size="12"')+`<circle id="tubeD" r="6" fill="var(--acc)" opacity="0"/>`;
+ let busy=false;
+ $('#feedBtn').onclick=()=>{if(busy)return;busy=true;const P=[[$('#sacP'),$('#sacD')],[$('#tubeP'),$('#tubeD')]];const t0=performance.now(),D=RM?1:2600;
+  const f=now=>{const u=Math.min(1,(now-t0)/D);P.forEach(([p,d])=>{const L=p.getTotalLength(),pt=p.getPointAtLength(L*u);d.setAttribute('cx',pt.x);d.setAttribute('cy',pt.y);d.setAttribute('opacity',u<1?1:0);d.setAttribute('fill',u>.5?'#7a5a3a':'var(--acc)')});if(u<1)requestAnimationFrame(f);else busy=false};requestAnimationFrame(f)};
+}
+
+/* ---------- cross sections ---------- */
+const ring=(r,cr,fill,cls,cx=150,cy=150)=>{const n=Math.max(6,Math.floor(2*Math.PI*r/(cr*2.05)));let s='';for(let i=0;i<n;i++){const a=i/n*Math.PI*2;s+=`<circle cx="${(cx+Math.cos(a)*r).toFixed(1)}" cy="${(cy+Math.sin(a)*r).toFixed(1)}" r="${cr}" fill="${fill}" stroke="#0003" stroke-width=".8"/>`}return s};
+const disk=(rOut,rIn,fill)=>`<path d="M${150-rOut} 150 a${rOut} ${rOut} 0 1 0 ${rOut*2} 0 a${rOut} ${rOut} 0 1 0 ${-rOut*2} 0 M${150-rIn} 150 a${rIn} ${rIn} 0 1 1 ${rIn*2} 0 a${rIn} ${rIn} 0 1 1 ${-rIn*2} 0" fill="${fill}" fill-rule="evenodd"/>`;
+const CS={
+ coel:()=>`<g class="ly" data-l="ecto">${ring(124,8,ECTO)}</g><g class="ly" data-l="meso">${disk(114,96,MESO)}${disk(52,42,MESO)}</g><g class="ly" data-l="cav">${disk(96,52,'var(--fluid)')}</g><g class="ly" data-l="endo">${ring(35,7,ENDO)}</g>`,
+ pseudo:()=>`<g class="ly" data-l="ecto">${ring(124,8,ECTO)}</g><g class="ly" data-l="meso">${disk(114,96,MESO)}</g><g class="ly" data-l="cav">${disk(96,44,'var(--fluid)')}</g><g class="ly" data-l="endo">${ring(35,7,ENDO)}</g>`,
+ acoel:()=>`<g transform="translate(0 150) scale(1 .62) translate(0 -150)"><g class="ly" data-l="ecto">${ring(124,8,ECTO)}</g><g class="ly" data-l="meso">${disk(114,44,MESO)}${[...Array(40)].map((_,i)=>{const a=i*2.4,r=52+(i*13)%58;return `<circle cx="${(150+Math.cos(a)*r).toFixed(1)}" cy="${(150+Math.sin(a)*r).toFixed(1)}" r="5" fill="none" stroke="#0002"/>`}).join('')}</g><g class="ly" data-l="endo">${ring(35,7,ENDO)}</g></g>`
+};
+{
+ const D={coel:['حقيقية التجويف الجسمي','مثل دودة الأرض. تجويف مملوء بسائل تحيط به الطبقة الوسطى كليًّا: تبطّن جدار الجسم من الخارج، وتغلّف القناة الهضمية والأعضاء من الداخل.'],
+  pseudo:['كاذبة التجويف الجسمي','مثل الديدان الأسطوانية. التجويف المملوء بسائل يقع بين الطبقتين الوسطى والداخلية، ويُبطَّن جزئيًّا بالطبقة الوسطى؛ فالقناة الهضمية (الطبقة الداخلية) تطفو فيه دون غلاف من الطبقة الوسطى.'],
+  acoel:['عديمة التجويف الجسمي','مثل الديدان المفلطحة. جسم مصمت: تملأ الطبقة الوسطى الفراغ بين الطبقة الخارجية والطبقة الداخلية، فلا يوجد تجويف ممتلئ بسائل.']};
+ const LY=[['ecto','الطبقة الخارجية',ECTO],['meso','الطبقة الوسطى',MESO],['endo','الطبقة الداخلية (القناة الهضمية)',ENDO],['cav','التجويف الممتلئ بسائل','var(--fluid)']];
+ let k='coel',l=null;
+ const draw=()=>{$('#csSvg').innerHTML=CS[k]()+`<circle cx="150" cy="150" r="${k==='acoel'?0:0}"/>`;
+  $('#cavT').textContent=D[k][0];$('#cavP').textContent=D[k][1];
+  $$('#cavChips .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.k===k));
+  $('#layerKey').innerHTML=LY.filter(x=>!(k==='acoel'&&x[0]==='cav')).map(x=>`<button class="chip" data-l="${x[0]}" aria-pressed="${l===x[0]}"><i style="background:${x[2]}"></i>${x[1]}</button>`).join('');
+  $$('#layerKey .chip').forEach(c=>c.onclick=()=>{l=l===c.dataset.l?null:c.dataset.l;draw()});
+  $('#csWrap').classList.toggle('dim',!!l);$$('#csSvg .ly').forEach(g=>g.classList.toggle('on',g.dataset.l===l));};
+ $('#cavChips').innerHTML=Object.entries(D).map(([x,v])=>`<button class="chip" data-k="${x}">${v[0]}</button>`).join('');
+ $$('#cavChips .chip').forEach(c=>c.onclick=()=>{k=c.dataset.k;if(k==='acoel'&&l==='cav')l=null;draw()});draw();
+}
+sorter('#cavSort','#cavScore',['حقيقي','كاذب','عديم التجويف'],[
+ ['جسمها مصمت بين القناة الهضمية وجدار الجسم',2,''],['التجويف تحيط به الطبقة الوسطى كليًّا',0,''],['التجويف يقع بين الطبقتين الوسطى والداخلية',1,''],['تنتقل فيها المواد الغذائية والفضلات بالانتشار من خلية إلى أخرى',2,'لعدم وجود جهاز الدوران.'],['دودة الأرض والحشرات والأسماك',0,''],['الديدان الأسطوانية',1,''],['الديدان المفلطحة',2,''],['مكّنها التجويف من تكوين جهاز دوران وجهاز عضلي',0,'']],'صنّفتِ صحيحًا');
+
+/* ---------- embryo development ---------- */
+{
+ const cell=(x,y,r,f='#9fd0e8',n=1)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="#4f8aa8" stroke-width="1.5"/>${n?`<circle cx="${x}" cy="${y}" r="${r*.32}" fill="#8b6fc6"/>`:''}`;
+ const four=(x,y,r)=>cell(x-r,y-r,r)+cell(x+r,y-r,r)+cell(x-r,y+r,r)+cell(x+r,y+r,r);
+ const arrow=(x1,y1,x2,y2)=>`<path d="M${x1} ${y1} L${x2} ${y2}" stroke="#c0392b" stroke-width="4" marker-end="url(#ah)"/>`;
+ const defs=`<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#c0392b"/></marker></defs>`;
+ const blast=()=>ring(80,11,'#9fd0e8',0,130,125)+`<circle cx="130" cy="125" r="66" fill="var(--fluid)" opacity=".5"/>`;
+ // gastrula: outer ectoderm ring with bottom opening, archenteron
+ const gastr=(meso)=>{let s='';const n=28;for(let i=0;i<n;i++){const a=i/n*Math.PI*2;if(Math.abs(a-Math.PI/2)<.32)continue;s+=`<circle cx="${(130+Math.cos(a)*86).toFixed(1)}" cy="${(120+Math.sin(a)*86).toFixed(1)}" r="10" fill="${ECTO}" stroke="#4f8aa8"/>`}
+  s+=`<path d="M112 206 L112 110 Q130 70 148 110 L148 206" fill="none" stroke="${ENDO}" stroke-width="16" stroke-linecap="round"/>`;
+  if(meso==='p')s+=cell(98,180,9,MESO,0)+cell(162,180,9,MESO,0)+cell(94,160,8,MESO,0)+cell(166,160,8,MESO,0);
+  if(meso==='d')s+=`<path d="M110 100 q-30 -10 -32 16 q14 10 32 -2Z M150 100 q30 -10 32 16 q-14 10 -32 -2Z" fill="${MESO}" stroke="#8a2030"/>`;return s};
+ const coel=(t)=>{let s=gastr(null);if(t==='p')s+=`<ellipse cx="80" cy="140" rx="24" ry="40" fill="${MESO}"/><ellipse cx="80" cy="140" rx="12" ry="26" fill="var(--fluid)"/><ellipse cx="180" cy="140" rx="24" ry="40" fill="${MESO}"/><ellipse cx="180" cy="140" rx="12" ry="26" fill="var(--fluid)"/>`;
+  else s+=`<ellipse cx="80" cy="112" rx="24" ry="34" fill="${MESO}"/><ellipse cx="80" cy="112" rx="13" ry="22" fill="var(--fluid)"/><ellipse cx="180" cy="112" rx="24" ry="34" fill="${MESO}"/><ellipse cx="180" cy="112" rx="13" ry="22" fill="var(--fluid)"/><path d="M104 108 h-6 M156 108 h6" stroke="${MESO}" stroke-width="5"/>`;return s};
+ const fin=(t)=>{let s=ring(86,10,ECTO,0,130,120)+`<circle cx="130" cy="120" r="74" fill="${MESO}" opacity=".35"/><circle cx="130" cy="120" r="64" fill="var(--fluid)"/><rect x="114" y="28" width="32" height="184" rx="10" fill="${ENDO}" stroke="#a8875a"/>`;
+  const top=t==='p'?'الشرج':'الفم',bot=t==='p'?'الفم':'الشرج';
+  s+=`<rect x="114" y="26" width="32" height="10" fill="#c0392b"/><rect x="114" y="204" width="32" height="10" fill="#c0392b"/>`+LB(196,40,top)+LB(196,226,bot+' (من فتحة البلاستيولا)');return s};
+ const S=[
+  {t:'أ. افترضي أنكِ أخذتِ خلية واحدة من الجنين في مرحلة الخلايا الأربع.',
+   p:[defs+four(70,70,22)+cell(190,70,22)+arrow(130,70,160,70)+arrow(190,100,190,150)+`<path d="M160 200 a30 30 0 0 1 60 0Z" fill="#9fd0e8" stroke="#4f8aa8" stroke-width="2"/>`+LB(190,236,'نموّ غير طبيعي'),'المصير النهائي لكل خلية يتحدد مبكرًا ولا يمكن تغييره: لا ينمو الجنين إلى يرقة طبيعية.'],
+   d:[defs+four(70,70,22)+cell(190,70,22)+arrow(130,70,160,70)+arrow(190,100,190,150)+ring(30,8,'#9fd0e8',0,190,196)+LB(190,240,'جنين طبيعي'),'كل خلية يمكن أن تتكوّن منها جنين جديد إذا انفصلت في مراحل الجنين المبكرة.']},
+  {t:'ب. مرحلة الخلايا الثماني: لاحظي موقع الخلايا الأربع العليا من السفلى.',
+   p:[[0,1,2,3].map(i=>cell(58+i*48,160,23)).join('')+[0,1,2].map(i=>cell(82+i*48,118,21)).join('')+cell(34,118,21)+LB(130,226,'العليا في الفراغات بين السفلى'),'تنشأ الخلايا العليا فوق الفراغات بين الخلايا السفلى، مكوّنة شكلًا لولبيًّا.'],
+   d:[[0,1,2,3].map(i=>cell(58+i*48,160,23)+cell(58+i*48,114,23)).join('')+LB(130,226,'العليا فوق السفلى مباشرة'),'تنتظم الخلايا الأربع العليا مباشرة فوق الخلايا الأربع السفلية.']},
+  {t:'ج. تتكوّن البلاستيولا (كرة مجوفة من الخلايا) في كلا النوعين.',p:[blast(),'البلاستيولا.'],d:[blast(),'البلاستيولا.']},
+  {t:'د. تنثني البلاستيولا لتكوّن الجاسترولا. لاحظي موقع الطبقة الوسطى.',
+   p:[gastr('p')+LB(130,244,'فتحة البلاستيولا'),'تنشأ الطبقة الوسطى من خلايا قرب فتحة البلاستيولا.'],
+   d:[gastr('d')+LB(130,244,'فتحة البلاستيولا'),'تنشأ الطبقة الوسطى من جيوب في جدار القناة الهضمية.']},
+  {t:'هـ. يتكوّن التجويف الجسمي.',
+   p:[coel('p'),'تنشطر الطبقة الوسطى، ويصبح التجويف بين القطعتين هو التجويف الجسمي.'],
+   d:[coel('d'),'يتكوّن التجويف من جيوب (أكياس) من الطبقة الوسطى تنفصل عن القناة الهضمية.']},
+  {t:'و. ماذا تصبح فتحة البلاستيولا؟',
+   p:[fin('p'),'فتحة البلاستيولا تصبح <b>الفم</b>.'],d:[fin('d'),'فتحة البلاستيولا تصبح <b>الشرج</b>، ويتكوّن الفم لاحقًا من فتحة أخرى.']}];
+ const L=['أ','ب','ج','د','هـ','و'];let st=0;
+ $('#stepBtns').innerHTML=L.map((x,i)=>`<button data-i="${i}" aria-label="الخطوة ${x}">${x}</button>`).join('');
+ const draw=()=>{const s=S[st];$('#protoSvg').innerHTML=s.p[0];$('#deutSvg').innerHTML=s.d[0];$('#protoCap').innerHTML=s.p[1];$('#deutCap').innerHTML=s.d[1];$('#stepTxt').innerHTML=`<b>${s.t}</b>`;
+  $$('#stepBtns button').forEach(b=>b.setAttribute('aria-current',+b.dataset.i===st));$('#prevS').disabled=st===0;$('#nextS').disabled=st===S.length-1;};
+ $$('#stepBtns button').forEach(b=>b.onclick=()=>{st=+b.dataset.i;draw()});$('#prevS').onclick=()=>{if(st>0){st--;draw()}};$('#nextS').onclick=()=>{if(st<S.length-1){st++;draw()}};draw();
+ $('#pdTable').innerHTML=[['فتحة البلاستيولا تصبح','الفم','الشرج'],['مصير الخلية','يتحدد مبكرًا','يمكن أن يتغير'],['الخلايا الثماني','لولبية','فوق بعضها'],['التجويف الجسمي','من انشطار الطبقة الوسطى','من جيوب في الطبقة الوسطى']].map(r=>`<div style="display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:6px;font-size:15px;border-bottom:1px solid var(--line);padding:6px 0"><b>${r[0]}</b><span style="color:var(--acc)">${r[1]}</span><span style="color:var(--g)">${r[2]}</span></div>`).join('');
+}
+{
+ const O=[['نعم: الحصان من الحبليات، وهي ثانوية الفم',1],['نعم: الحصان بدائي الفم لأن له تجويفًا حقيقيًّا',0],['لا يمكن معرفة ذلك',0]];
+ $('#horseQ').innerHTML=O.map((o,i)=>`<button class="chip" data-i="${i}">${o[0]}</button>`).join('');
+ let done=false;$$('#horseQ .chip').forEach(b=>b.onclick=()=>{if(done)return;done=true;const ok=O[b.dataset.i][1];b.classList.add(ok?'right':'wrong');if(!ok)$$('#horseQ .chip')[0].classList.add('right');
+  $('#horseFb').innerHTML=(ok?'<b>صحيح.</b> ':'<b>الإجابة الصحيحة هي الأولى.</b> ')+'الحصان من الحبليات (مثل الكلاب)، والحبليات في مخطط العلاقات تقع على فرع ثانوية الفم. ويمكن التحقق بتتبّع تكوينه الجنيني: فتحة البلاستيولا عنده تصبح الشرج. ووجود التجويف الحقيقي لا يكفي، لأن الفرعين كليهما حقيقيا التجويف.'});
+}
+sorter('#pdSort','#pdScore',['بدائية الفم','ثانوية الفم'],[
+ ['القواقع',0,''],['قنفذ البحر',1,''],['دودة الأرض',0,''],['الكلاب',1,''],['العناكب',0,'من مفصليات الأرجل.'],['الطيور',1,'من الحبليات.'],['الفم يتكوّن من أول فتحة في الجاسترولا',0,''],['خلية تنفصل في مرحلة مبكرة تنمو جنينًا جديدًا',1,'']],'صنّفتِ صحيحًا');
+
+/* ---------- segmentation ---------- */
+{
+ let hurt=false;
+ const draw=v=>{const t=v/100;let s=`<rect y="200" width="640" height="40" fill="#b08a5a" opacity=".5"/>`;
+  // segmented tail
+  let x=120,y=190,a=-Math.PI/2;const segs=10;s+=`<ellipse cx="120" cy="200" rx="60" ry="16" fill="#c97a2e"/>`;
+  for(let i=0;i<segs;i++){const L=16-i*.4;a+= (i? t*0.32:0) ;const nx=x+Math.cos(a)*L,ny=y+Math.sin(a)*L;const bad=hurt&&i===4;
+   s+=`<ellipse cx="${((x+nx)/2).toFixed(1)}" cy="${((y+ny)/2).toFixed(1)}" rx="${(10-i*.35).toFixed(1)}" ry="${(L/2+2).toFixed(1)}" transform="rotate(${(a*180/Math.PI+90).toFixed(1)} ${((x+nx)/2).toFixed(1)} ${((y+ny)/2).toFixed(1)})" fill="${bad?'#7a7a7a':'#e0913a'}" stroke="#8a4a10" stroke-width="1.5"/>`;x=nx;y=ny}
+  s+=`<path d="M${x} ${y} l${(Math.cos(a+1)*12).toFixed(1)} ${(Math.sin(a+1)*12).toFixed(1)}" stroke="#5a2a08" stroke-width="4" stroke-linecap="round"/>`;
+  // rigid tail
+  const ra=-Math.PI/2+t*0.5,len=150;s+=`<ellipse cx="460" cy="200" rx="60" ry="16" fill="#9a8a7a"/><path d="M460 190 l${(Math.cos(ra)*len).toFixed(1)} ${(Math.sin(ra)*len).toFixed(1)}" stroke="#b8a898" stroke-width="16" stroke-linecap="round"/>`;
+  s+=T(140,232,'جسم مقسّم إلى قطع','font-weight="600"')+T(460,232,'جسم غير مقسّم','font-weight="600"');
+  $('#segSvg').innerHTML=s;$('#segV').textContent=AR(v);
+  $('#segTxt').innerHTML=(v<20?'حرّكي المؤشر وقارني الذيلين.':'الذيل المقسّم ينثني قطعة بعد قطعة فيلتفّ ويوجّه طرفه إلى اتجاهات مختلفة، أما غير المقسّم فيميل كله قطعة واحدة.')+(hurt?' <b>القطعة الرمادية تالفة</b>، ومع ذلك يستمر الحيوان في العيش، وتنجز القطع الأخرى عملها.':'');};
+ $('#segR').oninput=e=>draw(+e.target.value);$('#hurtBtn').onclick=()=>{hurt=!hurt;$('#hurtBtn').textContent=hurt?'أصلحي القطعة':'أتلفي قطعة واحدة';draw(+$('#segR').value)};draw(0);
+}
+
+/* ---------- microscope ---------- */
+{
+ const hydra=()=>`<g class="ly">${ring(110,9,ECTO)}</g><path d="M${150-98} 150 a98 98 0 1 0 196 0 a98 98 0 1 0 -196 0" fill="none" stroke="#cfc7a0" stroke-width="5" opacity=".8"/>${ring(86,9,ENDO)}<circle cx="150" cy="150" r="74" fill="#1a3a44" opacity=".6"/>`;
+ const SL={worm:['دودة الأرض',()=>CS.coel(),'تجويف مملوء بسائل تحيط به الطبقة الوسطى (الحمراء) من الجهتين: تجويف جسمي حقيقي.'],hydra:['الهيدرا',hydra,'طبقتان فقط: خارجية وداخلية، بينهما مادة هلامية رقيقة، والفراغ في الوسط هو تجويف الهضم. لا يوجد تجويف جسمي.']};
+ let k='worm',mag=0;
+ const draw=()=>{const sc=mag?1.9:1;$('#scopeSvg').innerHTML=`<rect width="300" height="300" fill="#f4efe0"/><g transform="translate(150 150) scale(${sc}) translate(-150 -150)">${SL[k][1]()}</g>`;
+  $('#scopeTxt').textContent=`${SL[k][0]} · ${mag?'قوة التكبير الكبرى':'قوة التكبير الصغرى'}: ${SL[k][2]}`;
+  $$('#slideChips .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.k===k));$$('#magChips .chip').forEach(c=>c.setAttribute('aria-pressed',+c.dataset.m===mag));};
+ $('#slideChips').innerHTML=Object.entries(SL).map(([x,v])=>`<button class="chip" data-k="${x}">شريحة ${v[0]}</button>`).join('');
+ $('#magChips').innerHTML=['التكبير الأصغر','التكبير الأكبر'].map((x,i)=>`<button class="chip" data-m="${i}">${x}</button>`).join('');
+ $$('#slideChips .chip').forEach(c=>c.onclick=()=>{k=c.dataset.k;draw()});$$('#magChips .chip').forEach(c=>c.onclick=()=>{mag=+c.dataset.m;draw()});draw();
+}
+
+/* ---------- quiz ---------- */
+{
+ const Q=[
+  ['ما الصفة التشريحية الأولى التي أشارت إلى اختلاف رئيس في مستويات بناء الجسم؟',['الأنسجة','التقسيم','التجويف الجسمي','تميّز الرأس'],0,'الإسفنجيات وحدها لا أنسجة لها، وكل الشعب الأخرى لها أنسجة.'],
+  ['حيوان يمكن تقسيمه عبر أي مستوى يمر بمحوره المركزي إلى نصفين متساويين. ما نوع تناظره؟',['شعاعي','جانبي','عديم التناظر'],0,'مثل قنديل البحر.'],
+  ['ما الذي يميّز الحيوانات ذات التناظر الجانبي عن ذات التناظر الشعاعي من حيث الطبقات الجنينية؟',['لها ثلاث طبقات: خارجية ووسطى وداخلية','لها طبقتان فقط','ليس لها طبقات جنينية'],0,'وأغلب الحيوانات الشعاعية تنمو من طبقتين.'],
+  ['أين يتكوّن التجويف الجسمي الكاذب؟',['بين الطبقتين الوسطى والداخلية','داخل الطبقة الوسطى كليًّا','بين الطبقتين الخارجية والوسطى'],0,'ويُبطَّن جزئيًّا بالطبقة الوسطى.'],
+  ['كيف تنتقل المواد الغذائية في جسم الديدان المفلطحة؟',['بالانتشار من خلية إلى أخرى','عبر جهاز الدوران','عبر سائل التجويف الجسمي'],0,'فهي عديمة التجويف الجسمي ولا جهاز دوران لها.'],
+  ['في الحيوانات ثانوية الفم، تصبح أول فتحة في الجاسترولا:',['الشرج','الفم','التجويف الجسمي'],0,'ويتكوّن الفم لاحقًا من فتحة أخرى.'],
+  ['ماذا يحدث إذا فُصلت خلية من جنين حيوان بدائي الفم في مرحلة الخلايا الأربع؟',['لا ينمو الجنين إلى يرقة طبيعية','تنمو منها يرقة طبيعية','تتحول إلى بلاستيولا مباشرة'],0,'لأن المصير النهائي لكل خلية لا يمكن تغييره.'],
+  ['أي الشعب أكثر صلة بشعبة مفصليات الأرجل حسب مخطط العلاقات التركيبية؟',['الديدان الحلقية','شوكيات الجلد','اللاسعات','الإسفنجيات'],0,'تشتركان في نقطة التفرّع «التقسيم» بعد «بدائية الفم».'],
+  ['لماذا تكون الحركة في الحيوانات المقسّمة أكثر كفاءة؟',['لأن القطع تتحرك مستقلة بعضها عن بعض','لأن جسمها مصمت','لأن لها تناظرًا شعاعيًّا'],0,'وتستطيع كذلك العيش إذا تلفت إحدى قطعها.']];
+ const order=Q.map(q=>{const o=q[1].map((t,i)=>[t,i]);for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}return o});
+ let first=0,done=0;
+ $('#quizBox').innerHTML=Q.map((q,i)=>`<div class="card q" data-i="${i}"><p>${AR(i+1)}. ${q[0]}</p><div class="chips">${order[i].map(o=>`<button class="chip" data-j="${o[1]}">${o[0]}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
+ $$('#quizBox .q').forEach(card=>{const q=Q[card.dataset.i];let tries=0,solved=false;
+  card.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(solved||b.classList.contains('wrong'))return;tries++;const ok=+b.dataset.j===q[2];const fb=card.querySelector('.fb');fb.hidden=false;
+   if(ok){solved=true;b.classList.add('right');card.classList.remove('bad');card.classList.add('ok');if(tries===1)first++;done++;fb.innerHTML=`<b>${tries===1?'أحسنتِ.':'صحيح الآن.'}</b> ${q[3]}`;
+    if(done===Q.length){const pct=Math.round(first/Q.length*100);$('#quizEnd').hidden=false;$('#quizScore').textContent=`${AR(first)} / ${AR(Q.length)}`;$('#quizMsg').textContent=`أصبتِ من المحاولة الأولى في ${AR(first)} أسئلة (${AR(pct)}٪). ${pct>=80?'عمل رائع!':'راجعي الأقسام التي أخطأتِ فيها.'}`;
+     if(!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:pct,tasks:Q.length},'*')}catch(e){}}}}
+   else{b.classList.add('wrong');card.classList.add('bad');fb.innerHTML='<b>حاولي مرة أخرى.</b>'}})});
+}
+}
+</script>
+</body>
+</html>
