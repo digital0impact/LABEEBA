@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الإسفنجيات واللاسعات</title>
+<meta name="claude:search" content="درس أحياء تفاعلي باللغة العربية عن الإسفنجيات واللاسعات: تركيب الجسم، والتغذي الترشيحي، والخلايا اللاسعة، والتجويف المعوي الوعائي، والشبكة العصبية، والطورين البوليبي والميدوزي، والمرجان وابيضاضه. تشغّل الطالبة تيار الماء في الإسفنج، وتطلق الكيس الخيطي اللاسع، وتتابع دورة حياة قنديل البحر، وتحلل بيانات استنزاف الشعاب المرجانية، ثم تجيب عن أسئلة التقويم. صفحة بألوان البحر الزرقاء والإسفنج البرتقالي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* IDEA: قاع البحر — أزرق المحيط، برتقالي الإسفنج للتمييز، وبنفسجي قنديل البحر */
+:root{color-scheme:light dark;--bg:light-dark(#f3f7fa,#0a141c);--card:light-dark(#fff,#122130);--ink:light-dark(#12202b,#e3edf3);--mut:light-dark(#4d5f6b,#a0b3bf);--line:light-dark(#d6e2ea,#24384a);--g:light-dark(#11618f,#6cc4f0);--g2:light-dark(#0a3f60,#b0e0f7);--gl:light-dark(#e0eef6,#16304a);--acc:light-dark(#c8631a,#ffa45c);--vio:light-dark(#6a4fb3,#bba6f2);--ok:light-dark(#1f7a3a,#6fd27a);--no:light-dark(#b3261e,#ff8a80);--sea:light-dark(#d8ecf6,#10283a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:1.25;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(26px,4vw,34px);color:var(--g2)}h3{font-size:20px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1040px;margin:auto}.alt{background:light-dark(#e6f0f6,#0e1c28)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.btn{font:600 16px "IBM Plex Sans Arabic",sans-serif;min-height:44px;padding:8px 18px;border-radius:12px;border:1.5px solid var(--g);background:var(--g);color:light-dark(#fff,#0a141c);cursor:pointer}
+.btn.o{background:transparent;color:var(--g)}.btn:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.mut{color:var(--mut)}.tag{display:inline-block;font-size:14px;background:var(--gl);color:var(--g2);border-radius:99px;padding:2px 12px}.note{font-size:14px;color:var(--mut)}
+.fig svg{display:block;width:100%;height:auto}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:start}
+.chips,.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.chips{margin:8px 0}
+.chip{min-height:44px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:15px "IBM Plex Sans Arabic";cursor:pointer}
+.chip[aria-pressed=true]{background:var(--g);border-color:var(--g);color:light-dark(#fff,#0a141c)}
+.chip.right{background:var(--ok);border-color:var(--ok);color:light-dark(#fff,#0a141c)}.chip.wrong{background:var(--no);border-color:var(--no);color:#fff}
+.info{background:var(--gl);border-radius:14px;padding:12px 14px;margin-top:10px;min-height:80px}
+.reveal{margin-top:10px}.reveal summary{cursor:pointer;color:var(--g);font-weight:600;min-height:44px;display:flex;align-items:center}
+.status{font-weight:600}input[type=range]{width:100%;height:44px;accent-color:var(--acc)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(180deg,light-dark(#cfe7f4,#0d2638),var(--bg));padding-bottom:0}
+.hero h1{font-size:clamp(34px,6vw,52px);color:var(--g2);line-height:1.08}
+.hero p{max-width:64ch;margin:0}
+nav.scroll{position:sticky;top:0;z-index:5;display:flex;gap:6px;padding:8px max(5vw,16px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
+@media(min-width:900px){nav.scroll{justify-content:center;flex-wrap:wrap}}
+</style>
+<header class="band hero">
+  <div class="wrap" style="display:grid;gap:8px">
+    <span class="tag">الأحياء · الدرس 6-3</span>
+    <h1>الإسفنجيات واللاسعات</h1>
+    <p><b>الفكرة الرئيسة:</b> الإسفنجيات واللاسعات أول شعب المملكة الحيوانية في سلم التصنيف. إسفنج بلا أنسجة ولا أعضاء يرشّح مئة لتر من الماء يوميًّا، وقنديل بحر يطلق سهمًا سامًّا في ثلاثة أجزاء من الألف من الثانية. في هذا الدرس تشغّلين تيار الماء، وتطلقين الكيس اللاسع، وتتابعين دورة حياة قنديل البحر.</p>
+    <div class="fig"><svg id="heroSvg" viewBox="0 0 900 300" role="img" aria-label="قاع بحر فيه إسفنج أنبوبي برتقالي وقنديل بحر يطفو وشقائق نعمان ومرجان"></svg></div>
+  </div>
+</header>
+<nav class="scroll" aria-label="أقسام الدرس">
+  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#sp">الإسفنجيات</a><a href="#feed">التغذي</a><a href="#sprep">تكاثر الإسفنج</a><a href="#spimp">أهمية الإسفنج</a><a href="#cn">اللاسعات</a><a href="#cnlife">الطوران</a><a href="#div">التنوع والمرجان</a><a href="#data">مختبر البيانات</a><a href="#cmp">المقارنة</a><a href="#quiz">التقويم</a>
+</nav>
+
+<style>
+.goals{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.goals a{display:block;text-decoration:none;color:inherit}.goals b{display:block;color:var(--acc);font-family:"Readex Pro";font-size:15px}
+</style>
+<section class="band" id="goals"><div class="wrap">
+  <h2>الأهداف</h2>
+  <p class="mut">بعد هذا الدرس ستكونين قادرة على أن:</p>
+  <div class="goals">
+    <a class="card" href="#sp"><b>الهدف الأول</b>تميّزي بين التركيب والوظيفة في الإسفنجيات واللاسعات.</a>
+    <a class="card" href="#div"><b>الهدف الثاني</b>تصفي تنوّع الإسفنجيات واللاسعات.</a>
+    <a class="card" href="#spimp"><b>الهدف الثالث</b>تقوّمي بيئة الإسفنجيات واللاسعات وأهميتها.</a>
+  </div>
+</div></section>
+
+<style>
+.flips{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr))}
+.flip{perspective:900px;border:0;background:none;padding:0;min-height:170px;cursor:pointer;font:inherit;color:inherit;text-align:start}
+.flip .in{position:relative;display:block;height:100%;min-height:170px;transition:transform .5s;transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;padding:16px;display:flex;flex-direction:column;justify-content:center;gap:4px;border:1px solid var(--line)}
+.flip .f{background:var(--card)}.flip .f strong{font-family:"Readex Pro";font-size:20px;color:var(--g2)}.flip .f i{font-style:normal;color:var(--mut);font-size:14px;direction:ltr;text-align:end}
+.flip .b{background:var(--gl);transform:rotateY(180deg);font-size:15px;line-height:1.6}
+.flip.rev .f{background:light-dark(#fdebdc,#2e2015)}
+</style>
+<section class="band alt" id="vocab"><div class="wrap">
+  <h2>المفردات</h2>
+  <p class="mut">اضغطي على كل بطاقة لتقلبيها. البطاقة البرتقالية مراجعة لمفردة سابقة.</p>
+  <div class="flips" id="flips"></div>
+</div></section>
+
+<style>
+.bags{display:flex;justify-content:center;gap:18px;align-items:end;margin-top:8px}
+.bags svg{width:min(46%,220px);height:auto}
+</style>
+<section class="band" id="sp"><div class="wrap">
+  <h2>الإسفنجيات Sponges</h2>
+  <div class="two">
+    <div>
+      <p style="margin-top:0"><b>الربط مع الحياة:</b> لعلكِ وضعتِ يومًا أشياء في كيس بلاستيكي، ثم وضعتِ الكيس في كيس آخر. ما فعلتِه بالكيسين يشبه تركيب الإسفنج الذي يتركّب من <b>طبقتين</b> (كيسين) إحداهما داخل الأخرى.</p>
+      <p>إذا تفحّصتِ إسفنجًا حيًّا فقد تندهشين كيف يؤدي هذا الحيوان عملًا كبيرًا بأقل التراكيب؛ فليس له <b>نسيج أو أعضاء</b>، وليس لمعظمه تناظر. ويمكن تقسيم الإسفنج إلى خلايا منفصلة، ثم تجتمع هذه الخلايا معًا مرة أخرى لتكوّن إسفنجًا جديدًا، وهذا أمر يتميز به الإسفنج ولا يوجد في حيوانات أخرى. وأغلب الإسفنجيات تعيش في بيئات بحرية.</p>
+      <p style="margin-bottom:0">في مخطط العلاقات التركيبية (الشكل 14-6) تتفرّع الإسفنجيات أولًا عند «متعددة الخلايا» على فرع <b>لا توجد أنسجة حقيقية</b>، وتتفرّع بقية الشعب، ومنها اللاسعات، على فرع «أنسجة».</p>
+    </div>
+    <div class="card">
+      <h3>كيس داخل كيس</h3>
+      <div class="bags">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><path d="M40 40 L30 190 H170 L160 40" fill="#cfe3f0" stroke="#5a8fb0" stroke-width="3"/><path d="M62 60 L56 176 H144 L138 60" fill="#f6c99a" stroke="#c8631a" stroke-width="3"/><text x="100" y="125" text-anchor="middle" font-size="15" fill="#5a3410" font-family="IBM Plex Sans Arabic">الكيس الداخلي</text><text x="100" y="30" text-anchor="middle" font-size="15" fill="currentColor" font-family="IBM Plex Sans Arabic">الكيس الخارجي</text></svg>
+        <svg viewBox="0 0 200 200" aria-hidden="true"><path d="M30 190 C14 120 30 60 50 26 H150 C170 60 186 120 170 190Z" fill="#e8a23a"/><path d="M58 190 C50 130 60 70 72 34 H128 C140 70 150 130 142 190Z" fill="#f4d9b0"/><path d="M76 190 C70 130 78 70 86 40 H114 C122 70 130 130 124 190Z" fill="#3a5868"/><text x="100" y="18" text-anchor="middle" font-size="15" fill="currentColor" font-family="IBM Plex Sans Arabic">إسفنج من الداخل</text></svg>
+      </div>
+      <p class="mut" style="margin:8px 0 0">طبقتان من الخلايا المستقلة، بينهما طبقة هلامية.</p>
+    </div>
+  </div>
+
+  <style>
+  .spgrid{display:grid;gap:16px;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:start}
+  @media(max-width:780px){.spgrid{grid-template-columns:1fr}}
+  .spbox{background:linear-gradient(180deg,light-dark(#d7ecf7,#0f2a3d),light-dark(#a9d2e8,#173f58));border-radius:16px}
+  .hot{cursor:pointer}.hot:hover .hl,.hot.on .hl{stroke:#ffd23a;stroke-width:4}
+  </style>
+  <div class="card" style="margin-top:16px">
+    <h3>تركيب الجسم Body structure (الشكل 15-6)</h3>
+    <p class="mut" style="margin-top:0">اضغطي على أي جزء في المقطع المكبَّر لتعرفي وظيفته، ثم شغّلي تيار الماء.</p>
+    <div class="spgrid">
+      <div class="fig spbox"><svg id="spSvg" viewBox="0 0 640 380" role="img" aria-label="إسفنج في مقطع طولي ومقطع مكبر لجداره يبين الثقوب والخلايا المطوقة والخلايا شبه الطلائية والخلايا شبه الأميبية والشويكات"></svg></div>
+      <div>
+        <div class="chips" id="spParts"></div>
+        <div class="info" id="spInfo" aria-live="polite">اختاري جزءًا.</div>
+        <div class="row" style="margin-top:10px"><button class="btn" id="flowBtn">شغّلي تيار الماء</button><button class="btn o" id="touchBtn">المسي الإسفنج</button></div>
+        <p id="flowTxt" class="mut" aria-live="polite" style="margin-bottom:0"></p>
+      </div>
+    </div>
+  </div>
+  <div class="two" style="margin-top:16px">
+    <div class="card"><h3>الطبقتان</h3><p style="margin:0">للإسفنج طبقتان من الخلايا المستقلة، بينهما <b>طبقة هلامية</b>، تقومان بجميع وظائف الحياة. تغطي الخلايا <b>شبه الطلائية</b> الإسفنج وتحميه، وتبطّن <b>الخلايا المطوقة</b> الإسفنج من الداخل. تتحرك أسواط الخلايا المطوقة في اتجاهات متعاكسة، فيدخل الماء الجسم عبر الثقوب، ويخرج مع الفضلات من <b>فتحة زفيرية</b> تشبه الفم في أعلاه.</p></div>
+    <div class="card"><h3>لماذا يصعب أن نظنه حيوانًا؟</h3><p style="margin:0">لأن الإسفنجيات لا تكوّن أنسجة. فالأنسجة تتكوّن من الطبقات الخارجية والوسطى والداخلية في أثناء التكوين الجنيني، في حين أن أجنة الإسفنجيات لا تكوّن الطبقتين الوسطى والداخلية. ومع ذلك يحصل الإسفنج على الغذاء ويهضمه وينمو ويتكاثر.</p></div>
+  </div>
+</div></section>
+
+<style>
+.tank{height:160px;border-radius:14px;border:2px solid var(--g);position:relative;overflow:hidden;background:var(--card)}
+.tank i{position:absolute;inset-inline:0;bottom:0;background:linear-gradient(180deg,#7fc4e8,#2b86b8);transition:height .4s}
+.big{font:700 clamp(30px,5vw,42px) "Readex Pro";color:var(--acc);line-height:1.1}
+.mini{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));margin-top:10px}
+.mini button{text-align:start;min-height:44px}
+</style>
+<section class="band alt" id="feed"><div class="wrap">
+  <h2>التغذّي والهضم Feeding and digestion</h2>
+  <div class="two">
+    <div>
+      <p style="margin-top:0">يحصل الإسفنج على غذائه عن طريق ترشيح الدقائق الصغيرة من الماء، لذا يُسمّى من الحيوانات ذات <b>التغذّي الترشيحي</b> filter feeder. تدخل المغذيات والأكسجين الذائب في الماء عبر الثقوب إلى جسم الإسفنج، حيث تلتصق دقائق الغذاء بالخلايا، فتهضم كل خلية الغذاء الملتصق بها؛ أي أن <b>الهضم داخل الخلايا</b>.</p>
+      <p>وعلى الرغم من أن لليرقة سوطًا تسبح به بحرية، فإن تحرّك الإسفنج المكتمل النمو محدود. وتتمثل تكيّفات المخلوقات ذات التغذّي الترشيحي في كونها <b>جالسة</b> sessile: تلتصق وتبقى في المكان نفسه.</p>
+      <details class="reveal"><summary>ماذا قرأت؟ بيّني لماذا يُعدّ التغذّي الترشيحي تكيّفًا ذا فائدة للإسفنج.</summary><p style="margin:0">لأن الإسفنج جالس لا يتحرك للبحث عن غذائه؛ فبالترشيح يأتيه الغذاء والأكسجين مع تيار الماء الذي تولّده أسواط خلاياه المطوقة، وتخرج فضلاته مع الماء نفسه من الفتحة الزفيرية، فيحصل على كل حاجته وهو ثابت في مكانه.</p></details>
+    </div>
+    <div class="card">
+      <h3>كم لترًا يرشّح الإسفنج؟</h3>
+      <p class="mut" style="margin-top:0">قد تبدو هذه العملية غير فعالة، إلا أن إسفنجًا طوله 10 cm يستطيع أن يرشّح نحو 100 L من الماء كل يوم.</p>
+      <label for="dayR">عدد الأيام: <b id="dayV">١</b></label>
+      <input type="range" id="dayR" min="1" max="30" value="1">
+      <div class="row" style="gap:14px;align-items:end">
+        <div class="tank" style="flex:1"><i id="tankI"></i></div>
+        <div style="flex:1.2"><div class="big" id="litV"></div><p class="mut" id="litT" style="margin:0"></p></div>
+      </div>
+      <p class="note" style="margin:6px 0 0">حساب تقريبي على أساس 100 لتر يوميًّا لإسفنج طوله 10 cm.</p>
+    </div>
+  </div>
+  <div class="two" style="margin-top:16px">
+    <div class="card">
+      <h3>الدعامة Support</h3>
+      <p style="margin-top:0">توجد ضمن الطبقة الهلامية <b>خلايا شبه أميبية (قديمة)</b> archaeocyte، تستطيع الحركة وتغيير شكلها. وهي تشارك في الهضم، وفي إنتاج البويضات والحيوانات المنوية، والإخراج، ويمكن أن تتخصص فتنتج <b>الشويكات</b>: تراكيب صغيرة إبرية تكوّن دعامة الإسفنج.</p>
+      <p class="mut" style="margin-bottom:4px">مم تُصنع دعامة الإسفنج؟ اضغطي:</p>
+      <div class="chips" id="supChips"></div>
+      <div class="info" id="supInfo" aria-live="polite" style="min-height:60px">اختاري مادة.</div>
+    </div>
+    <div class="card">
+      <h3>الاستجابة للمثيرات Response to stimuli</h3>
+      <p style="margin-top:0">ليس للإسفنج جهاز عصبي، ولكن له خلايا شبه طلائية تحس بالمؤثرات الخارجية كاللمس أو المنبهات الكيميائية، وتستجيب <b>بإغلاق ثقوبه</b> لإيقاف تدفق تيار الماء. جرّبي زر «المسي الإسفنج» في الشكل أعلاه.</p>
+      <p class="mut" style="margin-bottom:4px">ما الذي يجعل الإسفنج يغلق ثقوبه؟</p>
+      <div class="mini" id="stimQ"></div>
+      <p id="stimFb" aria-live="polite" style="margin:6px 0 0"></p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.scn{display:grid;gap:16px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+@media(max-width:760px){.scn{grid-template-columns:1fr}}
+.seabox{background:linear-gradient(180deg,light-dark(#d4eaf6,#0f2a3d),light-dark(#9fcbe2,#183e55));border-radius:16px}
+.steps{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:10px 0}
+.steps button{min-width:44px;height:44px;border-radius:99px;border:1.5px solid var(--g);background:var(--card);color:var(--g);font:700 16px "Readex Pro";cursor:pointer;padding:0 12px}
+.steps button[aria-current=true]{background:var(--g);color:light-dark(#fff,#0a141c)}
+</style>
+<section class="band" id="sprep"><div class="wrap">
+  <h2>التكاثر في الإسفنج Reproduction</h2>
+  <div class="card">
+    <h3>التكاثر اللاجنسي: ماذا يحدث للإسفنج؟</h3>
+    <p class="mut" style="margin-top:0">تتكاثر الإسفنجيات لاجنسيًّا بالتجزّؤ، أو التبرعم، أو إنتاج البُريعمات gemmules. اختاري ما يحدث للإسفنج:</p>
+    <div class="chips" id="asexChips"></div>
+    <div class="scn">
+      <div class="fig seabox"><svg id="asexSvg" viewBox="0 0 420 260" role="img" aria-label="رسم يوضح طريقة التكاثر اللاجنسي المختارة"></svg></div>
+      <div class="info" id="asexInfo" aria-live="polite" style="margin:0"></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>التكاثر الجنسي (الشكل 16-6)</h3>
+    <p style="margin-top:0">تتكاثر أغلب الإسفنجيات جنسيًّا. بعضها له جنسان منفصلان، لكن أغلبها <b>خنثى</b>: ينتج البويضات والحيوانات المنوية معًا. تبقى البويضات داخل الإسفنج، بينما تنطلق الحيوانات المنوية في الماء. تابعي الخطوات:</p>
+    <div class="steps" id="sexBtns"></div>
+    <div class="fig seabox"><svg id="sexSvg" viewBox="0 0 640 260" role="img" aria-label="خطوات التكاثر الجنسي في الإسفنج"></svg></div>
+    <div class="info" id="sexTxt" aria-live="polite" style="min-height:60px"></div>
+    <div class="row" style="justify-content:center;margin-top:8px"><button class="btn o" id="sexPrev">السابقة</button><button class="btn" id="sexNext">التالية</button></div>
+  </div>
+  <div class="two" style="margin-top:16px">
+    <div class="card"><h3>قوّمي: هل الإخصاب في الإسفنج في أثناء التكاثر الجنسي داخلي أم خارجي؟</h3><div class="chips" id="fertQ"></div><p id="fertFb" aria-live="polite" style="margin:0"></p></div>
+    <div class="card"><h3>ماذا قرأت؟ صفي الطرائق التي يتكاثر بها الإسفنج.</h3><details class="reveal" style="margin:0"><summary>إجابة مقترحة</summary><p style="margin:0"><b>لاجنسيًّا</b> بثلاث طرائق: التجزّؤ (قطعة تنفصل بعاصفة وتنمو إسفنجًا كاملًا)، والتبرعم (نمو صغير يسقط ويستقر وينمو)، والبُريعمات (أجسام تشبه البذور في إسفنجيات المياه العذبة تعيش خلال الجفاف أو التجمّد). و<b>جنسيًّا</b>: حيوانات منوية تحملها تيارات الماء إلى إسفنج آخر، فتخصب البويضة داخله، وتسبح اليرقة بأهدابها ثم تلتصق بسطح وتنمو.</p></details></div>
+  </div>
+</div></section>
+
+<style>
+.cellbox{background:#0b1418;border-radius:16px}
+</style>
+<section class="band alt" id="spimp"><div class="wrap">
+  <h2>أهمية الإسفنج Importance of sponge</h2>
+  <div class="two">
+    <div>
+      <p style="margin-top:0">على الرغم من وجود الشويكات وسُمّية بعض مركبات الإسفنج، وهو أمر لا يشجع المفترسات كثيرًا على التغذي عليه، فإن الإسفنجيات <b>غذاء</b> لبعض الأسماك الاستوائية والسلاحف. كما تشكّل <b>بيئات</b> للعديد من الديدان والأسماك ولمستعمرات تكافلية من الطحالب الخضراء. ويعيش بعضها على ظهور بعض القشريات والرخويات لتمكّنها من التخفي؛ فسرطان البحر في الشكل 17-6 يحمل إسفنجًا حيًّا مستخدمًا زوجًا من أرجله ليثبته على ظهره.</p>
+      <p><b>للإنسان:</b> الإسفنجيات التي تحوي شويكات مصنوعة من ألياف الإسفنجين تُستعمل غالبًا في تنظيف المنازل والاتصالات. وتركّز الأبحاث الطبية على مركبات دوائية يفرزها الإسفنج ذات تأثير مضاد للبكتيريا والالتهابات وحتى الأورام، ويدخل بعضها في أدوية لأمراض الأجهزة التنفسية والدورانية والهضمية.</p>
+    </div>
+    <div class="card">
+      <h3>الربط مع الصحة: ديسكوديرمولايد Discodermolide</h3>
+      <p class="mut" style="margin-top:0">مادة من إسفنجيات المياه العميقة توقف خلايا السرطان عن الانقسام، بتحطيم النواة وإعادة ترتيب شبكة الأنيبيبات الدقيقة التي تحافظ على شكل الخلية (الشكل 18-6).</p>
+      <div class="chips" id="cellChips"></div>
+      <div class="fig cellbox"><svg id="cellSvg" viewBox="0 0 300 200" role="img" aria-label="خلايا سرطانية ونوى وأنيبيبات دقيقة قبل المعالجة وبعدها"></svg></div>
+      <p id="cellTxt" class="mut" aria-live="polite" style="margin-bottom:0"></p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.nemgrid{display:grid;gap:16px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+@media(max-width:760px){.nemgrid{grid-template-columns:1fr}}
+.stat{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));margin-top:10px}
+.stat div{background:var(--gl);border-radius:12px;padding:10px}.stat b{display:block;font:700 22px "Readex Pro";color:var(--acc)}
+.vbox{background:linear-gradient(180deg,light-dark(#e6e0f7,#1d1a35),light-dark(#cfc4ef,#2a2350));border-radius:16px}
+</style>
+<section class="band" id="cn"><div class="wrap">
+  <h2>اللاسعات (الجوفمعويات) Cnidarians</h2>
+  <div class="two">
+    <div>
+      <p style="margin-top:0">تصوّري أنكِ ذهبتِ لتسبحي تحت الماء حول الشعاب المرجانية، وارتديتِ سترة السباحة التي تقيك لسع قنديل البحر الطافي، ثم ذهبتِ لمشاهدة شقائق النعمان الجميلة. هذان الحيوانان ينتميان إلى شعبة <b>اللاسعات</b> (الشكل 19-6). تضم الشعبة نحو 10,000 نوع، معظمها يعيش في المياه المالحة.</p>
+      <p><b>تركيب الجسم:</b> تشبه اللاسعاتُ الإسفنجياتِ في احتوائها على <b>فتحة واحدة</b> للجسم، ولأغلبها طبقتان من الخلايا. لكن الطبقتين في اللاسعات تنتظمان في <b>أنسجة</b> لها وظائف محددة: تحمي الطبقة الخارجية الجسم، وتقوم الطبقة الداخلية أساسًا بالهضم.</p>
+      <p style="margin-bottom:0">ولأن اللاسعات تحوي أنسجة فإن لها <b>تناظرًا شعاعيًّا</b>؛ فيمكن للحيوانات البطيئة الحركة أو غير المتحركة أن ترصد الفرائس القادمة من أي اتجاه وتمسك بها. وقد هيّأ الله سبحانه وتعالى للاسعات تكيّفات تساعدها على الطفو على الماء أو الالتصاق بسطوح الأجسام تحت سطح الماء.</p>
+    </div>
+    <div class="card">
+      <h3>طافية أم جالسة؟</h3>
+      <div class="fig vbox"><svg id="twoSvg" viewBox="0 0 360 220" role="img" aria-label="قنديل بحر يطفو حرًّا وشقائق نعمان جالسة على صخرة"></svg></div>
+      <details class="reveal"><summary>وضّحي كيف يساعد التناظر الشعاعي اللاسعات على الحصول على غذائها.</summary><p style="margin:0">تخرج اللوامس حول الفم في جميع الاتجاهات، فيرصد الحيوان الجالس أو البطيء الفريسة القادمة من أي جهة ويمسك بها دون أن يحتاج إلى الالتفات إليها.</p></details>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h3>أطلقي الكيس الخيطي اللاسع (الشكل 20-6)</h3>
+    <div class="nemgrid">
+      <div>
+        <p style="margin-top:0">لوامس اللاسعات مزوّدة بخلايا لاسعة، ومن هنا اكتسبت اسمها. تحتوي <b>الخلايا اللاسعة</b> cnidocytes على <b>كيس خيطي لاسع</b> nematocyst: حوصلة تحوي أنبوبًا ملتفًّا شبيهًا بالخيط، فيه سمّ وخطاطيف. وتزداد نفاذية غشاء الكيس نتيجة للمس أو لمنبه كيميائي، مما يسمح باندفاع ماء كثير إلى داخلها.</p>
+        <div class="row"><button class="btn" id="fireBtn">المسي المجس (المحفّز)</button><button class="btn o" id="slowBtn" aria-pressed="false">عرض بطيء</button></div>
+        <p id="fireTxt" aria-live="polite" style="margin-bottom:0"></p>
+      </div>
+      <div class="fig vbox"><svg id="nemSvg" viewBox="0 0 320 300" role="img" aria-label="خلية لاسعة فيها كيس خيطي ملتف ومجس، وينطلق الأنبوب الشبيه بالخيط عند اللمس"></svg></div>
+    </div>
+    <div class="stat">
+      <div><b>~150 ضغطًا جويًّا</b>مقدار الضغط داخل الكيس قبل انطلاقه</div>
+      <div><b>20 مرة</b>ضغط الهواء في إطار عجل الدراجة</div>
+      <div><b>3/1000 ثانية</b>زمن الانطلاق: من أسرع العمليات الخلوية</div>
+    </div>
+    <p class="note" style="margin:8px 0 0"><b>الربط مع الفيزياء:</b> يشبه عمله عمل الرمح في صيد الحيتان، بقوة ناتجة عن زيادة الضغط الأسموزي. وله القدرة على اختراق الغطاء القشري لسرطان البحر، فيصبح هرب الفريسة غير ممكن.</p>
+  </div>
+
+  <div class="two" style="margin-top:16px">
+    <div class="card">
+      <h3>التجويف المعوي الوعائي (الشكل 21-6)</h3>
+      <p style="margin-top:0">تُجلب الفريسة بعد الإمساك بها بالكيس اللاسع واللوامس إلى الفم. وتحيط الطبقة الداخلية بفراغ يُسمّى <b>التجويف المعوي الوعائي</b> gastrovascular cavity، تفرز خلاياه إنزيمات هاضمة على الفريسة. ثم تُطرد المواد غير المهضومة عبر <b>الفم</b> نفسه.</p>
+      <div class="fig vbox"><svg id="gvSvg" viewBox="0 0 300 300" role="img" aria-label="بوليب في مقطع طولي يبين اللوامس والفم والطبقتين والتجويف المعوي الوعائي"></svg></div>
+      <div class="row" style="justify-content:center;margin-top:8px"><button class="btn" id="gvBtn">قدّمي فريسة</button></div>
+      <p id="gvTxt" class="mut" aria-live="polite" style="margin-bottom:0">تذكّري: الهضم في الإسفنج داخل كل خلية، أما في اللاسعات ففي التجويف المعوي.</p>
+    </div>
+    <div class="card">
+      <h3>الشبكة العصبية Nerve net</h3>
+      <p style="margin-top:0">إلى جانب الخلايا المتكيّفة للهضم، تحوي اللاسعات جهازًا عصبيًّا يتكوّن من <b>شبكة عصبية</b> توصل السيالات من جميع أجزاء الجسم وإليه. تسبب السيالات انقباض خلايا شبه عضلية في طبقتي الخلايا، فتتحرك اللوامس للإمساك بالفريسة. ولا توجد في اللاسعات أوعية دموية، أو جهاز تنفس، أو أعضاء للإخراج.</p>
+      <p class="mut" style="margin:0">اضغطي على أي نقطة في الشبكة لتري انتشار السيال:</p>
+      <div class="fig vbox"><svg id="netSvg" viewBox="0 0 300 280" role="img" aria-label="هيدرا فيها شبكة عصبية من نقاط متصلة"></svg></div>
+      <details class="reveal"><summary>ماذا قرأت؟ قارني بين استجابة اللاسعات والإسفنج للمثيرات.</summary><p style="margin:0">الإسفنج بلا جهاز عصبي: خلاياه شبه الطلائية تحس باللمس أو المنبه الكيميائي وتستجيب كل منها بإغلاق الثقوب. أما اللاسعات فلها شبكة عصبية بسيطة تنقل السيال إلى الجسم كله، فتنقبض الخلايا شبه العضلية وتتحرك اللوامس معًا للإمساك بالفريسة.</p></details>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.cyc{display:grid;gap:16px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center}
+@media(max-width:760px){.cyc{grid-template-columns:1fr}}
+.sorts{display:grid;gap:10px}
+.sort{display:grid;gap:8px;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+@media(max-width:640px){.sort{grid-template-columns:1fr}}
+.sort .opts{display:flex;gap:6px;flex-wrap:wrap}.sort.ok{border-color:var(--ok)}.sort.bad{border-color:var(--no)}.sort .fb{grid-column:1/-1;font-size:15px;margin:0}
+.kind{display:inline-block;border-radius:99px;padding:0 10px;font-size:14px;color:#fff}
+</style>
+<section class="band alt" id="cnlife"><div class="wrap">
+  <h2>التكاثر في اللاسعات: الطور البوليبي والطور الميدوزي</h2>
+  <p>تتميز اللاسعات بتكيّفات لم تظهر في كثير من الحيوانات الأخرى؛ فأغلبها يوجد في طورين جسميين: الطور <b>البوليبي</b> polyp وجسمه يشبه الأنبوب وفمه محاط بلوامس، والطور <b>الميدوزي</b> medusa وجسمه يشبه المظلّة وتتدلى منه لوامس ويقع فمه على السطح البطني بين اللوامس.</p>
+  <div class="card">
+    <h3>دورة حياة قنديل البحر (الشكل 22-6)</h3>
+    <p class="mut" style="margin-top:0">تتبادل مراحل التكاثر <span class="kind" style="background:#c8631a">الجنسي</span> و<span class="kind" style="background:#6a4fb3">اللاجنسي</span> خلال فترة حياتها. اضغطي على مرحلة أو استعملي الأزرار:</p>
+    <div class="cyc">
+      <div class="fig vbox"><svg id="cycSvg" viewBox="0 0 400 400" role="img" aria-label="دورة حياة قنديل البحر بثماني مراحل على دائرة"></svg></div>
+      <div>
+        <h3 id="cycT" style="margin-bottom:4px"></h3>
+        <p id="cycP" style="margin-top:0" aria-live="polite"></p>
+        <div class="row"><button class="btn o" id="cycPrev">السابقة</button><button class="btn" id="cycNext">التالية</button></div>
+      </div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>ماذا قرأت؟ قارني بين يرقة الإسفنجيات ويرقة اللاسعات.</h3>
+    <details class="reveal" style="margin:0"><summary>إجابة مقترحة</summary><p style="margin:0">يرقة الإسفنج ويرقة اللاسعات كلتاهما تسبحان حرّتين ثم تلتصقان بسطح ما. يرقة الإسفنج تسبح بالأهداب وتنمو إسفنجًا بالغًا جالسًا، أما يرقة قنديل البحر فتنمو <b>بوليبًا</b> يتكاثر لاجنسيًّا بالتبرعم لتنتج منه ميدوزات تتكاثر جنسيًّا، فتتبادل الأطوار.</p></details>
+  </div>
+  <h3 style="margin-top:22px">نشاط: بوليبي أم ميدوزي؟</h3>
+  <div class="sorts" id="pmSort"></div>
+  <p class="status" id="pmScore"></p>
+</div></section>
+
+<style>
+.classes{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.cls{text-align:start;cursor:pointer;font:inherit;color:inherit;display:flex;flex-direction:column;gap:4px}
+.cls[aria-pressed=true]{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.cls b{font-family:"Readex Pro";font-size:18px;color:var(--g2)}
+.bar{height:12px;border-radius:99px;background:var(--gl);overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+.reef{background:linear-gradient(180deg,light-dark(#c9e7f5,#0f2a3d),light-dark(#86c1de,#1b4560));border-radius:16px}
+.swap{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;text-align:center;margin-top:10px}
+.swap div{background:var(--gl);border-radius:12px;padding:10px}
+</style>
+<section class="band" id="div"><div class="wrap">
+  <h2>تنوّع اللاسعات Cnidarian diversity</h2>
+  <p>تُصنَّف اللاسعات في أربع طوائف رئيسة. اضغطي على كل طائفة:</p>
+  <div class="classes" id="classes"></div>
+  <div class="info" id="clsInfo" aria-live="polite" style="min-height:90px">اختاري طائفة.</div>
+  <p class="note">أطوال الأشرطة حسب أعداد الأنواع التي يذكرها الكتاب؛ ولم يذكر الكتاب عدد أنواع الصندوقيات.</p>
+  <h3 style="margin-top:22px">نشاط: إلى أي طائفة ينتمي؟</h3>
+  <div class="sorts" id="clsSort"></div>
+  <p class="status" id="clsScore"></p>
+
+  <div class="two" style="margin-top:22px">
+    <div class="card">
+      <h3>المرجان والزوكزانثللي</h3>
+      <p style="margin-top:0">يفرز المرجان مادة واقية (غطاء) من <b>كربونات الكالسيوم</b> حول جسمه الطري لحمايته. والجزء الحي من الشعاب يشكّل طبقة رقيقة هشة تنمو على قمة الغطاء الواقي المتبقي من أجيال سابقة، فتتكوّن الشعاب من هذه الأغطية عبر آلاف السنين.</p>
+      <p>ويحتوي المرجان على طلائعيات تُسمّى <b>زوكزانثللي</b> تعيش معه معيشة تكافلية، وتضفي عليه ألوانًا زاهية:</p>
+      <div class="swap"><div><b>الزوكزانثللي تعطي</b><br>الأكسجين والغذاء</div><span aria-hidden="true">⇄</span><div><b>المرجان يعطي</b><br>ثاني أكسيد الكربون والفضلات</div></div>
+    </div>
+    <div class="card">
+      <h3>تجربة: متى يبيضّ المرجان؟</h3>
+      <p class="mut" style="margin-top:0">يعتمد تعافي المرجان على درجة حرارة الماء، ووجود ضوء كافٍ، وعمق الماء المناسب. حرّكي درجة الحرارة:</p>
+      <div class="fig reef"><svg id="reefSvg" viewBox="0 0 360 200" role="img" aria-label="مرجان تتغير ألوانه وعدد الطحالب فيه مع درجة حرارة الماء"></svg></div>
+      <label for="tempR">درجة حرارة الماء: <b id="tempV"></b></label>
+      <input type="range" id="tempR" min="24" max="34" value="27" step="0.5">
+      <p id="reefTxt" aria-live="polite" style="margin:0"></p>
+      <p class="note" style="margin:4px 0 0">نموذج توضيحي مبسّط: حدّ الحرارة فيه تقريبي.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.chart{display:grid;gap:6px}
+.chart .r{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:8px;align-items:center;font-size:15px}
+@media(max-width:560px){.chart .r{grid-template-columns:1fr;gap:2px}}
+.chart .t{height:22px;background:var(--gl);border-radius:6px;overflow:hidden}
+.chart .t i{display:block;height:100%;border-radius:6px;transition:background .3s}
+.chart .t span{font-size:13px;padding-inline:6px;line-height:22px;color:#fff;font-weight:600}
+.lg{display:flex;flex-wrap:wrap;gap:12px;font-size:14px;margin:8px 0}.lg i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-inline-end:4px}
+</style>
+<section class="band alt" id="data"><div class="wrap">
+  <h2>مختبر تحليل البيانات 6-1: أين توجد الشعاب المرجانية التي استُنزفت؟</h2>
+  <p>في بعض الشعاب المرجانية توقفت علاقة تبادل المنفعة بينها وبين الطحالب، مما أدى إلى فقدانها ألوانها (<b>التبييض</b>). ويُعدّ تبييض الشعاب من الاستجابات الشائعة لتضرّر النظام البيئي، ومع ذلك استعادت بعض الشعاب لونها نتيجة تكوين علاقات تبادل منفعة جديدة مع الطحالب.</p>
+  <div class="card">
+    <h3>استنزاف الشعاب المرجانية في أنظمة بيئية متنوعة</h3>
+    <div class="chips" id="sortChips"></div>
+    <div class="chips" id="colChips"></div>
+    <div class="lg" id="lg" hidden></div>
+    <div class="chart" id="chart"></div>
+    <p class="note" style="margin:10px 0 0">النسب مقروءة تقريبيًّا من الرسم البياني في الكتاب. مصدر البيانات: Pandolfi, J.M. et al., 2003. Science 301 (5635): 955–958.</p>
+  </div>
+  <div class="two" style="margin-top:16px">
+    <div class="card"><b>١. فسّري:</b> في أي أجزاء العالم كانت نسبة استنزاف الشعاب المرجانية أعلى ما يمكن؟ وفي أيها كانت أقل ما يمكن؟
+      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">الأعلى في <b>جامايكا</b> (نحو 79٪) ثم بنما الغربية، أي في البحر الكاريبي. والأقل في <b>الحيد المرجاني الكبير الخارجي</b> في أستراليا (نحو 29٪). ويمكن تفسير الفرق باختلاف درجة حرارة الماء والضوء والعمق، وهي العوامل التي يعتمد عليها تعافي المرجان.</p></details></div>
+    <div class="card"><b>٢.</b> اعملي نموذجًا لخريطة العالم، وحدّدي مواقع الشعاب المرجانية حسب الأماكن في الرسم، واستخدمي لونًا مختلفًا لكل نسبة استنزاف.
+      <details class="reveal"><summary>تلميح</summary><p style="margin:0">اضغطي «لوّني حسب النسبة» فوق الرسم: ستجدين ثلاث فئات بألوان مختلفة. استخدمي الألوان نفسها على خريطتك؛ ستلاحظين أن أعلى النسب تتجمع في الكاريبي (جامايكا وبنما وجزر العذراء والباهاما وبيليز وجزر سايمان وبرمودا)، وأقلها في أستراليا.</p></details></div>
+  </div>
+</div></section>
+
+<style>
+.uses{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+</style>
+<section class="band" id="cnimp"><div class="wrap">
+  <h2>أهمية اللاسعات Importance of cnidarian</h2>
+  <p>علاقات <b>التقايض</b> mutualism علاقات يستفيد منها مخلوقان حيّان كل منهما من الآخر، وهي ظاهرة عامة في اللاسعات. فسبحان من ألهم المخلوقات هذه العلاقات وأودع فيها أسراره، قال تعالى: ﴿قَالَ رَبُّنَا الَّذِي أَعْطَىٰ كُلَّ شَيْءٍ خَلْقَهُ ثُمَّ هَدَىٰ﴾ [طه: 50].</p>
+  <div class="uses">
+    <div class="card"><h3>شقائق النعمان وسرطان الناسك</h3><p style="margin:0">أحد أنواع شقائق النعمان يلف نفسه حول صدفة السرطان؛ ليحصل على فتات الطعام، ويحمي السرطان.</p></div>
+    <div class="card"><h3>شقائق النعمان وسمكة المهرج</h3><p style="margin:0">تحتمي السمكة المهرجة بلوامس الشقائق، وتحمي نفسها من لسعها بطبقة من المخاط على القشور، وفي المقابل تجذب الفرائس للشقائق.</p></div>
+    <div class="card"><h3>المرجان في الطب</h3><p style="margin:0">يمكن معالجة فوسفات الكالسيوم المستخلص من المرجان ليصبح <b>هيدروكسي أباتيت</b> بالتركيب الكيميائي نفسه لعظم الإنسان. وتُزرع قطع منه كزرعات عظمية لإعادة بناء عظام الفك والوجه واليد والرجل (الشكل 24-6)، ثم يحل محلها نمو عظمي جديد.</p></div>
+    <div class="card"><h3>السياحة</h3><p style="margin:0">يزور بعض الناس الشعاب المرجانية لمشاهدة ألوانها الزاهية الجميلة.</p></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="cmp"><div class="wrap">
+  <h2>المقارنة بين الإسفنجيات واللاسعات</h2>
+  <p class="mut">صنّفي كل عبارة: هل تنطبق على الإسفنجيات، أم اللاسعات، أم كلتيهما؟</p>
+  <div class="sorts" id="cmpSort"></div>
+  <p class="status" id="cmpScore"></p>
+</div></section>
+
+<style>
+.sum{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:0 0 18px;padding:0;list-style:none}
+.sum li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.q{margin-bottom:12px}.q p{margin:0 0 8px;font-weight:600}.q .fb{font-weight:400;font-size:15px;margin:8px 0 0}
+.q.ok{border-color:var(--ok)}.q.bad{border-color:var(--no)}
+.score{font:700 clamp(28px,5vw,40px) "Readex Pro";color:var(--g)}
+.pie{width:170px;aspect-ratio:1;border-radius:50%;margin:10px auto;background:conic-gradient(#11618f 0 27%,#c8631a 27% 29%,#6a4fb3 29% 91%,#8aa2b0 91% 100%)}
+.pk{display:grid;gap:4px;font-size:15px}.pk i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-inline-end:6px}
+</style>
+<section class="band" id="quiz"><div class="wrap">
+  <h2>التقويم 6-3</h2>
+  <h3>الخلاصة</h3>
+  <ul class="sum">
+    <li>يمكن وصف الإسفنجيات بناءً على الصفات الحيوانية التي لديها.</li>
+    <li>لا توجد أنسجة في الإسفنجيات، وهي قادرة على القيام بوظائف الحياة كسائر الحيوانات.</li>
+    <li>للاسعات صفات مميزة ليست لدى حيوانات أخرى.</li>
+    <li>للاسعات تراكيب جسمية متقدمة أكثر تعقيدًا من الإسفنج.</li>
+    <li>الإسفنجيات واللاسعات مهمة للبيئة وللإنسان.</li>
+  </ul>
+  <p class="mut">أجيبي عن الأسئلة. تُحسب الدرجة من المحاولة الأولى في كل سؤال.</p>
+  <div id="quizBox"></div>
+  <div class="card" id="quizEnd" hidden style="text-align:center"><div class="score" id="quizScore"></div><p id="quizMsg" style="margin:0"></p></div>
+
+  <h3 style="margin-top:22px">أسئلة الكتاب: إجابات مقترحة</h3>
+  <div class="two">
+    <div class="card"><b>١. وضّحي</b> لماذا يُعدّ الإسفنج واللاسعات أول الحيوانات في سلم التصنيف؟
+      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">لأن مستوى بناء جسميهما أبسط مستويات البناء: الإسفنج بلا أنسجة حقيقية، فيتفرّع أولًا في مخطط العلاقات، واللاسعات لها أنسجة لكن بطبقتين فقط وتناظر شعاعي وفتحة واحدة، فتتفرّع قبل الحيوانات الجانبية التناظر.</p></details></div>
+    <div class="card"><b>٢. صفي</b> الفروق في مستويات بناء أجسام كل من الإسفنجيات واللاسعات.
+      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">الإسفنجيات: بلا أنسجة، ومعظمها عديم التناظر، وطبقتان من الخلايا المستقلة بينهما طبقة هلامية، وهضم داخل الخلايا. اللاسعات: طبقتان منتظمتان في أنسجة، وتناظر شعاعي، وتجويف معوي وعائي يتم فيه الهضم، وشبكة عصبية.</p></details></div>
+    <div class="card"><b>٣. اعملي قائمة</b> بصفتين مميزتين لكل من الإسفنجيات واللاسعات.
+      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">الإسفنجيات: التغذّي الترشيحي بالخلايا المطوقة، والشويكات دعامةً للجسم (أو القدرة على إعادة التجمع من خلايا منفصلة). اللاسعات: الخلايا اللاسعة بأكياسها الخيطية، والطوران البوليبي والميدوزي (أو التجويف المعوي الوعائي).</p></details></div>
+    <div class="card"><b>٤. اعرضي:</b> صفي كيف أثرت اللاسعات في بعض المخلوقات البحرية.
+      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">تكوّن الشعاب المرجانية بيئات تعيش فيها كائنات كثيرة، وتعيش معها الزوكزانثللي معيشة تكافلية، وتحتمي بها سمكة المهرج وسرطان الناسك في علاقات تقايض، بينما تفترس بلوامسها اللاسعة أسماكًا وقشريات.</p></details></div>
+    <div class="card"><b>٥. كوّني فرضية</b> تبيّن أهمية الخلية اللاسعة بوصفها تكيّفًا مفيدًا للاسعات.
+      <details class="reveal"><summary>فرضية مقترحة</summary><p style="margin:0">إذا كانت اللاسعات جالسة أو بطيئة الحركة، فإن الخلية اللاسعة تمكّنها من شلّ الفريسة المتحركة فورًا (خلال 3/1000 ثانية) واختراق أغطيتها الصلبة، فتحصل على غذائها دون مطاردة، وتحمي نفسها من المفترسات.</p></details></div>
+    <div class="card"><b>٦. الرياضيات في علم الأحياء:</b> الهيدرات 2700 نوع، وقناديل البحر 200، وشقائق النعمان والمرجان 6200، و900 نوع آخر. ما النسبة المتوقعة لكل نوع؟
+      <details class="reveal"><summary>الحل والرسم الدائري</summary><p style="margin:0">المجموع = 2700 + 200 + 6200 + 900 = <b>10,000</b> نوع. الهيدرات 27٪، وقناديل البحر 2٪، وشقائق النعمان والمرجان 62٪، والأنواع الأخرى 9٪.</p><div class="pie" role="img" aria-label="رسم دائري: 62٪ شقائق النعمان والمرجان، 27٪ الهيدرات، 9٪ أنواع أخرى، 2٪ قناديل البحر"></div><div class="pk"><span><i style="background:#6a4fb3"></i>شقائق النعمان والمرجان 62٪</span><span><i style="background:#11618f"></i>الهيدرات 27٪</span><span><i style="background:#8aa2b0"></i>أنواع أخرى 9٪</span><span><i style="background:#c8631a"></i>قناديل البحر 2٪</span></div></details></div>
+  </div>
+</div></section>
+
+<footer class="band" style="padding-top:0"><div class="wrap note">مصدر المحتوى: كتاب الأحياء، الدرس 6-3 «الإسفنجيات واللاسعات» (الصفحات 162–171). الرسوم تخطيطية وليست بمقياس حقيقي.</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const T=(x,y,t,o='')=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="14" fill="currentColor" ${o}>${t}</text>`;
+const LB=(x,y,t,fs=15)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="${fs}" font-weight="600" fill="#fff" stroke="#0a2a3c" stroke-width="4" paint-order="stroke">${t}</text>`;
+
+/* ---------- drawings ---------- */
+const D={
+ tube:(x,y,h,w,c='#e8a23a')=>{let s=`<path d="M${x-w/2} ${y} C${x-w/2-6} ${y-h*.5} ${x-w/2+4} ${y-h*.85} ${x-w/2+2} ${y-h} H${x+w/2-2} C${x+w/2-4} ${y-h*.85} ${x+w/2+6} ${y-h*.5} ${x+w/2} ${y}Z" fill="${c}"/><ellipse cx="${x}" cy="${y-h}" rx="${w/2-2}" ry="${w/6}" fill="#7a4310"/>`;for(let i=0;i<Math.floor(h/14);i++)s+=`<circle cx="${x+((i*37)%(w-16))-w/2+8}" cy="${y-8-i*13}" r="2.2" fill="#a35f12"/>`;return s},
+ jelly:(x,y,s=1,c='#c9b6ec')=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-40 0 Q-40 -50 0 -50 Q40 -50 40 0 Q20 6 0 0 Q-20 6 -40 0Z" fill="${c}" opacity=".9"/>${[-30,-15,0,15,30].map((a,i)=>`<path d="M${a} 2 q${i%2?8:-8} 20 0 40 t0 36" stroke="#9a84d2" stroke-width="2.5" fill="none"/>`).join('')}<path d="M-10 2 q-4 30 4 50 M10 2 q4 30 -4 50" stroke="#e7a8c8" stroke-width="5" fill="none" opacity=".8"/></g>`,
+ anem:(x,y,s=1,c='#f2eef4')=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-18 0 Q-22 -30 -16 -40 H16 Q22 -30 18 0Z" fill="#d97a8a"/>${[...Array(13)].map((_,i)=>{const a=(-170+i*13)*Math.PI/180;return `<path d="M0 -40 Q${(Math.cos(a)*22).toFixed(1)} ${(-40+Math.sin(a)*30).toFixed(1)} ${(Math.cos(a)*36).toFixed(1)} ${(-40+Math.sin(a)*40).toFixed(1)}" stroke="${c}" stroke-width="4" stroke-linecap="round" fill="none"/>`}).join('')}</g>`,
+ coral:(x,y,s=1,c='#e2603a')=>`<g transform="translate(${x} ${y}) scale(${s})" stroke="${c}" stroke-width="9" stroke-linecap="round" fill="none"><path d="M0 0 V-50 M0 -30 L-22 -56 M0 -40 L20 -70 M-22 -56 L-30 -76 M20 -70 L34 -84 M-12 -44 L-8 -66"/></g>`
+};
+
+/* ---------- hero ---------- */
+{
+ let s=`<defs><linearGradient id="hsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a9ccf" stop-opacity=".18"/><stop offset="1" stop-color="#11618f" stop-opacity=".5"/></linearGradient></defs><rect width="900" height="300" fill="url(#hsea)"/>`;
+ for(let i=0;i<9;i++)s+=`<path d="M${60+i*100} 0 L${20+i*100} 260" stroke="#fff" stroke-opacity=".08" stroke-width="30"/>`;
+ s+=`<path d="M0 250 Q200 232 420 248 T900 244 V300 H0Z" fill="#d6c193" opacity=".75"/>`;
+ s+=D.coral(60,262,1.2,'#e2603a')+D.tube(170,262,150,52)+D.tube(220,262,110,44,'#f0b24a')+D.tube(258,262,80,36)+D.anem(400,262,1.3)+D.coral(510,262,1,'#c45cc0')+D.jelly(650,120,1.25)+D.jelly(790,70,.7,'#b5d8f0')+D.anem(820,262,1,'#ffb3a6');
+ s+=LB(210,288,'الإسفنج')+LB(400,288,'شقائق النعمان')+LB(650,226,'قنديل البحر')+LB(70,288,'المرجان');
+ $('#heroSvg').innerHTML=s;
+}
+
+/* ---------- vocab ---------- */
+const VOC=[['التغذّي الترشيحي','filter feeder','حصول المخلوق على غذائه بترشيح الدقائق الصغيرة من الماء، كالإسفنج.'],
+ ['الحيوانات الجالسة','sessile','حيوانات غير متحركة تلتصق وتبقى في المكان نفسه.'],
+ ['الخلايا اللاسعة','cnidocytes','خلايا في لوامس اللاسعات تحتوي على كيس خيطي لاسع.'],
+ ['الكيس الخيطي اللاسع','nematocyst','حوصلة تحوي أنبوبًا ملتفًّا شبيهًا بالخيط فيه سمّ وخطاطيف، ينطلق عند ملامسة الفريسة.'],
+ ['التجويف المعوي الوعائي','gastrovascular cavity','فراغ تحيط به الطبقة الداخلية في اللاسعات، تفرز خلاياه إنزيمات هاضمة، وله فتحة واحدة هي الفم.'],
+ ['الشبكة العصبية','nerve net','جهاز عصبي بسيط في اللاسعات يوصل السيالات من جميع أجزاء الجسم وإليه.'],
+ ['البوليبي','polyp','طور جسمي في اللاسعات يشبه الأنبوب، وفمه محاط بلوامس.'],
+ ['الميدوزي','medusa','طور جسمي في اللاسعات يشبه المظلّة، تتدلى منه اللوامس ويقع فمه على السطح البطني.'],
+ ['ثنائية المجموعة الكروموسومية (مراجعة)','diploid','خلية بها كروموسومان من كل نوع من الكروموسومات الموجودة فيها.',1]];
+$('#flips').innerHTML=VOC.map(v=>`<button class="flip${v[3]?' rev':''}" aria-pressed="false"><span class="in"><span class="f"><strong>${v[0]}</strong><i>${v[1]}</i><span class="mut" style="font-size:13px">اضغطي للقلب</span></span><span class="b">${v[2]}</span></span></button>`).join('');
+$$('.flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+
+/* ---------- sponge structure ---------- */
+{
+ const PY=[130,190,250];
+ const P={pore:['ثقب','فتحات صغيرة في جدار الجسم يدخل عبرها الماء محمّلًا بالغذاء والأكسجين.'],
+  collar:['خلية مطوقة','تبطّن الإسفنج من الداخل. تتحرك أسواطها فتسحب الماء عبر الثقوب، وتلتصق بها دقائق الغذاء فتهضمها داخلها.'],
+  epi:['خلية شبه طلائية','تغطي الإسفنج وتحميه، وتحس باللمس والمنبهات الكيميائية فتغلق الثقوب.'],
+  arch:['خلية شبه أميبية (قديمة)','في الطبقة الهلامية؛ تتحرك وتغيّر شكلها، وتشارك في الهضم وإنتاج البويضات والحيوانات المنوية والإخراج، وتنتج الشويكات.'],
+  spic:['شويكة','تركيب صغير إبري يكوّن دعامة الإسفنج.'],
+  jel:['الطبقة الهلامية','طبقة بين طبقتي الخلايا، فيها الخلايا شبه الأميبية والشويكات.'],
+  osc:['فتحة زفيرية','فتحة في أعلى الإسفنج تشبه الفم، يخرج منها الماء والفضلات.']};
+ let sel=null,flow=false,closed=false,raf=0,parts=[];
+ const drawStatic=()=>{
+  const op=closed?0:1;
+  let s=`<path d="M70 360 C50 260 60 140 90 46 H230 C260 140 270 260 250 360Z" fill="#e8a23a"/><path d="M104 360 C92 260 100 150 118 56 H202 C220 150 228 260 216 360Z" fill="#1f4a62"/>`;
+  s+=`<g class="hot" data-p="osc"><ellipse class="hl" cx="160" cy="50" rx="44" ry="10" fill="#7a4310" stroke="#7a4310"/></g>`;
+  PY.forEach(y=>{[[62,108],[212,258]].forEach(([a,b])=>{s+=`<g class="hot" data-p="pore"><rect class="hl" x="${a}" y="${y-7}" width="${b-a}" height="14" rx="6" fill="#1f4a62" stroke="#7a4310" stroke-width="1.5" opacity="${closed?.25:1}"/></g>`})});
+  // inset frame
+  s+=`<rect x="236" y="168" width="34" height="44" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M270 168 L330 30 M270 212 L330 350" stroke="#fff" stroke-width="2" stroke-dasharray="5 4"/>`;
+  // inset: inside(cavity) at x 330..380, collar cells 380..420, jelly 420..560, epi 560..600, outside >600
+  s+=`<rect x="330" y="30" width="300" height="320" rx="14" fill="#f7e6c8"/><rect x="330" y="30" width="54" height="320" fill="#1f4a62"/><rect x="600" y="30" width="30" height="320" fill="#9fd0e8"/>`;
+  s+=`<g class="hot" data-p="jel"><rect class="hl" x="420" y="34" width="136" height="312" fill="#f3d9a8" stroke="none"/></g>`;
+  // collar cells
+  for(let y=46;y<340;y+=30){if(y>172&&y<210)continue;s+=`<g class="hot" data-p="collar"><ellipse class="hl" cx="404" cy="${y}" rx="17" ry="13" fill="#f6d36a" stroke="#a88a20" stroke-width="1.5"/><path d="M388 ${y-8} l-8 -4 M388 ${y+8} l-8 4" stroke="#a88a20" stroke-width="2"/><path class="flag" d="M386 ${y} q-12 -8 -22 0 t-20 0" stroke="#ffe9a0" stroke-width="2" fill="none"/></g>`}
+  // epithelial
+  for(let y=34;y<346;y+=26){if(y>164&&y<214)continue;s+=`<g class="hot" data-p="epi"><rect class="hl" x="556" y="${y}" width="40" height="24" rx="5" fill="#f0a090" stroke="#b05a48" stroke-width="1.5"/></g>`}
+  // pore cell
+  s+=`<g class="hot" data-p="pore"><rect class="hl" x="420" y="176" width="180" height="28" rx="12" fill="#c97a4a" stroke="#7a4310" stroke-width="1.5"/><rect x="384" y="${closed?189:182}" width="216" height="${closed?2:16}" rx="7" fill="#1f4a62"/></g>`;
+  // archaeocytes
+  [[460,80],[510,140],[470,250],[525,300]].forEach(([x,y])=>s+=`<g class="hot" data-p="arch"><path class="hl" d="M${x-16} ${y} q4 -14 16 -12 q14 -6 16 8 q8 10 -6 16 q-12 8 -20 -2 q-12 0 -6 -10Z" fill="#d6b0e8" stroke="#7a4f9a" stroke-width="1.5"/><circle cx="${x}" cy="${y+2}" r="4" fill="#7a4f9a"/></g>`);
+  // spicules
+  [[500,60],[445,140],[530,220],[450,315]].forEach(([x,y])=>s+=`<g class="hot" data-p="spic"><path class="hl" d="M${x} ${y} l0 -18 M${x} ${y} l-15 9 M${x} ${y} l15 9" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></g>`);
+  s+=LB(160,20,'فتحة زفيرية',14)+LB(357,24,'الداخل',13)+LB(615,24,'الخارج',13);
+  s+=`<g id="dots"></g>`;
+  $('#spSvg').innerHTML=s;
+  $$('#spSvg .hot').forEach(g=>{g.classList.toggle('on',g.dataset.p===sel);g.onclick=()=>pick(g.dataset.p)});
+ };
+ const pick=p=>{sel=sel===p?null:p;$$('#spParts .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.p===sel));$$('#spSvg .hot').forEach(g=>g.classList.toggle('on',g.dataset.p===sel));$('#spInfo').innerHTML=sel?`<b>${P[sel][0]}:</b> ${P[sel][1]}`:'اختاري جزءًا.'};
+ $('#spParts').innerHTML=Object.entries(P).map(([k,v])=>`<button class="chip" data-p="${k}" aria-pressed="false">${v[0]}</button>`).join('');
+ $$('#spParts .chip').forEach(c=>c.onclick=()=>pick(c.dataset.p));
+ // particles
+ const path=(side,y)=>side?[[300,y],[236,y],[178,y],[168,y-40],[164,20],[164,-10]]:[[20,y],[84,y],[142,y],[152,y-40],[156,20],[156,-10]];
+ const ptAt=(pts,u)=>{const n=pts.length-1,f=Math.min(n-1e-6,u*n),i=Math.floor(f),t=f-i;return [pts[i][0]+(pts[i+1][0]-pts[i][0])*t,pts[i][1]+(pts[i+1][1]-pts[i][1])*t]};
+ const mk=()=>{const y=PY[Math.floor(Math.random()*3)];return {pts:path(Math.random()<.5,y),u:0,food:Math.random()<.5,eaten:false,v:.0025+Math.random()*.0015}};
+ const step=()=>{if(!flow){$('#dots')&&($('#dots').innerHTML='');return}
+  if(!closed&&parts.length<28&&Math.random()<.3)parts.push(mk());
+  parts.forEach(p=>{if(closed&&p.u<.34){p.dead=true;return}p.u+=p.v;if(p.food&&!p.eaten&&p.u>.42)p.eaten=true});
+  parts=parts.filter(p=>p.u<1&&!p.dead);
+  $('#dots').innerHTML=parts.map(p=>{const [x,y]=ptAt(p.pts,p.u);return p.food&&!p.eaten?`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4" fill="#6ad16a"/>`:`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3" fill="${p.eaten?'#8a6a4a':'#cfeeff'}"/>`}).join('');
+  raf=requestAnimationFrame(step)};
+ const txt=()=>{$('#flowTxt').innerHTML=!flow?'':closed?'<b>أُغلقت الثقوب</b>: استجابت الخلايا شبه الطلائية للّمس، فتوقف تيار الماء. اضغطي «المسي الإسفنج» مرة أخرى لتُفتح.':'يدخل الماء من الثقوب (النقاط الزرقاء)، وتلتصق دقائق الغذاء الخضراء بالخلايا المطوقة فتُهضم، ثم يخرج الماء والفضلات (البنية) من الفتحة الزفيرية.'};
+ $('#flowBtn').onclick=()=>{flow=!flow;$('#flowBtn').textContent=flow?'أوقفي تيار الماء':'شغّلي تيار الماء';cancelAnimationFrame(raf);if(flow){if(RM){parts=[...Array(20)].map(()=>{const p=mk();p.u=Math.random();p.eaten=p.u>.42;return p});step();cancelAnimationFrame(raf)}else step()}else{parts=[];$('#dots').innerHTML=''}txt()};
+ $('#touchBtn').onclick=()=>{closed=!closed;$('#touchBtn').textContent=closed?'أزيلي المؤثر':'المسي الإسفنج';drawStatic();if(!flow){$('#flowTxt').innerHTML=closed?'أُغلقت الثقوب. شغّلي تيار الماء لتري أنه لا يدخل.':'فُتحت الثقوب.'}else txt()};
+ drawStatic();
+}
+
+/* ---------- filter calc ---------- */
+{
+ const f=v=>{const L=v*100;$('#dayV').textContent=AR(v);$('#litV').textContent=AR(L.toLocaleString('en'))+' L';
+  $('#litT').textContent=L<=150?'نحو سعة حوض استحمام صغير.':L<=1000?`نحو ${AR(Math.round(L/20))} قارورة ماء كبيرة (٢٠ لترًا).`:`نحو ${AR((L/1000).toFixed(1))} متر مكعب من الماء.`;
+  $('#tankI').style.height=(v/30*100)+'%'};
+ $('#dayR').oninput=e=>f(+e.target.value);f(1);
+}
+/* ---------- support ---------- */
+{
+ const S=[['كربونات الكالسيوم','شويكات صلبة إبرية من كربونات الكالسيوم في بعض الإسفنجيات.'],['السليكا','شويكات زجاجية من السليكا في إسفنجيات أخرى.'],['الإسفنجين','ألياف بروتينية قوية تسمى الإسفنجين. والإسفنجيات ذات ألياف الإسفنجين هي التي تُستعمل غالبًا في التنظيف والاتصالات.']];
+ $('#supChips').innerHTML=S.map((x,i)=>`<button class="chip" data-i="${i}" aria-pressed="false">${x[0]}</button>`).join('');
+ $$('#supChips .chip').forEach(c=>c.onclick=()=>{$$('#supChips .chip').forEach(b=>b.setAttribute('aria-pressed',b===c));$('#supInfo').innerHTML=`<b>${S[c.dataset.i][0]}:</b> ${S[c.dataset.i][1]}`});
+}
+function mcq(box,fbBox,O,expl){
+ $(box).innerHTML=O.map((o,i)=>`<button class="chip" data-i="${i}">${o[0]}</button>`).join('');
+ let done=false;$$(box+' .chip').forEach(b=>b.onclick=()=>{if(done)return;done=true;const ok=O[b.dataset.i][1];b.classList.add(ok?'right':'wrong');if(!ok)$$(box+' .chip')[O.findIndex(o=>o[1])].classList.add('right');$(fbBox).innerHTML=(ok?'<b>صحيح.</b> ':'<b>الإجابة الصحيحة مميّزة بالأخضر.</b> ')+expl});
+}
+mcq('#stimQ','#stimFb',[['اللمس أو منبه كيميائي',1],['إشارة من الجهاز العصبي',0],['قلّة الضوء',0]],'تحس الخلايا شبه الطلائية بالمؤثر نفسه وتستجيب؛ فليس للإسفنج جهاز عصبي.');
+
+/* ---------- asexual ---------- */
+{
+ const base=(x,y,h)=>D.tube(x,y,h,44);
+ const sand=`<path d="M0 225 Q210 212 420 225 V260 H0Z" fill="#d6c193"/>`;
+ const A={frag:['عاصفة تمرّ','<b>التجزّؤ:</b> تنفصل قطعة من الإسفنج نتيجة مرور عاصفة أو أي حدث آخر، وتتحول إلى إسفنج مكتمل النمو.',sand+base(110,228,150)+`<path d="M60 60 q40 -20 80 0 M70 80 q40 -20 80 0" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/>`+`<g transform="translate(220 120) rotate(30)">${D.tube(0,40,60,30)}</g>`+`<path d="M180 120 l30 40" stroke="#fff" stroke-width="3" stroke-dasharray="5 4"/>`+base(330,228,90)+LB(250,90,'قطعة منفصلة')+LB(330,250,'إسفنج جديد')],
+  bud:['نمو برعم','<b>التبرعم:</b> يتكوّن نموّ صغير على الإسفنج، ثم يسقط تاركًا الإسفنج الأصلي، ويستقر في مكان آخر لينمو ويتحول إلى إسفنج جديد.',sand+base(110,228,150)+`<ellipse cx="146" cy="140" rx="14" ry="10" fill="#f0b24a"/>`+`<path d="M160 150 Q230 170 290 210" stroke="#fff" stroke-width="3" stroke-dasharray="5 4" fill="none"/>`+base(310,228,70)+LB(150,110,'برعم')+LB(310,250,'إسفنج جديد')],
+  gem:['جفاف أو تجمّد المياه','<b>البُريعمات:</b> تكوّن بعض إسفنجيات المياه العذبة خلال الظروف غير المناسبة (الجفاف أو تجمّد المياه) بُريعمات: أجسام تشبه البذور، تحتوي على خلايا إسفنجية محمية بالأشواك، تعيش وتنمو مرة أخرى عندما تصبح الظروف ملائمة.',`<path d="M0 225 Q210 212 420 225 V260 H0Z" fill="#c9b48a"/><path d="M0 120 H420" stroke="#e8f6ff" stroke-width="8" opacity=".8"/>`+[[120,200],[170,210],[230,198],[290,212]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="16" fill="#c98a3a" stroke="#7a4310" stroke-width="2"/>${[...Array(10)].map((_,i)=>{const a=i*36*Math.PI/180;return `<path d="M${x+Math.cos(a)*16} ${y+Math.sin(a)*16} l${Math.cos(a)*7} ${Math.sin(a)*7}" stroke="#7a4310" stroke-width="2"/>`}).join('')}`).join('')+LB(210,100,'ماء متجمد أو جاف')+LB(210,170,'بُريعمات محمية بالأشواك')]};
+ $('#asexChips').innerHTML=Object.entries(A).map(([k,v])=>`<button class="chip" data-k="${k}" aria-pressed="false">${v[0]}</button>`).join('');
+ const show=k=>{$$('#asexChips .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.k===k));$('#asexSvg').innerHTML=A[k][2];$('#asexInfo').innerHTML=A[k][1]};
+ $$('#asexChips .chip').forEach(c=>c.onclick=()=>show(c.dataset.k));show('frag');
+}
+/* ---------- sexual steps ---------- */
+{
+ const sand=`<path d="M0 230 Q320 216 640 230 V260 H0Z" fill="#d6c193"/>`;
+ const sp1=D.tube(520,232,150,70,'#b8863a'),sp2=D.tube(120,232,120,60,'#7f8a4a');
+ const sperm=(x,y)=>`<g transform="translate(${x} ${y})"><circle r="4" fill="#f2a0c8"/><path d="M4 0 q8 -5 14 0 t12 0" stroke="#f2a0c8" stroke-width="2" fill="none"/></g>`;
+ const S=[['A','تُطلق الحيوانات المنوية إلى المياه وتسبح بحرية، وتنقلها تيارات المياه لتصل إلى إسفنج آخر.',sand+sp1+sp2+[[480,40],[430,60],[380,50],[330,70],[280,60],[230,80]].map(([x,y])=>sperm(x,y)).join('')+`<path d="M470 70 Q320 20 180 100" stroke="#fff" stroke-width="2.5" stroke-dasharray="6 5" fill="none"/>`+LB(320,30,'تيار الماء')],
+  ['B','تمسك الخلايا المطوقة بالحيوان المنوي لإسفنج آخر، وتخصب البويضة داخليًّا لتنطلق بعدها اليرقة.',sand+sp1+sp2+`<circle cx="120" cy="170" r="14" fill="#8b6fc6" stroke="#fff" stroke-width="2"/>`+sperm(136,160)+LB(120,135,'إخصاب داخلي')],
+  ['C','تسبح اليرقة مستعملة الأهداب.',sand+sp1+sp2+`<g transform="translate(300 130)"><ellipse rx="26" ry="12" fill="#b9a6e8"/>${[...Array(14)].map((_,i)=>{const a=i/14*Math.PI*2;return `<path d="M${Math.cos(a)*26} ${Math.sin(a)*12} l${Math.cos(a)*6} ${Math.sin(a)*6}" stroke="#fff" stroke-width="1.5"/>`}).join('')}</g>`+`<path d="M160 90 Q230 80 270 125" stroke="#fff" stroke-width="2.5" stroke-dasharray="6 5" fill="none"/>`+LB(300,100,'يرقة بأهداب')],
+  ['D','تلتصق اليرقة أخيرًا بسطح ما.',sand+sp1+sp2+`<path d="M290 230 q20 -26 40 0Z" fill="#c9954a"/>`+LB(310,195,'تلتصق بالقاع')],
+  ['E','تنمو اليرقة الجالسة إلى إسفنج بالغ وقادر على التكاثر مجددًا.',sand+sp1+sp2+D.tube(310,232,80,40,'#c9954a')+LB(310,140,'إسفنج بالغ جديد')]];
+ let st=0;
+ $('#sexBtns').innerHTML=S.map((x,i)=>`<button data-i="${i}" aria-label="الخطوة ${x[0]}">${x[0]}</button>`).join('');
+ const draw=()=>{$('#sexSvg').innerHTML=S[st][2];$('#sexTxt').innerHTML=`<b>${S[st][0]}.</b> ${S[st][1]}`;$$('#sexBtns button').forEach(b=>b.setAttribute('aria-current',+b.dataset.i===st));$('#sexPrev').disabled=st===0;$('#sexNext').disabled=st===S.length-1};
+ $$('#sexBtns button').forEach(b=>b.onclick=()=>{st=+b.dataset.i;draw()});$('#sexPrev').onclick=()=>{if(st>0){st--;draw()}};$('#sexNext').onclick=()=>{if(st<S.length-1){st++;draw()}};draw();
+ mcq('#fertQ','#fertFb',[['داخلي',1],['خارجي',0]],'تبقى البويضات داخل الإسفنج، وتحمل الخلايا المطوقة المتحولة الحيوان المنوي إلى البويضة لتخصبها هناك. لكن انتقال الحيوانات المنوية بين الإسفنجيات يتم في الماء؛ لذا يحتاج التكاثر الجنسي إلى تيار مائي.');
+}
+/* ---------- discodermolide ---------- */
+{
+ const C=[[80,70],[150,60],[220,80],[110,135],[190,140]];
+ const draw=t=>{let s='';
+  for(let i=0;i<70;i++){const a=i*0.9,r=30+(i*17)%110,x=150+Math.cos(a)*r*1.1,y=100+Math.sin(a)*r*.6;const len=t?10:40;s+=`<path d="M${x.toFixed(1)} ${y.toFixed(1)} q${(Math.cos(a+1)*len/2).toFixed(1)} ${(Math.sin(a*2)*8).toFixed(1)} ${(Math.cos(a+1)*len).toFixed(1)} ${(Math.sin(a+1)*len*.5).toFixed(1)}" stroke="#3fd07a" stroke-width="${t?3:1.6}" fill="none" opacity=".85"/>`}
+  C.forEach(([x,y],i)=>{s+=t?[0,1,2,3].map(k=>`<circle cx="${x+[-10,8,-4,10][k]}" cy="${y+[-6,-8,8,6][k]}" r="${6+k%2*2}" fill="#f0a030"/>`).join('')+`<circle cx="${x+14}" cy="${y-14}" r="4" fill="#ffe14a"/>`:`<ellipse cx="${x}" cy="${y}" rx="22" ry="17" fill="#f0a030"/><ellipse cx="${x-4}" cy="${y-3}" rx="8" ry="5" fill="#ffc870" opacity=".6"/>`});
+  $('#cellSvg').innerHTML=s;$$('#cellChips .chip').forEach(c=>c.setAttribute('aria-pressed',+c.dataset.t===t));
+  $('#cellTxt').textContent=t?'بعد المعالجة: تحطمت النوى (البرتقالية) إلى قطع، وتجمّعت الأنيبيبات الدقيقة (الخضراء) في حزم قصيرة، فتوقفت الخلية عن الانقسام.':'قبل المعالجة: نوى سليمة (البرتقالية)، وأنيبيبات دقيقة (الخضراء) ممتدة في شبكة تحافظ على شكل الخلية.'};
+ $('#cellChips').innerHTML=['خلية سرطانية غير معالجة','خلية سرطانية معالجة'].map((x,i)=>`<button class="chip" data-t="${i}">${x}</button>`).join('');
+ $$('#cellChips .chip').forEach(c=>c.onclick=()=>draw(+c.dataset.t));draw(0);
+}
+
+/* ---------- cnidarians: two forms ---------- */
+$('#twoSvg').innerHTML=`<path d="M0 190 Q180 178 360 190 V220 H0Z" fill="#d6c193"/><path d="M220 192 q30 -30 70 -24 q40 6 50 26Z" fill="#7a7a86"/>`+D.jelly(100,70,1)+D.anem(270,176,1.2,'#fff4f6')+LB(100,200,'قنديل البحر: يطفو حرًّا',13)+LB(270,30,'شقائق النعمان: جالسة',13);
+
+/* ---------- nematocyst ---------- */
+{
+ const RAW=`M160 120 C150 150 172 160 160 180 C146 200 174 206 160 226 C150 240 170 248 160 258`;
+ let fired=false,slow=false,busy=false;
+ const draw=(u)=>{ // u 0..1 fire progress
+  const lid=u>0?-60:0;
+  let s=`<ellipse cx="160" cy="190" rx="92" ry="100" fill="#f2d2e4" stroke="#b06a94" stroke-width="3"/><ellipse cx="210" cy="250" rx="16" ry="12" fill="#8b6fc6"/>`;
+  s+=`<path d="M128 120 C120 180 120 250 160 270 C200 250 200 180 192 120Z" fill="#fbeef6" stroke="#8a4a74" stroke-width="3"/>`;
+  if(u<1)s+=`<path d="${RAW}" stroke="#8a4a74" stroke-width="3" fill="none" opacity="${1-u}"/>`;
+  s+=`<g transform="rotate(${lid} 128 120)"><path d="M128 120 Q160 104 192 120" stroke="#8a4a74" stroke-width="4" fill="#fbeef6"/></g>`;
+  s+=`<path d="M200 96 L214 56" stroke="#5a2a4a" stroke-width="3" stroke-linecap="round"/>`;
+  if(u>0){const L=Math.max(4,u*110);s+=`<path d="M160 116 L160 ${116-L}" stroke="#8a4a74" stroke-width="4" stroke-linecap="round"/>`;if(u>.6)s+=[0,1,2].map(i=>`<path d="M160 ${116-L+14+i*8} l${i%2?10:-10} 8" stroke="#8a4a74" stroke-width="2.5"/>`).join('')+`<circle cx="160" cy="${116-L}" r="5" fill="#d64a4a"/>`}
+  s+=LB(240,50,'مجس',13)+LB(160,292,'خلية لاسعة',13)+LB(78,110,'كيس خيطي لاسع',13)+(u?LB(90,30,'أنبوب شبيه بالخيط',13):'')+LB(242,250,'نواة',12);
+  $('#nemSvg').innerHTML=s};
+ $('#fireBtn').onclick=()=>{if(busy)return;if(fired){fired=false;draw(0);$('#fireBtn').textContent='المسي المجس (المحفّز)';$('#fireTxt').textContent='';return}
+  busy=true;const D0=RM?1:(slow?3000:180),t0=performance.now();
+  const f=n=>{const u=Math.min(1,(n-t0)/D0);draw(u);if(u<1)requestAnimationFrame(f);else{busy=false;fired=true;$('#fireBtn').textContent='أعيدي الخلية';
+   $('#fireTxt').innerHTML='<b>انطلق!</b> ازدادت نفاذية الغشاء فاندفع الماء إلى الكيس، وارتفع الضغط فانقلب الأنبوب إلى الخارج بخطاطيفه وسمّه. '+(slow?'أبطأنا العرض كثيرًا: الزمن الحقيقي نحو ٣ أجزاء من الألف من الثانية.':'جرّبي «عرض بطيء» لتري ما حدث.')}};requestAnimationFrame(f)};
+ $('#slowBtn').onclick=()=>{slow=!slow;$('#slowBtn').setAttribute('aria-pressed',slow);$('#slowBtn').textContent=slow?'العرض البطيء مفعّل':'عرض بطيء'};
+ draw(0);
+}
+/* ---------- gastrovascular ---------- */
+{
+ const body=`<path d="M110 286 V120 Q110 96 150 96 Q190 96 190 120 V286Z" fill="#8fcde3" stroke="#3f7f9a" stroke-width="3"/><path d="M124 280 V124 Q124 110 150 110 Q176 110 176 124 V280Z" fill="#e8cfa2"/><path d="M136 274 V126 Q136 118 150 118 Q164 118 164 126 V274Z" fill="#2c3a5a"/>`;
+ const tent=a=>[...Array(6)].map((_,i)=>{const x=116+i*14,dir=i<3?-1:1;return `<path d="M${x} 100 q${dir*(20-a*12)} -30 ${dir*(10+i%3*8-a*8)} -70" stroke="#8fcde3" stroke-width="7" stroke-linecap="round" fill="none"/>`}).join('');
+ const lbl=LB(60,200,'طبقتان',13)+LB(240,214,'تجويف معوي',13)+LB(240,232,'وعائي',13)+`<path d="M210 222 L166 222" stroke="#fff" stroke-width="2"/>`+LB(240,110,'الفم/الشرج',13)+LB(250,40,'لوامس',13);
+ const draw=(a,dot)=>{$('#gvSvg').innerHTML=tent(a)+body+`<ellipse cx="150" cy="112" rx="14" ry="5" fill="#1a2238"/>`+lbl+(dot||'')};
+ draw(0);let busy=false;
+ $('#gvBtn').onclick=()=>{if(busy)return;busy=true;const t0=performance.now(),D0=RM?1:5200;
+  const f=n=>{const u=Math.min(1,(n-t0)/D0);let a=0,dot='',msg;
+   if(u<.2){const k=u/.2;a=k;dot=`<circle cx="${150+(1-k)*60}" cy="${20+k*80}" r="9" fill="#e0603a"/>`;msg='تمسك اللوامس والأكياس اللاسعة بالفريسة وتجلبها إلى الفم.'}
+   else if(u<.55){const k=(u-.2)/.35;a=1-k;dot=`<circle cx="150" cy="${112+k*120}" r="${9-k*3}" fill="#e0603a"/>`;msg='تدخل الفريسة التجويف المعوي الوعائي، وتفرز الخلايا المبطّنة إنزيمات هاضمة عليها.'}
+   else if(u<.75){const k=(u-.55)/.2;dot=`<circle cx="150" cy="232" r="${6-k*3}" fill="#8a5a3a"/>`+[...Array(8)].map((_,i)=>`<circle cx="${140+i*3}" cy="${200+i*8}" r="2" fill="#f2c94c" opacity="${k}"/>`).join('');msg='تُهضم الفريسة وتمتص الخلايا الغذاء.'}
+   else{const k=(u-.75)/.25;dot=`<circle cx="150" cy="${232-k*150}" r="3" fill="#8a5a3a"/>`;msg='تُطرد المواد غير المهضومة عبر الفم نفسه: فتحة واحدة للدخول والخروج.'}
+   draw(a,dot);$('#gvTxt').textContent=msg;if(u<1)requestAnimationFrame(f);else busy=false};requestAnimationFrame(f)};
+}
+/* ---------- nerve net ---------- */
+{
+ const N=[];for(let r=0;r<7;r++)for(let c=0;c<4;c++)N.push([110+c*26+(r%2)*13,90+r*26]);
+ const E=[];N.forEach((a,i)=>N.forEach((b,j)=>{if(j>i&&Math.hypot(a[0]-b[0],a[1]-b[1])<34)E.push([i,j])}));
+ let hit=null,t0=0;
+ const draw=(now)=>{const el=hit==null?-1:(now-t0)/(RM?1:6);
+  const lit=i=>hit!=null&&Math.hypot(N[i][0]-N[hit][0],N[i][1]-N[hit][1])<=el;
+  const all=hit!=null&&N.every((_,i)=>lit(i));
+  const bend=all?1:0;
+  let s=`<path d="M96 260 V90 Q96 66 150 66 Q204 66 204 90 V260Z" fill="#9fd6c8" opacity=".6" stroke="#2f7f6a" stroke-width="2"/>`;
+  s+=[...Array(5)].map((_,i)=>{const x=110+i*20,d=(i-2);return `<path d="M${x} 68 q${d*14*(1-bend)+d*2} -28 ${d*22*(1-bend*.8)} -52" stroke="#2f7f6a" stroke-width="5" stroke-linecap="round" fill="none"/>`}).join('');
+  s+=E.map(([i,j])=>`<path d="M${N[i][0]} ${N[i][1]} L${N[j][0]} ${N[j][1]}" stroke="${lit(i)&&lit(j)?'#ffb02e':'#1f5a4a'}" stroke-width="2"/>`).join('');
+  s+=N.map((p,i)=>`<circle class="nn" data-i="${i}" cx="${p[0]}" cy="${p[1]}" r="${i===hit?8:6}" fill="${lit(i)?'#ffb02e':'#1f5a4a'}" style="cursor:pointer" tabindex="0" role="button" aria-label="نقطة عصبية"/>`).join('');
+  s+=LB(150,276,all?'انقبضت الخلايا شبه العضلية والتفّت اللوامس':'اضغطي على نقطة',13);
+  $('#netSvg').innerHTML=s;
+  $$('#netSvg .nn').forEach(c=>{const go=()=>{hit=+c.dataset.i;t0=performance.now();loop()};c.onclick=go;c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
+  return all};
+ const loop=()=>{if(!draw(performance.now()))requestAnimationFrame(loop)};
+ draw(0);
+}
+
+/* ---------- life cycle ---------- */
+{
+ const S=[['الطور الميدوزي: ذكر وأنثى','قناديل بحر بالغة (الطور السائد). تطلق الأنثى البويضات والذكر الحيوانات المنوية في الماء.',0],
+  ['التكاثر الجنسي','تلتقي البويضات بالحيوانات المنوية في الماء.',0],
+  ['الزيجوت','ينتج عن الإخصاب زيجوت.',0],
+  ['يرقة حرة السباحة','ينمو الزيجوت يرقة تسبح بحرية ثم تلتصق بسطح ما.',0],
+  ['الطور البوليبي','تنمو اليرقة الملتصقة بوليبًا: جسم يشبه الأنبوب وفم محاط بلوامس.',1],
+  ['برعم: تكاثر لاجنسي','يتكاثر البوليب لاجنسيًّا بالتبرعم، فتتكوّن عليه ميدوزات صغيرة مكدّسة.',1],
+  ['ميدوزا صغيرة','تنفصل الميدوزات الصغيرة وتسبح بعيدًا.',1],
+  ['تنمو ميدوزا بالغة','تكبر الميدوزا فتصبح قنديل بحر بالغًا، وتبدأ الدورة من جديد.',1]];
+ const icon=i=>[D.jelly(0,-4,.45),`<g>${[...Array(6)].map((_,k)=>`<circle cx="${-14+k*6}" cy="${(k%2)*8-4}" r="3" fill="#f2c94c"/>`).join('')}</g>`,`<circle r="9" fill="#4fbf6f" stroke="#fff" stroke-width="2"/>`,`<ellipse rx="16" ry="7" fill="#7fd0b8"/>`,D.anem(0,18,.5,'#bfe9e0'),`<g>${D.anem(0,22,.5,'#bfe9e0')}<path d="M-10 -24 h20 M-10 -30 h20" stroke="#bfe9e0" stroke-width="4"/></g>`,D.jelly(0,-2,.25),D.jelly(0,-6,.38)][i];
+ let st=0;
+ const draw=()=>{let s=`<circle cx="200" cy="200" r="140" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3" stroke-dasharray="8 8"/>`;
+  S.forEach((x,i)=>{const a=(-90+i*45)*Math.PI/180,cx=200+Math.cos(a)*140,cy=200+Math.sin(a)*140,on=i===st,col=x[2]?'#6a4fb3':'#c8631a';
+   s+=`<g class="cs" data-i="${i}" style="cursor:pointer" tabindex="0" role="button" aria-label="${x[0]}"><circle cx="${cx}" cy="${cy}" r="${on?40:32}" fill="${on?col:'#ffffffcc'}" stroke="${col}" stroke-width="4"/><g transform="translate(${cx} ${cy})">${icon(i)}</g></g>`});
+  s+=`<text x="200" y="192" text-anchor="middle" font-family="Readex Pro" font-size="22" fill="#1d2440">${AR(st+1)} / ${AR(S.length)}</text><text x="200" y="220" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="15" fill="${S[st][2]?'#4a338a':'#9a4410'}">${S[st][2]?'تكاثر لاجنسي':'تكاثر جنسي'}</text>`;
+  $('#cycSvg').innerHTML=s;$('#cycT').textContent=S[st][0];$('#cycP').textContent=S[st][1];
+  $$('#cycSvg .cs').forEach(g=>{const go=()=>{st=+g.dataset.i;draw()};g.onclick=go;g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}})};
+ $('#cycPrev').onclick=()=>{st=(st+S.length-1)%S.length;draw()};$('#cycNext').onclick=()=>{st=(st+1)%S.length;draw()};draw();
+}
+
+/* ---------- sorter ---------- */
+function sorter(box,score,OPT,ST,msg){
+ let r=0,d=0;
+ $(box).innerHTML=ST.map((s,i)=>`<div class="card sort" data-i="${i}"><span>${s[0]}</span><div class="opts">${OPT.map((o,j)=>`<button class="chip" data-j="${j}">${o}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
+ $$(box+' .sort').forEach(row=>{const a=ST[row.dataset.i][1];row.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(row.dataset.done)return;row.dataset.done=1;d++;const ok=+b.dataset.j===a;if(ok)r++;
+  b.classList.add(ok?'right':'wrong');if(!ok)row.querySelector(`[data-j="${a}"]`).classList.add('right');row.classList.add(ok?'ok':'bad');const fb=row.querySelector('.fb');fb.hidden=false;fb.textContent=(ok?'صحيح. ':`الإجابة: ${OPT[a]}. `)+(ST[row.dataset.i][2]||'');
+  if(d===ST.length)$(score).textContent=`${msg} ${AR(r)} من ${AR(ST.length)}.`;})});
+}
+sorter('#pmSort','#pmScore',['بوليبي','ميدوزي'],[
+ ['جسم يشبه الأنبوب وفمه محاط بلوامس',0,''],['جسم يشبه المظلّة تتدلى منه اللوامس',1,''],['الفم على السطح البطني بين اللوامس',1,''],['يتكاثر لاجنسيًّا بالتبرعم',0,''],['ينتج البويضات والحيوانات المنوية',1,''],['الطور السائد في شقائق النعمان والمرجان',0,'تسود فيها البوليبات، وتعيش الشقائق منفردة والمرجان في مستعمرات.'],['الطور السائد في قناديل البحر',1,'مع وجود الطراز البوليبي.']],'صنّفتِ صحيحًا');
+
+/* ---------- classes ---------- */
+{
+ const C=[['الهيدرات (الهيدروزوا)',2700,'تضم نحو 2700 نوع، ولمعظمها طرازان في دورة حياتها: البوليبي والميدوزي. ومنها رجل الحرب البرتغالي والهيدرا.'],
+  ['قناديل البحر (الفنجانيات)',200,'تضم نحو 200 نوع، لها مظهر شفاف وتطفو قرب سطح الماء. الطراز الميدوزي هو السائد مع وجود البوليبي. وتسمى «الأسماك الهلامية» لاحتوائها على مادة شبه هلامية بين طبقتي الجسم.'],
+  ['الصندوقيات',null,'تشمل قناديل البحر الصندوقية، وسُمّيت بذلك نسبة إلى طرازها الميدوزي الشبيه بالصندوق، وهو الطراز السائد.'],
+  ['الزهريات (الأنثوزوا)',6200,'تضم نحو 6200 نوع، منها شقائق النعمان والمرجان، وتمتاز بجمال ألوانها. تحتوي على خلايا لاسعة، وتختلف عن قناديل البحر بسيادة الطراز البوليبي وغياب الطراز الميدوزي. تعيش الشقائق منفردة، والمرجان في مستعمرات من البوليب.']];
+ $('#classes').innerHTML=C.map((c,i)=>`<button class="card cls" data-i="${i}" aria-pressed="false"><b>${c[0]}</b><span class="mut" style="font-size:15px">${c[1]?'نحو '+AR(c[1].toLocaleString('en'))+' نوع':'العدد غير مذكور'}</span><span class="bar"><i style="width:${c[1]?c[1]/62:0}%"></i></span></button>`).join('');
+ $$('#classes .cls').forEach(b=>b.onclick=()=>{$$('#classes .cls').forEach(x=>x.setAttribute('aria-pressed',x===b));const c=C[b.dataset.i];$('#clsInfo').innerHTML=`<b>${c[0]}:</b> ${c[2]}`});
+}
+sorter('#clsSort','#clsScore',['الهيدرات','قناديل البحر','الصندوقيات','الزهريات'],[
+ ['الهيدرا',0,''],['رجل الحرب البرتغالي',0,''],['المرجان',3,''],['شقائق النعمان',3,''],['قنديل بحر طرازه الميدوزي يشبه الصندوق',2,''],['قنديل بحر شفاف يُسمّى «السمكة الهلامية»',1,'']],'صنّفتِ صحيحًا');
+
+/* ---------- reef bleaching ---------- */
+{
+ const mix=(a,b,t)=>'#'+[0,2,4].map(i=>Math.round(parseInt(a.slice(1+i,3+i),16)*(1-t)+parseInt(b.slice(1+i,3+i),16)*t).toString(16).padStart(2,'0')).join('');
+ const draw=v=>{const t=Math.max(0,Math.min(1,(v-29.5)/3));const cols=['#e2603a','#c45cc0','#f0b24a','#3fb07c'];
+  let s=`<path d="M0 180 Q180 170 360 180 V200 H0Z" fill="#d6c193"/>`;
+  [[50,1.1,0],[130,.9,1],[200,1.2,2],[290,1,3]].forEach(([x,sc,c])=>s+=D.coral(x,184,sc,mix(cols[c],'#f4f1ea',t)));
+  const n=Math.round(40*(1-t));for(let i=0;i<n;i++){const x=40+(i*53)%290,y=110+(i*29)%60;s+=`<circle cx="${x}" cy="${y}" r="2.6" fill="#7a5a10" opacity=".8"/>`}
+  if(n)s+=LB(300,30,'نقاط بنية = زوكزانثللي',12);
+  $('#reefSvg').innerHTML=s;$('#tempV').textContent=AR(v)+' °C';
+  $('#reefTxt').innerHTML=t===0?'الماء مناسب: تعيش الطحالب داخل المرجان، فتمدّه بالغذاء والأكسجين وتلوّنه.':t<1?'<b>إجهاد حراري:</b> تتوقف علاقة تبادل المنفعة، ويفقد المرجان طحالبه وألوانه تدريجيًّا.':'<b>ابيضاض المرجان:</b> فقد المرجان طحالبه وألوانه. إذا عادت الظروف ملائمة فقد يستعيد لونه بعلاقة جديدة مع الطحالب.'};
+ $('#tempR').oninput=e=>draw(+e.target.value);draw(27);
+}
+
+/* ---------- data lab ---------- */
+{
+ const R=[['الحيد المرجاني الكبير الخارجي',29],['الحيد المرجاني الكبير الداخلي',38],['جزر تورس ستريت (أستراليا)',40],['جنوب البحر الأحمر',50],['شمال البحر الأحمر',52],['شواطئ بيليز',52],['برمودا',56],['جزر سايمان',60],['الباهاما',62],['بنما الشرقية',62],['موريتون بي (أستراليا)',65],['جزر العذراء الأمريكية',65],['بنما الغربية',75],['جامايكا',79]];
+ let order=0,col=false;
+ const cat=v=>v<45?['#2b86b8','أقل من 45٪']:v<60?['#e0a030','من 45٪ إلى أقل من 60٪']:['#c8402a','60٪ فأكثر'];
+ const draw=()=>{const rows=order?[...R].sort((a,b)=>b[1]-a[1]):R;
+  $('#chart').innerHTML=rows.map(r=>`<div class="r"><span>${r[0]}</span><div class="t"><i style="width:${r[1]}%;background:${col?cat(r[1])[0]:'var(--g)'}"><span>${AR(r[1])}٪</span></i></div></div>`).join('');
+  $('#lg').hidden=!col;$('#lg').innerHTML=[29,50,70].map(v=>`<span><i style="background:${cat(v)[0]}"></i>${cat(v)[1]}</span>`).join('');
+  $$('#sortChips .chip').forEach(c=>c.setAttribute('aria-pressed',+c.dataset.o===order));$('#colBtn').setAttribute('aria-pressed',col)};
+ $('#sortChips').innerHTML=['ترتيب الكتاب (من الأقل)','من الأعلى إلى الأقل'].map((x,i)=>`<button class="chip" data-o="${i}">${x}</button>`).join('');
+ $('#colChips').innerHTML=`<button class="chip" id="colBtn">لوّني حسب النسبة</button>`;
+ $$('#sortChips .chip').forEach(c=>c.onclick=()=>{order=+c.dataset.o;draw()});$('#colBtn').onclick=()=>{col=!col;draw()};draw();
+}
+
+/* ---------- comparison ---------- */
+sorter('#cmpSort','#cmpScore',['الإسفنجيات','اللاسعات','كلتاهما'],[
+ ['معظمها عديم التناظر',0,''],['تناظر شعاعي',1,''],['ترشيحية التغذّي، والهضم داخل الخلايا',0,''],['يتم الهضم في التجويف المعوي الوعائي',1,''],['جالسة',0,'أما اللاسعات فطافية على الماء أو جالسة.'],['لا يوجد جهاز عصبي، والخلايا تستجيب للمثير',0,''],['جهاز عصبي بسيط من شبكة عصبية',1,''],['تتكاثر جنسيًّا ولاجنسيًّا (بالتبرعم مثلًا)',2,''],['لها فتحة واحدة للجسم وطبقتان من الخلايا (في أغلبها)',2,''],['أغلبها خنثى، ومن تكاثرها اللاجنسي البريعمات',0,''],['الجنس فيها منفصل، والطور البوليبي يتكاثر لاجنسيًّا',1,'']],'صنّفتِ صحيحًا');
+
+/* ---------- quiz ---------- */
+{
+ const Q=[
+  ['ما الذي يميّز الإسفنج عن غيره من الحيوانات؟',['ليس له أنسجة أو أعضاء','له تناظر شعاعي','له شبكة عصبية','له تجويف معوي وعائي'],0,'ومع ذلك يقوم بجميع وظائف الحياة.'],
+  ['ما وظيفة الخلايا المطوقة في الإسفنج؟',['تحريك أسواطها لسحب الماء والتقاط الغذاء','حماية الإسفنج من الخارج','إنتاج الشويكات','إطلاق الأكياس اللاسعة'],0,'تبطّن الإسفنج من الداخل.'],
+  ['أين يتم الهضم في الإسفنج؟',['داخل كل خلية','في التجويف المعوي الوعائي','في الطبقة الهلامية فقط'],0,'تهضم كل خلية الغذاء الملتصق بها.'],
+  ['متى تكوّن بعض إسفنجيات المياه العذبة البريعمات؟',['في الظروف غير المناسبة كالجفاف أو تجمّد المياه','عند مرور عاصفة','عند وفرة الغذاء'],0,'وتعيش البريعمات وتنمو عندما تصبح الظروف ملائمة.'],
+  ['كيف يستجيب الإسفنج للمس أو لمنبه كيميائي؟',['يغلق ثقوبه فيتوقف تيار الماء','يحرك لوامسه','يسبح بعيدًا'],0,'تحس الخلايا شبه الطلائية بالمؤثر، وليس للإسفنج جهاز عصبي.'],
+  ['ما الذي يجعل الكيس الخيطي اللاسع ينطلق؟',['زيادة نفاذية غشائه للماء عند اللمس أو المنبه الكيميائي','إشارة من الدماغ','انقباض العضلات حول الفم'],0,'فيرتفع الضغط الأسموزي داخله إلى نحو 150 ضغطًا جويًّا.'],
+  ['من أين تخرج المواد غير المهضومة في اللاسعات؟',['من الفم','من الشرج','من الثقوب'],0,'للتجويف المعوي الوعائي فتحة واحدة.'],
+  ['ما الطور السائد في قناديل البحر (الفنجانيات)؟',['الميدوزي','البوليبي','لا يوجد طور سائد'],0,'أما الزهريات (الشقائق والمرجان) فيسود فيها البوليبي.'],
+  ['ماذا تقدّم الزوكزانثللي للمرجان؟',['الأكسجين والغذاء','ثاني أكسيد الكربون والفضلات','كربونات الكالسيوم'],0,'وتستخدم في المقابل ثاني أكسيد الكربون والفضلات التي ينتجها المرجان.']];
+ const order=Q.map(q=>{const o=q[1].map((t,i)=>[t,i]);for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}return o});
+ let first=0,done=0;
+ $('#quizBox').innerHTML=Q.map((q,i)=>`<div class="card q" data-i="${i}"><p>${AR(i+1)}. ${q[0]}</p><div class="chips">${order[i].map(o=>`<button class="chip" data-j="${o[1]}">${o[0]}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
+ $$('#quizBox .q').forEach(card=>{const q=Q[card.dataset.i];let tries=0,solved=false;
+  card.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(solved||b.classList.contains('wrong'))return;tries++;const ok=+b.dataset.j===q[2];const fb=card.querySelector('.fb');fb.hidden=false;
+   if(ok){solved=true;b.classList.add('right');card.classList.remove('bad');card.classList.add('ok');if(tries===1)first++;done++;fb.innerHTML=`<b>${tries===1?'أحسنتِ.':'صحيح الآن.'}</b> ${q[3]}`;
+    if(done===Q.length){const pct=Math.round(first/Q.length*100);$('#quizEnd').hidden=false;$('#quizScore').textContent=`${AR(first)} / ${AR(Q.length)}`;$('#quizMsg').textContent=`أصبتِ من المحاولة الأولى في ${AR(first)} أسئلة (${AR(pct)}٪). ${pct>=80?'عمل رائع!':'راجعي الأقسام التي أخطأتِ فيها.'}`;
+     if(!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:pct,tasks:Q.length},'*')}catch(e){}}}}
+   else{b.classList.add('wrong');card.classList.add('bad');fb.innerHTML='<b>حاولي مرة أخرى.</b>'}})});
+}
+}
+</script>
+</body>
+</html>
