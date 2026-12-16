@@ -2909,7 +2909,7 @@ async function drawAttendance(results, grades, lessons) {
       <div><span class="muted">طالبات الفصل</span><b>${num(names.length)}</b></div>
       <div><span class="muted">دروس منشورة</span><b>${num(items.length)}</b></div>
       <div><span class="muted">نسبة الإنجاز</span><b>${pct(names.length * items.length ? 100 * names.reduce((a, n) => a + items.filter(it => done(n, it) !== undefined).length, 0) / (names.length * items.length) : 0)}</b></div>
-      <div class="row" style="align-self:end"><button class="btn ghost sm" type="button" id="a-csv">تنزيل الحضور (CSV)</button></div>
+      <div class="row" style="align-self:end"><button class="btn ghost sm" type="button" id="a-csv">تنزيل الحضور (CSV)</button><button class="btn ghost sm" type="button" id="a-png">تنزيل كصورة</button></div>
     </div>
     <div class="table-wrap"><table class="att">
       <thead><tr><th>الطالبة</th><th>أنجزت</th>${items.map(it => `<th class="it" title="${esc(it.title)}"><span class="chip ${it._t === "interactive" ? "ilesson" : it._t === "lab" ? "lab" : "draft"}">${kind(it)}</span><br>${esc(short(it.title))}</th>`).join("")}</tr>
@@ -2929,6 +2929,93 @@ async function drawAttendance(results, grades, lessons) {
     a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
     a.download = `حضور-${attState.cls.replace(/[\\/]/g, "-")}.csv`; document.body.appendChild(a); a.click(); a.remove();
   });
+  $("#a-png")?.addEventListener("click", async e => {
+    const btn = e.currentTarget; btn.disabled = true;
+    try {
+      const gName = (grades.find(g => g.id === attState.grade) || {}).name || "";
+      const rows = names.map(n => ({ n, c: items.filter(it => done(n, it) !== undefined).length, s: items.map(it => done(n, it)) }));
+      const blob = await attendanceImage({ gName, cls: attState.cls, items: items.map(it => ({ kind: kind(it), t: it._t, title: short(it.title), count: names.filter(n => done(n, it) !== undefined).length })), rows, total: names.length });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `حضور-${attState.cls.replace(/[\\/]/g, "-")}.png`; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    } catch (err) { toast("تعذّر إنشاء الصورة: " + (err.message || err)); }
+    finally { btn.disabled = false; }
+  });
+}
+
+/* صورة الحضور: تُرسم الجدول كاملًا على canvas (بلا مكتبات، وبلا قصّ عند التمرير) */
+async function attendanceImage({ gName, cls, items, rows, total }) {
+  const F = "'IBM Plex Sans Arabic', system-ui, sans-serif", D = "'Readex Pro', 'IBM Plex Sans Arabic', sans-serif";
+  try { await Promise.all(["400 14px", "600 14px"].map(w => document.fonts.load(`${w} 'IBM Plex Sans Arabic'`)).concat(document.fonts.load("700 22px 'Readex Pro'"))); } catch (_) {}
+  const C = { bg: "#F5F0E9", card: "#FFFDF9", ink: "#263A55", muted: "#5D6A80", line: "#E2DACF", head: "#ECE6F2", accent: "#7864A8", bio: "#2C6E63", bioSoft: "#DDF0EC", bad: "#B4432A", badSoft: "#F8E4DD", sci: "#5B4890", sciSoft: "#ECE6F5" };
+  const m = document.createElement("canvas").getContext("2d");
+  const measure = (t, f) => { m.font = f; return m.measureText(t).width; };
+  const wrap = (t, f, w, max) => {
+    const words = String(t).split(/\s+/), lines = []; let cur = "";
+    words.forEach(wd => { const tr = cur ? cur + " " + wd : wd; if (measure(tr, f) <= w || !cur) cur = tr; else { lines.push(cur); cur = wd; } });
+    if (cur) lines.push(cur);
+    if (lines.length > max) { lines.length = max; let l = lines[max - 1]; while (l && measure(l + "…", f) > w) l = l.slice(0, -1); lines[max - 1] = l + "…"; }
+    return lines;
+  };
+  const pad = 28, colW = 116, doneW = 86, rowH = 40, cntH = 34;
+  const nameW = Math.max(170, ...rows.map(r => measure(r.n, `600 15px ${F}`) + 32));
+  const titleF = `600 13px ${F}`, heads = items.map(it => wrap(it.title, titleF, colW - 16, 3));
+  const headH = 34 + Math.max(1, ...heads.map(h => h.length)) * 18 + 12;
+  const tableW = nameW + doneW + items.length * colW;
+  const W = Math.max(tableW + pad * 2, 560), topH = 104, footH = 58;
+  const H = topH + headH + cntH + rows.length * rowH + footH + pad;
+  const scale = 2, cv = document.createElement("canvas");
+  cv.width = W * scale; cv.height = H * scale;
+  const x = cv.getContext("2d"); x.scale(scale, scale); x.direction = "rtl"; x.textBaseline = "middle";
+  const txt = (t, px, py, f, col, al = "right") => { x.font = f; x.fillStyle = col; x.textAlign = al; x.fillText(t, px, py); };
+  const rr = (px, py, w, h, r, fill) => { x.beginPath(); x.roundRect(px, py, w, h, r); x.fillStyle = fill; x.fill(); };
+  x.fillStyle = C.bg; x.fillRect(0, 0, W, H);
+  const R = W - pad; // الحافة اليمنى
+  txt("الحضور", R, 40, `700 24px ${D}`, C.ink);
+  txt([gName, cls ? "فصل " + cls : ""].filter(Boolean).join(" · "), R, 72, `500 15px ${F}`, C.muted);
+  const allDone = rows.reduce((a, r) => a + r.c, 0), cap = total * items.length;
+  txt(`نسبة الإنجاز ${pct(cap ? 100 * allDone / cap : 0)}`, pad, 40, `600 15px ${F}`, C.accent, "left");
+  txt(new Date().toLocaleDateString("ar-SA", { dateStyle: "long" }), pad, 72, `400 13px ${F}`, C.muted, "left");
+  const tx = W - pad - tableW > pad ? (W - tableW) / 2 : pad, tR = tx + tableW, ty = topH;
+  rr(tx, ty, tableW, headH + cntH + rows.length * rowH, 14, C.card);
+  x.save(); x.beginPath(); x.roundRect(tx, ty, tableW, headH + cntH + rows.length * rowH, 14); x.clip();
+  x.fillStyle = C.head; x.fillRect(tx, ty, tableW, headH);
+  const colX = i => tR - nameW - doneW - (i + 1) * colW; // يسار عمود الدرس i
+  txt("الطالبة", tR - 16, ty + headH - 22, `600 14px ${F}`, C.ink);
+  txt("أنجزت", tR - nameW - doneW / 2, ty + headH - 22, `600 14px ${F}`, C.ink, "center");
+  items.forEach((it, i) => {
+    const cx = colX(i) + colW / 2, chip = it.kind, cf = `600 11px ${F}`, cw = measure(chip, cf) + 16;
+    const [cb, cc] = it.t === "interactive" ? [C.sciSoft, C.sci] : it.t === "lab" ? [C.bioSoft, C.bio] : ["#EFE9E0", C.muted];
+    rr(cx - cw / 2, ty + 10, cw, 20, 10, cb); txt(chip, cx, ty + 20.5, cf, cc, "center");
+    heads[i].forEach((l, j) => txt(l, cx, ty + 44 + j * 18, titleF, C.ink, "center"));
+  });
+  let y = ty + headH;
+  x.fillStyle = "#FAF6EF"; x.fillRect(tx, y, tableW, cntH);
+  txt("عدد من أكملت", tR - 16, y + cntH / 2, `400 13px ${F}`, C.muted);
+  items.forEach((it, i) => txt(`${num(it.count)}/${num(total)}`, colX(i) + colW / 2, y + cntH / 2, `400 13px ${F}`, C.muted, "center"));
+  y += cntH;
+  rows.forEach((r, k) => {
+    if (k % 2) { x.fillStyle = "#FBF8F3"; x.fillRect(tx, y, tableW, rowH); }
+    x.fillStyle = C.line; x.fillRect(tx, y, tableW, 1);
+    const low = r.c < items.length / 2;
+    txt(r.n, tR - 16, y + rowH / 2, `600 15px ${F}`, low ? C.bad : C.ink);
+    txt(`${num(r.c)}/${num(items.length)}`, tR - nameW - doneW / 2, y + rowH / 2, `600 14px ${F}`, C.ink, "center");
+    r.s.forEach((s, i) => {
+      const cx = colX(i) + colW / 2;
+      if (s !== undefined) { const t = "✓ " + pct(s), f = `700 13px ${F}`, w = Math.max(52, measure(t, f) + 18); rr(cx - w / 2, y + 9, w, rowH - 18, 11, C.bioSoft); txt(t, cx, y + rowH / 2 + 1, f, C.bio, "center"); }
+      else txt("✗", cx, y + rowH / 2, `700 15px ${F}`, C.bad, "center");
+    });
+    y += rowH;
+  });
+  x.fillStyle = C.line;
+  [tR - nameW, tR - nameW - doneW].forEach(v => x.fillRect(v, ty, 1, y - ty));
+  items.forEach((_, i) => i && x.fillRect(colX(i) + colW, ty, 1, y - ty));
+  x.restore();
+  x.strokeStyle = C.line; x.lineWidth = 1; x.beginPath(); x.roundRect(tx + .5, ty + .5, tableW - 1, y - ty - 1, 14); x.stroke();
+  txt("✓ أكملت الدرس (أفضل درجة)   ✗ لم تُكمله بعد", R, y + 30, `400 13px ${F}`, C.muted);
+  txt("لبيبة", pad, y + 30, `700 16px ${D}`, C.accent, "left");
+  return new Promise((res, rej) => cv.toBlob(b => b ? res(b) : rej(new Error("المتصفح لم يُنشئ الصورة")), "image/png"));
 }
 
 async function viewResults() {
