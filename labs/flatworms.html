@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الديدان المفلطحة</title>
+<meta name="claude:search" content="درس أحياء تفاعلي مختصر باللغة العربية عن الديدان المفلطحة: التناظر الجانبي، وأجهزة البلاناريا الهضمي والإخراجي والعصبي، والخلايا اللهبية، والتجديد، وطوائف التربلاريا والديدان المثقبة والشريطية، ودورة حياة دودة البلهارسيا. تقطع الطالبة البلاناريا وتراقب تجدّدها، وتستكشف أجهزة الجسم وقطع الدودة الشريطية، ثم تجيب عن أسئلة التقويم. صفحة بألوان بنية دافئة وماء فيروزي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* IDEA: بركة ماء عذب — فيروزي للماء، بني البلاناريا، وأحمر للطفيليات */
+:root{color-scheme:light dark;--bg:light-dark(#f6f4ef,#12100c);--card:light-dark(#fff,#1e1a14);--ink:light-dark(#221d16,#efe8dc);--mut:light-dark(#5e5548,#b5aa98);--line:light-dark(#e2dbcd,#3a3226);--g:light-dark(#0f7a78,#5fd0c8);--g2:light-dark(#0a4c4b,#a8ece6);--gl:light-dark(#e1f1ef,#16302e);--acc:light-dark(#a8541c,#f0a060);--par:light-dark(#b0303a,#ff8a8f);--ok:light-dark(#1f7a3a,#6fd27a);--no:light-dark(#b3261e,#ff8a80);--worm:#b9824a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:1.25;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(26px,4vw,34px);color:var(--g2)}h3{font-size:20px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1040px;margin:auto}.alt{background:light-dark(#ebe6db,#18150f)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.btn{font:600 16px "IBM Plex Sans Arabic",sans-serif;min-height:44px;padding:8px 18px;border-radius:12px;border:1.5px solid var(--g);background:var(--g);color:light-dark(#fff,#12100c);cursor:pointer}
+.btn.o{background:transparent;color:var(--g)}.btn:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.mut{color:var(--mut)}.tag{display:inline-block;font-size:14px;background:var(--gl);color:var(--g2);border-radius:99px;padding:2px 12px}.note{font-size:14px;color:var(--mut)}
+.fig svg{display:block;width:100%;height:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:start}
+.chips,.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.chips{margin:8px 0}
+.chip{min-height:44px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:15px "IBM Plex Sans Arabic";cursor:pointer}
+.chip[aria-pressed=true]{background:var(--g);border-color:var(--g);color:light-dark(#fff,#12100c)}
+.chip.right{background:var(--ok);border-color:var(--ok);color:light-dark(#fff,#12100c)}.chip.wrong{background:var(--no);border-color:var(--no);color:#fff}
+.info{background:var(--gl);border-radius:14px;padding:12px 14px;margin-top:10px;min-height:70px}
+.reveal{margin-top:10px}.reveal summary{cursor:pointer;color:var(--g);font-weight:600;min-height:44px;display:flex;align-items:center}
+.pond{background:linear-gradient(180deg,light-dark(#d4ece8,#10302d),light-dark(#a9d6cf,#174540));border-radius:16px}
+input[type=range]{width:100%;height:44px;accent-color:var(--acc)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(180deg,light-dark(#cfe8e3,#0f2b28),var(--bg));padding-bottom:0}
+.hero h1{font-size:clamp(34px,6vw,52px);color:var(--g2);line-height:1.08}
+.hero p{max-width:64ch;margin:0}
+nav.scroll{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
+@media(min-width:900px){nav.scroll{justify-content:center;flex-wrap:wrap}}
+</style>
+<header class="band hero">
+  <div class="wrap" style="display:grid;gap:8px">
+    <span class="tag">الأحياء · الدرس 7-1</span>
+    <h1>الديدان المفلطحة Flatworms</h1>
+    <p><b>الفكرة الرئيسة:</b> الديدان المفلطحة حيوانات عديمة التجويف الجسمي، رقيقة مسطحة، تعيش حرة أو متطفلة. في هذا الدرس تستكشفين أجهزة البلاناريا، وتقطعينها لتري كيف تتجدّد، وتتتبعين دورة حياة دودة البلهارسيا.</p>
+    <div class="fig"><svg id="heroSvg" viewBox="0 0 900 260" role="img" aria-label="بلاناريا تنزلق في بركة ماء عذب بين حصى ونباتات مائية"></svg></div>
+  </div>
+</header>
+<nav class="scroll" aria-label="أقسام الدرس">
+  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#body">التركيب</a><a href="#sys">أجهزة الجسم</a><a href="#regen">التجديد</a><a href="#div">التنوع</a><a href="#schist">البلهارسيا</a><a href="#tape">الشريطية</a><a href="#quiz">التقويم</a>
+</nav>
+
+<style>
+.goals{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.goals a{display:block;text-decoration:none;color:inherit}.goals b{display:block;color:var(--acc);font-family:"Readex Pro";font-size:15px}
+</style>
+<section class="band" id="goals"><div class="wrap">
+  <h2>الأهداف</h2>
+  <p class="mut">بعد هذا الدرس ستكونين قادرة على أن:</p>
+  <div class="goals">
+    <a class="card" href="#sys"><b>الهدف الأول</b>تقارني بين تكيّفات الديدان المفلطحة المتطفلة والتي تعيش حرة.</a>
+    <a class="card" href="#sys"><b>الهدف الثاني</b>توضّحي كيفية محافظة الديدان المفلطحة على الاتزان الداخلي.</a>
+    <a class="card" href="#div"><b>الهدف الثالث</b>تقارني بين الطوائف الثلاث للديدان المفلطحة.</a>
+  </div>
+</div></section>
+
+<style>
+.flips{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}
+.flip{perspective:900px;border:0;background:none;padding:0;min-height:160px;cursor:pointer;font:inherit;color:inherit;text-align:start}
+.flip .in{position:relative;display:block;height:100%;min-height:160px;transition:transform .5s;transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;padding:16px;display:flex;flex-direction:column;justify-content:center;gap:4px;border:1px solid var(--line)}
+.flip .f{background:var(--card)}.flip .f strong{font-family:"Readex Pro";font-size:20px;color:var(--g2)}.flip .f i{font-style:normal;color:var(--mut);font-size:14px;direction:ltr;text-align:end}
+.flip .b{background:var(--gl);transform:rotateY(180deg);font-size:15px;line-height:1.6}
+.flip.rev .f{background:light-dark(#fbe7d6,#2e2015)}
+</style>
+<section class="band alt" id="vocab"><div class="wrap">
+  <h2>المفردات</h2>
+  <p class="mut">اضغطي على كل بطاقة لتقلبيها. البطاقة البرتقالية مراجعة لمفردة سابقة.</p>
+  <div class="flips" id="flips"></div>
+</div></section>
+
+<style>
+.phyla{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.phyla span{padding:4px 12px;border-radius:99px;border:1px solid var(--line);font-size:14px;background:var(--card)}
+.phyla span.me{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+</style>
+<section class="band" id="body"><div class="wrap">
+  <h2>تركيب جسم الديدان المفلطحة Body Structure</h2>
+  <div class="two">
+    <div>
+      <p style="margin-top:0"><b>الربط مع الحياة:</b> عندما يضطر الناس إلى السير تحت المطر يرتدون عدة طبقات من الملابس حتى لا يصل الماء إلى أجسامهم. أما الديدان فقد خلق الله لها <b>طبقة واحدة رقيقة</b> ينفذ إليها الماء من الوسط المحيط، فتؤدي وظائفها وتبقى حية.</p>
+      <p>الديدان المفلطحة <b>عديمة التجويف الجسمي</b>، والديدان الأسطوانية كاذبة التجويف الجسمي، وتشترك الشعبتان في <b>التناظر الجانبي</b>: يمكن تقسيم الجسم طوليًّا إلى جزأين متماثلين كل منهما صورة للآخر. والحيوانات ذات التناظر الجانبي أكثر قدرة على الحركة من ذات التناظر الشعاعي.</p>
+      <p style="margin-bottom:0">تضم الشعبة أكثر من <b>20,000 نوع</b>، يتراوح طولها بين ملمتر واحد وعدة أمتار. وتختلف عن الإسفنجيات واللاسعات في أن لها <b>رأسًا محددًا وأعضاء</b> داخل جسمها.</p>
+      <div class="phyla" aria-label="ترتيب الشعب في مخطط الشكل 1-7"><span>الإسفنجيات</span><span>اللاسعات</span><span class="me">الديدان المفلطحة</span><span>الديدان الأسطوانية</span><span>الدوارات</span><span>الرخويات</span><span>الديدان الحلقية</span><span>المفصليات</span><span>شوكيات الجلد</span><span>الحبليات</span></div>
+      <p class="note" style="margin:0">الديدان المفلطحة أول الحيوانات التي لها تناظر جانبي في مخطط الشكل 1-7.</p>
+    </div>
+    <div class="card">
+      <h3>جرّبي خط التناظر</h3>
+      <div class="chips" id="symChips"></div>
+      <div class="fig pond"><svg id="symSvg" viewBox="0 0 360 220" role="img" aria-label="الحيوان المختار وخطوط تناظره"></svg></div>
+      <p id="symTxt" aria-live="polite" style="margin:8px 0 0"></p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.sysgrid{display:grid;gap:16px;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:start}
+@media(max-width:780px){.sysgrid{grid-template-columns:1fr}}
+.hot{cursor:pointer}.hot.on>*{stroke:#ffd23a!important;stroke-width:5!important}
+@keyframes flick{50%{transform:scaleX(.6)}}.flame{transform-box:fill-box;transform-origin:center;animation:flick .35s infinite}
+</style>
+<section class="band alt" id="sys"><div class="wrap">
+  <h2>أجهزة جسم البلاناريا (الشكل 2-7)</h2>
+  <div class="card">
+    <p class="mut" style="margin-top:0">اختاري جهازًا، ثم اضغطي على أجزائه في الرسم أو من الأزرار.</p>
+    <div class="chips" id="sysChips"></div>
+    <div class="sysgrid">
+      <div class="fig pond"><svg id="wormSvg" viewBox="0 0 620 260" role="img" aria-label="بلاناريا تظهر فيها أجهزة الجسم المختارة"></svg></div>
+      <div>
+        <div class="chips" id="partChips"></div>
+        <div class="info" id="partInfo" aria-live="polite">اختاري جزءًا.</div>
+        <div class="row" style="margin-top:10px" id="sysAct"></div>
+      </div>
+    </div>
+  </div>
+  <div class="two" style="margin-top:16px">
+    <div class="card">
+      <h3>التغذّي: حرة أم متطفلة؟</h3>
+      <div class="chips" id="feedChips"></div>
+      <div class="info" id="feedInfo" aria-live="polite"></div>
+      <details class="reveal"><summary>ماذا قرأت؟ قارني بين الحرة والطفيلية من حيث التغذّي والهضم.</summary><p style="margin:0">الحرة تبحث عن غذائها، وتمد البلعوم خارج الفم، وتفرز إنزيمات تهضم الفريسة ثم يكتمل الهضم في القناة الهضمية، وتتخلص من الفضلات عن طريق الفم. أما الطفيلية فلها ممصات وخطاطيف للالتصاق بالعائل، وبعضها بلا جهاز هضمي لأنها تحصل على الغذاء مباشرة من دم العائل وأنسجته، وإن وُجد فهو بدائي جدًّا.</p></details>
+    </div>
+    <div class="card">
+      <h3>التنفس والدوران والإخراج</h3>
+      <p style="margin-top:0">لا أعضاء متخصصة لنقل الغازات. وبسبب <b>جسمها الرقيق</b> ينتقل الأكسجين المذاب إلى الخلايا <b>بالانتشار</b>، وتتخلص بالعملية نفسها من ثاني أكسيد الكربون وفضلات أخرى.</p>
+      <p style="margin-bottom:0">وتختلف عن الإسفنجيات في أن لها <b>جهازًا إخراجيًّا</b> من قنوات دقيقة متصلة بـ<b>الخلايا اللهبية</b>، تحيط بها أهداب تتحرك كاللهب لتوجّه الماء والفضلات إلى أنابيب إخراجية ثم إلى ثقوب على جانبي الجسم. وبذلك تحافظ على <b>الاتزان الداخلي</b>. شاهدي ذلك في «الجهاز الإخراجي» أعلاه.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.regen{display:grid;gap:16px;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center}
+@media(max-width:780px){.regen{grid-template-columns:1fr}}
+</style>
+<section class="band" id="regen"><div class="wrap">
+  <h2>الحركة والتكاثر والتجديد</h2>
+  <div class="two">
+    <div class="card"><h3>الحركة Movement</h3><p style="margin:0">تتحرك بعض الديدان المفلطحة بانقباض عضلاتها. وتهرب معظم الحرة من الأعداء وتبحث عن الطعام <b>بالانزلاق</b> بالأهداب على جوانب البطن، إذ تفرز البلاناريا <b>مخاطًا</b> يساعدها على الانزلاق والالتصاق.</p></div>
+    <div class="card"><h3>التكاثر Reproduction</h3><p style="margin:0">الديدان المفلطحة <b>خنثى</b>، وبعضها كدودة البلهارسيا وحيدة الجنس. في التكاثر الجنسي تتبادل دودتان الحيوانات المنوية، وتُلقّح البويضات <b>داخليًّا</b>. وفي الحرة المائية تنطلق اللاقحة داخل شرنقة تفقس بعد أسابيع. وتتكاثر الحرة <b>لاجنسيًّا بالتجديد</b>.</p></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>جرّبي: اقطعي البلاناريا (الشكل 3-7)</h3>
+    <p class="mut" style="margin-top:0">حرّكي مكان القطع، ثم اقطعي وانتظري. <b>التجديد</b> regeneration نمو أجزاء الجسم التي فُقدت نتيجة تلف أو افتراس.</p>
+    <div class="regen">
+      <div class="fig pond"><svg id="regSvg" viewBox="0 0 620 240" role="img" aria-label="بلاناريا تُقطع إلى جزأين ثم ينمو كل جزء دودة كاملة"></svg></div>
+      <div>
+        <label for="cutR">مكان القطع</label>
+        <input type="range" id="cutR" min="200" max="430" value="300">
+        <div class="row"><button class="btn" id="cutBtn">اقطعي</button><button class="btn o" id="waitBtn" disabled>بعد أسابيع</button><button class="btn o" id="resetBtn">من جديد</button></div>
+        <p id="regTxt" aria-live="polite" style="margin-bottom:0"></p>
+      </div>
+    </div>
+    <p class="note" style="margin:8px 0 0">اللون الفاتح = الجزء الذي نما من جديد. الرسم تخطيطي.</p>
+  </div>
+  <details class="reveal card"><summary>تجربة 7-1: لاحظي البلاناريا (إجابات التحليل)</summary>
+    <p><b>١. قارني</b> بين البلاناريا ودودة الأرض: البلاناريا مسطحة رقيقة بلا قطع، لها رأس بأذينات وبقع عينية وتنزلق بالأهداب والمخاط؛ ودودة الأرض أسطوانية مقسّمة إلى حلقات وتتحرك بانقباض العضلات.</p>
+    <p><b>٢. حلّلي:</b> شكلها المسطح الرقيق يسمح بانتشار الغازات عبر الجلد، ويلامس سطحًا واسعًا فيسهّل الانزلاق والالتصاق تحت الحجارة في الماء.</p>
+    <p style="margin:0"><b>٣. استنتجي:</b> صُنّفت البلاناريا مجموعة منفصلة لأنها حرة المعيشة، بينما الديدان المثقبة والشريطية متطفلة لها ممصات وخطاطيف.</p>
+  </details>
+</div></section>
+
+<style>
+.classes{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.cls b{font-family:"Readex Pro";font-size:19px;color:var(--g2);display:block}
+.cls .k{display:inline-block;font-size:13px;border-radius:99px;padding:0 10px;color:#fff;margin-bottom:6px}
+.sorts{display:grid;gap:10px}
+.sort{display:grid;gap:8px;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+@media(max-width:640px){.sort{grid-template-columns:1fr}}
+.sort .opts{display:flex;gap:6px;flex-wrap:wrap}.sort.ok{border-color:var(--ok)}.sort.bad{border-color:var(--no)}.sort .fb{grid-column:1/-1;font-size:15px;margin:0}
+.status{font-weight:600}
+</style>
+<section class="band alt" id="div"><div class="wrap">
+  <h2>تنوّع الديدان المفلطحة Diversity</h2>
+  <p>هناك ثلاث طوائف رئيسة: التربلاريا تعيش <b>حرة</b>، أما الديدان المثقبة والشريطية فهي <b>طفيلية</b>.</p>
+  <div class="classes">
+    <div class="card cls"><span class="k" style="background:var(--g)">حرة</span><b>التربلاريا Turbellarians</b>منها البلاناريا. تعيش في الماء العذب والمالح، وبعضها في التربة الرطبة. لها <b>بقع عينية</b> للإحساس بالضوء، و<b>زوائد على جانبي الرأس</b> فيها مستقبلات كيميائية تساعدها على تحديد مكان الغذاء (الشكل 4-7).</div>
+    <div class="card cls"><span class="k" style="background:var(--par)">طفيلية</span><b>الديدان المثقبة Trematodes</b>منها الدودة الكبدية ودودة البلهارسيا (الشستوسوما). تعيش متطفلة على دم العائل وأعضاء جسمه، وتحتاج البلهارسيا إلى <b>عائلين</b> لتكمل دورة حياتها.</div>
+    <div class="card cls"><span class="k" style="background:var(--par)">طفيلية</span><b>الديدان الشريطية Cestodes</b>تعيش في أمعاء العائل. لها <b>رأس</b> فيه ممصات وخطاطيف، وجسم من <b>قطع</b>. تصل إلى الإنسان بأكل لحوم البقر غير المطبوخة جيدًا.</div>
+  </div>
+  <h3 style="margin-top:22px">نشاط: إلى أي طائفة تنتمي؟</h3>
+  <div class="sorts" id="clsSort"></div>
+  <p class="status" id="clsScore"></p>
+</div></section>
+
+<style>
+.cyc{display:grid;gap:16px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center}
+@media(max-width:760px){.cyc{grid-template-columns:1fr}}
+</style>
+<section class="band" id="schist"><div class="wrap">
+  <h2>دورة حياة دودة البلهارسيا (الشكل 5-7)</h2>
+  <p>تحتاج دودة الشستوسوما إلى عائلين: <b>الإنسان</b> و<b>القوقع</b>. اضغطي على مرحلة أو استعملي الأزرار:</p>
+  <div class="card">
+    <div class="cyc">
+      <div class="fig pond"><svg id="cycSvg" viewBox="0 0 400 400" role="img" aria-label="دورة حياة دودة البلهارسيا في خمس مراحل بين الإنسان والقوقع"></svg></div>
+      <div>
+        <h3 id="cycT" style="margin-bottom:4px"></h3>
+        <p id="cycP" style="margin-top:0" aria-live="polite"></p>
+        <div class="row"><button class="btn o" id="cycPrev">السابقة</button><button class="btn" id="cycNext">التالية</button></div>
+      </div>
+    </div>
+  </div>
+  <div class="two" style="margin-top:16px">
+    <div class="card"><h3>الوقاية</h3><p style="margin:0">تصل البيوض التي اخترقت الجلد إلى الأوعية الدموية، فتسبب انتفاخ الأنسجة التي تستقر فيها وتدمرها. ويمكن تجنّب الإصابة <b>بمعالجة مياه الصرف الصحي</b>، و<b>ارتداء الملابس الواقية</b> عند دخول الماء الملوث للسباحة أو الخوض فيه. وللمزيد راجعي موقع وزارة الصحة www.moh.gov.sa</p></div>
+    <div class="card"><h3>استنتجي: لماذا يوجد شكلان مختلفان ليرقات الدودة المثقبة؟</h3><details class="reveal" style="margin:0"><summary>إجابة مقترحة</summary><p style="margin:0">لأن الدودة تعيش في عائلين مختلفين؛ فاليرقة المهدبة متكيفة للسباحة والبحث عن القوقع ودخوله، واليرقة المذنبة (السيركاريا) متكيفة للسباحة في الماء واختراق جلد الإنسان.</p></details></div>
+  </div>
+</div></section>
+
+<style>
+.tapebox{background:linear-gradient(180deg,light-dark(#f3e4e2,#2a1517),light-dark(#e6c9c6,#3a1d20));border-radius:16px}
+.path{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));margin-top:12px;counter-reset:s}
+.path div{background:var(--gl);border-radius:12px;padding:10px 12px;font-size:15px;counter-increment:s}
+.path div::before{content:counter(s,arabic-indic);display:block;font:700 20px "Readex Pro";color:var(--par)}
+</style>
+<section class="band alt" id="tape"><div class="wrap">
+  <h2>الديدان الشريطية (السستودا) Cestodes</h2>
+  <div class="card">
+    <p class="mut" style="margin-top:0">اضغطي على أجزاء الدودة الشريطية (الشكل 6-7):</p>
+    <div class="fig tapebox"><svg id="tapeSvg" viewBox="0 0 700 170" role="img" aria-label="دودة شريطية: الرأس بممصاته وخطاطيفه ثم العنق ثم القطع غير الناضجة والناضجة والممتلئة بالبيوض"></svg></div>
+    <div class="info" id="tapeInfo" aria-live="polite">اختاري جزءًا.</div>
+  </div>
+  <h3 style="margin-top:20px">كيف تنتقل؟</h3>
+  <div class="path">
+    <div>تنفصل القطع الناضجة الممتلئة بالأجنة وتخرج مع براز العائل.</div>
+    <div>يأكل عائل مثل البقر الماء أو الطعام الملوث بالأجنة.</div>
+    <div>تخترق الدودة جدار الأمعاء، وتنتقل بالدم لتصل إلى العضلات.</div>
+    <div>يأكل الإنسان لحم بقر غير مطبوخ جيدًا فتحدث له العدوى.</div>
+  </div>
+  <p class="note">تنتشر غالبًا في الدول النامية لعدم توافر برامج وأنظمة صارمة لفحص اللحوم قبل بيعها.</p>
+</div></section>
+
+<style>
+.sum{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:0 0 18px;padding:0;list-style:none}
+.sum li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.q{margin-bottom:12px}.q p{margin:0 0 8px;font-weight:600}.q .fb{font-weight:400;font-size:15px;margin:8px 0 0}
+.q.ok{border-color:var(--ok)}.q.bad{border-color:var(--no)}
+.score{font:700 clamp(28px,5vw,40px) "Readex Pro";color:var(--g)}
+</style>
+<section class="band" id="quiz"><div class="wrap">
+  <h2>التقويم 7-1</h2>
+  <h3>الخلاصة</h3>
+  <ul class="sum">
+    <li>للديدان المفلطحة تناظر جانبي، وهي عديمة التجويف الجسمي، ولها عدد محدود من الأعضاء والأجهزة.</li>
+    <li>بعض الديدان المفلطحة يعيش حرًّا، وبعضها الآخر متطفلًا.</li>
+    <li>الطوائف الثلاث الرئيسة: التربلاريا، والديدان المثقبة، والديدان الشريطية (السستودا).</li>
+    <li>للديدان المفلطحة الطفيلية تكيّفات خاصة للعيش متطفلة.</li>
+  </ul>
+  <p class="mut">أجيبي عن الأسئلة. تُحسب الدرجة من المحاولة الأولى في كل سؤال.</p>
+  <div id="quizBox"></div>
+  <div class="card" id="quizEnd" hidden style="text-align:center"><div class="score" id="quizScore"></div><p id="quizMsg" style="margin:0"></p></div>
+
+  <h3 style="margin-top:22px">أسئلة الكتاب: إجابات مقترحة</h3>
+  <div class="two" id="bookQ"></div>
+</div></section>
+
+<footer class="band" style="padding-top:0"><div class="wrap note">مصدر المحتوى: كتاب الأحياء، الدرس 7-1 «الديدان المفلطحة» (الصفحات 182–186). الرسوم تخطيطية وليست بمقياس حقيقي.</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const LB=(x,y,t,fs=14)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="${fs}" font-weight="600" fill="#fff" stroke="#123a37" stroke-width="4" paint-order="stroke">${t}</text>`;
+
+/* worm outline: xa..xb, centre y, half-height h; head at right end */
+const worm=(xa,xb,y,h,head,tail,fill='#b9824a',extra='')=>{
+ let d=tail?`M${xa} ${y} Q${xa} ${y-h*.7} ${xa+h*1.6} ${y-h}`:`M${xa} ${y-h}`;
+ d+=head?` L${xb-h*2} ${y-h} Q${xb-h} ${y-h} ${xb-h*.5} ${y-h*1.5} Q${xb+h*.15} ${y-h*.9} ${xb} ${y} Q${xb+h*.15} ${y+h*.9} ${xb-h*.5} ${y+h*1.5} Q${xb-h} ${y+h} ${xb-h*2} ${y+h}`:` L${xb} ${y-h} L${xb} ${y+h}`;
+ d+=tail?` L${xa+h*1.6} ${y+h} Q${xa} ${y+h*.7} ${xa} ${y}Z`:` L${xa} ${y+h}Z`;
+ let s=`<path d="${d}" fill="${fill}" stroke="#6e4620" stroke-width="2" ${extra}/>`;
+ if(head)s+=`<ellipse cx="${xb-h*1.05}" cy="${y-h*.32}" rx="${h*.2}" ry="${h*.14}" fill="#fff"/><circle cx="${xb-h}" cy="${y-h*.32}" r="${h*.09}" fill="#222"/><ellipse cx="${xb-h*1.05}" cy="${y+h*.32}" rx="${h*.2}" ry="${h*.14}" fill="#fff"/><circle cx="${xb-h}" cy="${y+h*.32}" r="${h*.09}" fill="#222"/>`;
+ return s};
+
+/* hero */
+{
+ let s=`<rect width="900" height="260" fill="#0f7a78" opacity=".12"/><path d="M0 220 Q220 205 450 220 T900 214 V260 H0Z" fill="#8a7a5a" opacity=".55"/>`;
+ [[80,226,26],[150,232,16],[700,228,30],[780,234,18],[620,236,12]].forEach(([x,y,r])=>s+=`<ellipse cx="${x}" cy="${y}" rx="${r*1.4}" ry="${r}" fill="#6e6a5e"/>`);
+ for(let i=0;i<7;i++)s+=`<path d="M${30+i*14} 230 q${i%2?18:-18} -70 ${i%2?6:-6} -150" stroke="#2f8a5a" stroke-width="5" fill="none" opacity=".7"/>`;
+ s+=worm(250,640,150,34,1,1,'#b9824a')+worm(520,700,70,14,1,1,'#8a5a32','opacity=".7"');
+ s+=LB(445,212,'البلاناريا: دودة مفلطحة حرة',16);
+ $('#heroSvg').innerHTML=s;
+}
+
+/* vocab */
+const VOC=[['البلعوم','pharynx','عضو عضلي في البلاناريا يمتد خارج فمها لتناول الغذاء.'],
+ ['الخلية اللهبية','flame cell','وحدة أساسية في الجهاز الإخراجي، تحيط بها أهداب تتحرك كاللهب لتوجيه الماء والفضلات إلى أنابيب إخراجية.'],
+ ['العقدة العصبية','ganglia','انتفاخ في مقدمة الحبلين العصبيين يرسل الإشارات العصبية من الجسم وإليه.'],
+ ['التجديد','regeneration','نمو أجزاء الجسم التي فُقدت نتيجة تلف أو افتراس، وهو تكاثر لاجنسي في الديدان الحرة.'],
+ ['الرأس','scolex','جزء منتفخ في مقدمة الدودة الشريطية يحوي ممصات وخطاطيف لتثبيتها في جدار أمعاء العائل.'],
+ ['القطعة','proglottid','جزء من جسم الدودة الشريطية يحوي أعصابًا وخلايا لهبية وأعضاء ذكرية وأنثوية.'],
+ ['عديمة التجويف الجسمي (مراجعة)','acoelomate','حيوانات ليس لها تجويف جسمي.',1]];
+$('#flips').innerHTML=VOC.map(v=>`<button class="flip${v[3]?' rev':''}" aria-pressed="false"><span class="in"><span class="f"><strong>${v[0]}</strong><i>${v[1]}</i><span class="mut" style="font-size:13px">اضغطي للقلب</span></span><span class="b">${v[2]}</span></span></button>`).join('');
+$$('.flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+
+/* symmetry */
+{
+ const S={worm:['الدودة المفلطحة',`${worm(50,320,110,40,1,1)}<path d="M30 110 H340" stroke="#ffd23a" stroke-width="3" stroke-dasharray="8 6"/>`,'<b>تناظر جانبي:</b> خط واحد فقط يقسم الجسم طوليًّا إلى نصفين متماثلين (أيمن وأيسر)، وللجسم رأس في المقدمة يتقدّم في الحركة.'],
+  jelly:['قنديل البحر (لاسعات)',`<circle cx="180" cy="110" r="80" fill="#c9b6ec" opacity=".9" stroke="#8a74c6" stroke-width="3"/>${[...Array(8)].map((_,i)=>`<circle cx="${180+Math.cos(i*Math.PI/4)*50}" cy="${110+Math.sin(i*Math.PI/4)*50}" r="7" fill="#8a74c6"/>`).join('')}${[0,45,90,135].map(a=>`<path d="M${180+Math.cos(a*Math.PI/180)*100} ${110+Math.sin(a*Math.PI/180)*100} L${180-Math.cos(a*Math.PI/180)*100} ${110-Math.sin(a*Math.PI/180)*100}" stroke="#ffd23a" stroke-width="3" stroke-dasharray="8 6"/>`).join('')}`,'<b>تناظر شعاعي:</b> أي خط يمر بالمركز يقسم الجسم إلى نصفين متماثلين، ولا يوجد رأس أو جهة أمامية.']};
+ $('#symChips').innerHTML=Object.entries(S).map(([k,v])=>`<button class="chip" data-k="${k}">${v[0]}</button>`).join('');
+ const show=k=>{$$('#symChips .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.k===k));$('#symSvg').innerHTML=S[k][1];$('#symTxt').innerHTML=S[k][2]};
+ $$('#symChips .chip').forEach(c=>c.onclick=()=>show(c.dataset.k));show('worm');
+}
+
+/* body systems */
+{
+ const Y=130,H=62;
+ const P={
+  dig:{name:'الجهاز الهضمي',parts:{
+   mouth:['الفم','فتحة في منتصف الجسم من الجهة البطنية. لا توجد فتحة إخراج، لذا تتخلص الدودة من فضلاتها عن طريق الفم.'],
+   pharynx:['البلعوم','عضو عضلي يمتد خارج الفم ليلتقط الفريسة. يفرز إنزيمات تهضم الفريسة، ثم يمر الطعام إلى القناة الهضمية.'],
+   gut:['التجويف الهضمي','قناة متفرّعة تصل إلى أجزاء الجسم كلها، يكتمل فيها الهضم.']}},
+  exc:{name:'الجهاز الإخراجي',parts:{
+   tube:['الأنابيب الإخراجية','شبكة من القنوات الدقيقة المنتشرة عبر الجسم، تنقل الماء والفضلات إلى ثقوب إخراجية على جانبي الجسم.'],
+   flame:['الخلية اللهبية','تحيط بها أهداب تتحرك كاللهب المنبعث من شمعة، فتوجّه الماء والفضلات إلى الأنابيب الإخراجية. بذلك تحافظ الدودة على الاتزان الداخلي.']}},
+  nerv:{name:'الجهاز العصبي',parts:{
+   gang:['العقد العصبية','انتفاخ في مقدمة الحبلين العصبيين يرسل إشارات عصبية من الجسم وإليه.'],
+   cord:['الحبال العصبية','حبلان عصبيان طوليان متصلان بأنسجة عصبية مستعرضة، تشبه درجات السلم.'],
+   eye:['البقعة العينية','مجموعة خلايا حساسة للضوء في الرأس، تساعد الدودة على تحديد شدة الإضاءة.']}}};
+ let sys='dig',sel=null,out=false;
+ const draw=()=>{
+  let s=worm(40,590,Y,H,1,1,'#d9b48a');
+  if(sys==='dig'){
+   const g=(d)=>`<path d="${d}" stroke="#7a3d1a" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+   let gut=g(`M330 ${Y} H500`)+g(`M320 ${Y-16} H90`)+g(`M320 ${Y+16} H90`);
+   for(let x=110;x<480;x+=36){if(x<320){gut+=g(`M${x} ${Y-16} l-10 -30`)+g(`M${x} ${Y+16} l-10 30`)}else gut+=g(`M${x} ${Y} l14 -34 M${x} ${Y} l14 34`)}
+   s+=`<g class="hot" data-p="gut">${gut}</g>`;
+   const px=out?`M330 ${Y} L330 ${Y+110}`:`M300 ${Y} H360`;
+   s+=`<g class="hot" data-p="pharynx"><path d="${px}" stroke="#e8c070" stroke-width="16" stroke-linecap="round" fill="none"/></g>`;
+   s+=`<g class="hot" data-p="mouth"><circle cx="330" cy="${Y}" r="9" fill="#3a1d0a" stroke="#3a1d0a"/></g>`;
+   if(out)s+=`<circle cx="330" cy="${Y+118}" r="9" fill="#5a8a3a"/>`+LB(400,Y+120,'طعام',13);
+  }
+  if(sys==='exc'){
+   let t='';[Y-38,Y+38].forEach(y=>{t+=`<path d="M70 ${y} H530" stroke="#2a7fd0" stroke-width="4" fill="none"/>`;for(let x=90;x<520;x+=55)t+=`<path d="M${x} ${y} l18 ${y<Y?-14:14}" stroke="#2a7fd0" stroke-width="3"/>`});
+   for(let x=150;x<520;x+=120){t+=`<path d="M${x} ${Y-38} V${Y-H+2} M${x} ${Y+38} V${Y+H-2}" stroke="#2a7fd0" stroke-width="3"/>`}
+   s+=`<g class="hot" data-p="tube">${t}</g>`;
+   let f='';[Y-38,Y+38].forEach(y=>{for(let x=90;x<520;x+=55)f+=`<g transform="translate(${x+18} ${y+(y<Y?-14:14)})"><circle r="6" fill="#ffb347" stroke="#c0621a"/><path class="flame" d="M-2 0 q4 -5 0 -10 q5 4 2 10Z" fill="#ff6a2a"/></g>`});
+   s+=`<g class="hot" data-p="flame">${f}</g>`;
+  }
+  if(sys==='nerv'){
+   let c='';[Y-22,Y+22].forEach(y=>c+=`<path d="M80 ${y} H520" stroke="#2f9a4a" stroke-width="5"/>`);for(let x=100;x<520;x+=30)c+=`<path d="M${x} ${Y-22} V${Y+22}" stroke="#2f9a4a" stroke-width="3"/>`;
+   s+=`<g class="hot" data-p="cord">${c}</g>`;
+   s+=`<g class="hot" data-p="gang"><ellipse cx="530" cy="${Y-18}" rx="16" ry="12" fill="#1f7a3a" stroke="#1f7a3a"/><ellipse cx="530" cy="${Y+18}" rx="16" ry="12" fill="#1f7a3a" stroke="#1f7a3a"/></g>`;
+   s+=`<g class="hot" data-p="eye"><circle cx="528" cy="${Y-20}" r="22" fill="#fff" fill-opacity=".02" stroke="#ffffff00" stroke-width="2"/><circle cx="528" cy="${Y+20}" r="22" fill="#fff" fill-opacity=".02" stroke="#ffffff00" stroke-width="2"/></g>`;
+  }
+  s+=LB(570,30,'الرأس',13)+LB(70,30,'الذيل',13);
+  $('#wormSvg').innerHTML=s;
+  $$('#wormSvg .hot').forEach(g=>{g.classList.toggle('on',g.dataset.p===sel);g.onclick=()=>pick(g.dataset.p)});
+ };
+ const pick=p=>{sel=sel===p?null:p;$$('#partChips .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.p===sel));draw();const v=P[sys].parts[sel];$('#partInfo').innerHTML=v?`<b>${v[0]}:</b> ${v[1]}`:'اختاري جزءًا.'};
+ const setSys=k=>{sys=k;sel=null;out=false;$$('#sysChips .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.k===k));
+  $('#partChips').innerHTML=Object.entries(P[k].parts).map(([p,v])=>`<button class="chip" data-p="${p}" aria-pressed="false">${v[0]}</button>`).join('');
+  $$('#partChips .chip').forEach(c=>c.onclick=()=>pick(c.dataset.p));
+  $('#sysAct').innerHTML=k==='dig'?'<button class="btn" id="pharBtn">أخرجي البلعوم</button>':'';
+  if(k==='dig')$('#pharBtn').onclick=()=>{out=!out;$('#pharBtn').textContent=out?'أعيدي البلعوم':'أخرجي البلعوم';sel='pharynx';pick('pharynx');if(sel!=='pharynx')pick('pharynx')};
+  $('#partInfo').textContent='اختاري جزءًا.';draw()};
+ $('#sysChips').innerHTML=Object.entries(P).map(([k,v])=>`<button class="chip" data-k="${k}">${v.name}</button>`).join('');
+ $$('#sysChips .chip').forEach(c=>c.onclick=()=>setSys(c.dataset.k));setSys('dig');
+}
+
+/* feeding compare */
+{
+ const F=[['حرة المعيشة','تتغذى على المخلوقات الميتة أو البطيئة الحركة. تمد <b>البلعوم</b> خارج الفم، فيفرز إنزيمات تهضم الفريسة، ثم يكتمل الهضم في <b>القناة الهضمية</b>، وتخرج الفضلات من الفم.'],['طفيلية','تراكيب أكثر تعقيدًا للتغذّي: <b>ممصات وخطاطيف</b> للالتصاق بالعائل. بعضها <b>بلا جهاز هضمي</b> لأنها تأخذ الغذاء مباشرة من دم العائل وأنسجته، وإن وُجد فهو بدائي جدًّا.']];
+ $('#feedChips').innerHTML=F.map((f,i)=>`<button class="chip" data-i="${i}">${f[0]}</button>`).join('');
+ const show=i=>{$$('#feedChips .chip').forEach(c=>c.setAttribute('aria-pressed',+c.dataset.i===i));$('#feedInfo').innerHTML=F[i][1]};
+ $$('#feedChips .chip').forEach(c=>c.onclick=()=>show(+c.dataset.i));show(0);
+}
+
+/* regeneration */
+{
+ let st=0,c=300;const H=26;
+ const draw=()=>{c=+$('#cutR').value;let s='';const pale='#f0d6b2';
+  if(st===0){s+=worm(40,580,120,H,1,1)+`<path d="M${c} 70 V170" stroke="#d63a3a" stroke-width="3" stroke-dasharray="7 5"/>`+LB(c,60,'مكان القطع',13)}
+  if(st===1){s+=worm(c+20,600,60,H,1,0)+worm(20,c-20,180,H,0,1)+LB((c+600)/2,110,'جزء فيه الرأس',13)+LB((20+c)/2,230,'جزء فيه الذيل',13)}
+  if(st===2){s+=worm(40,c,60,H,0,1,pale)+worm(c,580,60,H,1,0)+worm(c,580,180,H,1,0,pale)+worm(40,c,180,H,0,1);s+=LB(310,110,'نما له ذيل',13)+LB(310,232,'نما له رأس',13)}
+  $('#regSvg').innerHTML=s;
+  $('#regTxt').innerHTML=['حرّكي الخط الأحمر ثم اضغطي «اقطعي».','قُطعت الدودة نصفين. ماذا تتوقعين أن يحدث لكل جزء؟','<b>تجديد!</b> الجزء الذي فيه الرأس نما له ذيل، والجزء الذي فيه الذيل نما له رأس، فتكوّن مخلوقان حيّان جديدان من البلاناريا.'][st];
+  $('#cutBtn').disabled=st!==0;$('#waitBtn').disabled=st!==1;$('#cutR').disabled=st!==0};
+ $('#cutR').oninput=draw;$('#cutBtn').onclick=()=>{st=1;draw()};$('#waitBtn').onclick=()=>{st=2;draw()};$('#resetBtn').onclick=()=>{st=0;draw()};draw();
+}
+
+/* sorter */
+function sorter(box,score,OPT,ST,msg){
+ let r=0,d=0;
+ $(box).innerHTML=ST.map((s,i)=>`<div class="card sort" data-i="${i}"><span>${s[0]}</span><div class="opts">${OPT.map((o,j)=>`<button class="chip" data-j="${j}">${o}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
+ $$(box+' .sort').forEach(row=>{const a=ST[row.dataset.i][1];row.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(row.dataset.done)return;row.dataset.done=1;d++;const ok=+b.dataset.j===a;if(ok)r++;
+  b.classList.add(ok?'right':'wrong');if(!ok)row.querySelector(`[data-j="${a}"]`).classList.add('right');row.classList.add(ok?'ok':'bad');const fb=row.querySelector('.fb');fb.hidden=false;fb.textContent=(ok?'صحيح. ':`الإجابة: ${OPT[a]}. `)+(ST[row.dataset.i][2]||'');
+  if(d===ST.length)$(score).textContent=`${msg} ${AR(r)} من ${AR(ST.length)}.`;})});
+}
+sorter('#clsSort','#clsScore',['التربلاريا','المثقبة','الشريطية'],[
+ ['البلاناريا',0,''],['الدودة الكبدية',1,''],['دودة البلهارسيا (الشستوسوما)',1,''],['جسم من قطع يحوي كل منها أعضاء ذكرية وأنثوية',2,''],['لها بقع عينية ومستقبلات كيميائية وتعيش حرة',0,''],['رأس منتفخ بممصات وخطاطيف يثبتها في أمعاء العائل',2,''],['تحتاج إلى الإنسان والقوقع لتكمل دورة حياتها',1,'']],'صنّفتِ صحيحًا');
+
+/* schistosoma cycle */
+{
+ const S=[['A. اختراق الجلد','تخترق اليرقات جلد الإنسان العاري القدمين، وتنتقل مع الدم إلى أن تصل إلى الأمعاء حيث يستمر نموها.','human'],
+  ['B. في أوردة الإنسان','تستقر الدودة البالغة في أوردة الجهاز الهضمي للإنسان.','human'],
+  ['C. خروج الأجنة','تخرج أجنّة الدودة مع فضلات الإنسان المصاب، لتفقس عندما تصل إلى الماء العذب.','water'],
+  ['D. اليرقة المهدبة','تسبح اليرقة المهدبة في الماء لتجد القوقع العائل.','water'],
+  ['E. داخل القوقع','تنمو الدودة وتتكاثر داخل القوقع، ثم تنتقل إلى الماء يرقةً مذنّبة (السيركاريا).','snail']];
+ const col={human:'#b0303a',water:'#0f7a78',snail:'#a8541c'};
+ const icon=i=>[
+  `<path d="M-16 10 q-4 -18 6 -24 l10 -4 q8 0 8 8 l-2 20Z" fill="#f0c8a0"/>${[0,1,2,3,4].map(k=>`<circle cx="${-14+k*5}" cy="12" r="2.6" fill="#f0c8a0"/>`).join('')}`,
+  `<path d="M-18 -6 q10 -14 20 0 t16 6" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-22 6 H22" stroke="#ffb0b0" stroke-width="8" opacity=".6"/>`,
+  `<ellipse rx="10" ry="7" fill="#e8f4ff" stroke="#2a7fd0" stroke-width="2"/><path d="M10 0 l6 -3" stroke="#2a7fd0" stroke-width="2"/>`,
+  `<ellipse rx="13" ry="7" fill="#9be0d6"/>${[...Array(10)].map((_,k)=>{const a=k/10*Math.PI*2;return `<path d="M${(Math.cos(a)*13).toFixed(1)} ${(Math.sin(a)*7).toFixed(1)} l${(Math.cos(a)*5).toFixed(1)} ${(Math.sin(a)*5).toFixed(1)}" stroke="#fff" stroke-width="1.5"/>`}).join('')}`,
+  `<circle r="13" fill="#d8a050" stroke="#7a4310" stroke-width="2"/><path d="M0 0 m0 -7 a7 7 0 1 1 -7 7" stroke="#7a4310" stroke-width="2" fill="none"/><path d="M-12 10 h-12" stroke="#d8a050" stroke-width="5" stroke-linecap="round"/>`][i];
+ let st=0;
+ const draw=()=>{let s=`<circle cx="200" cy="200" r="140" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-dasharray="8 8"/>`;
+  S.forEach((x,i)=>{const a=(-90+i*72)*Math.PI/180,cx=200+Math.cos(a)*140,cy=200+Math.sin(a)*140,on=i===st,c=col[x[2]];
+   s+=`<g class="cs" data-i="${i}" style="cursor:pointer" tabindex="0" role="button" aria-label="${x[0]}"><circle cx="${cx}" cy="${cy}" r="${on?42:34}" fill="${on?c:'#ffffffd9'}" stroke="${c}" stroke-width="4"/><g transform="translate(${cx} ${cy})">${icon(i)}</g><text x="${cx}" y="${cy+(on?60:52)}" text-anchor="middle" font-family="Readex Pro" font-size="16" fill="#123a37">${'ABCDE'[i]}</text></g>`});
+  const lab={human:'في الإنسان',water:'في الماء العذب',snail:'في القوقع العائل'}[S[st][2]];
+  s+=`<text x="200" y="192" text-anchor="middle" font-family="Readex Pro" font-size="22" fill="#123a37">${AR(st+1)} / ${AR(S.length)}</text><text x="200" y="220" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="16" font-weight="600" fill="${col[S[st][2]]}">${lab}</text>`;
+  $('#cycSvg').innerHTML=s;$('#cycT').textContent=S[st][0];$('#cycP').textContent=S[st][1];
+  $$('#cycSvg .cs').forEach(g=>{const go=()=>{st=+g.dataset.i;draw()};g.onclick=go;g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}})};
+ $('#cycPrev').onclick=()=>{st=(st+S.length-1)%S.length;draw()};$('#cycNext').onclick=()=>{st=(st+1)%S.length;draw()};draw();
+}
+
+/* tapeworm */
+{
+ const T={scolex:['الرأس scolex','جزء منتفخ في المقدمة يحتوي على ممصات وخطاطيف لتثبيت الدودة في جدار أمعاء العائل (إنسان أو بقرة).'],
+  neck:['العنق','تتكوّن بعده القطع الجديدة باستمرار، فتدفع القطع الأقدم إلى الخلف.'],
+  young:['قطع جديدة غير ناضجة','أقرب القطع إلى العنق وأصغرها.'],
+  mature:['قطع ناضجة','تحوي كل قطعة أعصابًا وخلايا لهبية وأعضاء ذكرية وأعضاء أنثوية.'],
+  gravid:['قطع ممتلئة بالبيوض','عندما تُخصّب البيوض داخل القطع الناضجة تنفصل عن جسم الدودة، فتخرج الأجنة مع براز العائل.']};
+ let sel=null;
+ const draw=()=>{let s='';const y=85;
+  const seg=(x,w,h,fill,k)=>`<rect x="${x}" y="${y-h/2}" width="${w-3}" height="${h}" rx="4" fill="${fill}" stroke="#8a5a4a" stroke-width="1.5"/>`;
+  let g={young:'',mature:'',gravid:''};let x=560;
+  for(let i=0;i<9;i++){const w=10+i*1.2;x-=w;g.young+=seg(x,w,14+i,'#f6ead8')}
+  for(let i=0;i<6;i++){const w=26+i*2;x-=w;g.mature+=seg(x,w,30+i*2,'#ecd2b2')+`<circle cx="${x+w/2}" cy="${y}" r="4" fill="#c06070"/>`}
+  for(let i=0;i<5;i++){const w=40;x-=w;g.gravid+=seg(x,w,46,'#e0b890')+[...Array(8)].map((_,k)=>`<circle cx="${x+8+(k%4)*8}" cy="${y-10+Math.floor(k/4)*18}" r="3" fill="#7a3d1a"/>`).join('')}
+  s+=`<g class="hot" data-p="gravid">${g.gravid}</g><g class="hot" data-p="mature">${g.mature}</g><g class="hot" data-p="young">${g.young}</g>`;
+  s+=`<g class="hot" data-p="neck"><rect x="560" y="${y-6}" width="50" height="12" rx="5" fill="#f6ead8" stroke="#8a5a4a" stroke-width="1.5"/></g>`;
+  s+=`<g class="hot" data-p="scolex"><circle cx="636" cy="${y}" r="28" fill="#f0dcc4" stroke="#8a5a4a" stroke-width="2"/>${[[-12,-10],[12,-10],[-12,12],[12,12]].map(([a,b])=>`<circle cx="${636+a}" cy="${y+b}" r="7" fill="#c9a888" stroke="#8a5a4a"/>`).join('')}${[...Array(10)].map((_,k)=>{const a=(-60+k*12)*Math.PI/180;return `<path d="M${636+Math.cos(a)*28} ${y+Math.sin(a)*28} l${Math.cos(a)*8} ${Math.sin(a)*8}" stroke="#5a3a2a" stroke-width="2"/>`}).join('')}</g>`;
+  s+=LB(636,150,'الرأس',13)+LB(585,150,'العنق',13)+LB(500,150,'غير ناضجة',13)+LB(380,150,'ناضجة',13)+LB(150,150,'ممتلئة بالبيوض',13);
+  $('#tapeSvg').innerHTML=s;
+  $$('#tapeSvg .hot').forEach(h=>{h.classList.toggle('on',h.dataset.p===sel);h.onclick=()=>{sel=h.dataset.p;draw();$('#tapeInfo').innerHTML=`<b>${T[sel][0]}:</b> ${T[sel][1]}`}})};
+ draw();
+}
+
+/* quiz */
+{
+ const Q=[
+  ['ما نوع التناظر في الديدان المفلطحة؟',['جانبي','شعاعي','عديمة التناظر'],0,'وهي أول الحيوانات ذات التناظر الجانبي في مخطط الشكل 1-7.'],
+  ['بماذا تختلف الديدان المفلطحة عن الإسفنجيات واللاسعات؟',['لها رأس محدد وأعضاء داخل جسمها','لها تجويف جسمي حقيقي','ليس لها أنسجة'],0,'وهي عديمة التجويف الجسمي.'],
+  ['كيف تتناول البلاناريا غذاءها؟',['بالبلعوم الذي يمتد خارج فمها','بالممصات والخطاطيف','بترشيح الماء عبر الثقوب'],0,'الممصات والخطاطيف للطفيلية.'],
+  ['كيف تتخلص البلاناريا من فضلات الهضم؟',['عن طريق الفم','عن طريق فتحة الإخراج','عن طريق الخلايا اللهبية'],0,'ليس لها فتحة إخراج.'],
+  ['كيف ينتقل الأكسجين إلى خلايا الديدان المفلطحة؟',['بالانتشار عبر جسمها الرقيق','بالأوعية الدموية','بالخياشيم'],0,'ليس لها أعضاء متخصصة لنقل الغازات.'],
+  ['ما وظيفة الخلايا اللهبية؟',['توجيه الماء والفضلات إلى الأنابيب الإخراجية','إرسال الإشارات العصبية','الإحساس بالضوء'],0,'فتحافظ على الاتزان الداخلي.'],
+  ['ماذا يحدث إذا قُطعت البلاناريا نصفين؟',['ينمو لكل جزء ما فقده فتتكوّن دودتان','يموت الجزءان','يعيش الجزء الذي فيه الرأس فقط'],0,'هذا هو التجديد، وهو تكاثر لاجنسي.'],
+  ['ما العائلان اللذان تحتاج إليهما دودة البلهارسيا؟',['الإنسان والقوقع','الإنسان والبقر','البقر والقوقع'],0,'أما الدودة الشريطية فتنتقل من البقر إلى الإنسان.'],
+  ['كيف يصاب الإنسان بالدودة الشريطية؟',['بأكل لحوم البقر غير المطبوخة جيدًا','بالسباحة في ماء ملوث','بلمس القواقع'],0,'السباحة في الماء الملوث طريق الإصابة بالبلهارسيا.']];
+ const order=Q.map(q=>{const o=q[1].map((t,i)=>[t,i]);for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}return o});
+ let first=0,done=0;
+ $('#quizBox').innerHTML=Q.map((q,i)=>`<div class="card q" data-i="${i}"><p>${AR(i+1)}. ${q[0]}</p><div class="chips">${order[i].map(o=>`<button class="chip" data-j="${o[1]}">${o[0]}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
+ $$('#quizBox .q').forEach(card=>{const q=Q[card.dataset.i];let tries=0,solved=false;
+  card.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(solved||b.classList.contains('wrong'))return;tries++;const ok=+b.dataset.j===q[2];const fb=card.querySelector('.fb');fb.hidden=false;
+   if(ok){solved=true;b.classList.add('right');card.classList.remove('bad');card.classList.add('ok');if(tries===1)first++;done++;fb.innerHTML=`<b>${tries===1?'أحسنتِ.':'صحيح الآن.'}</b> ${q[3]}`;
+    if(done===Q.length){const pct=Math.round(first/Q.length*100);$('#quizEnd').hidden=false;$('#quizScore').textContent=`${AR(first)} / ${AR(Q.length)}`;$('#quizMsg').textContent=`أصبتِ من المحاولة الأولى في ${AR(first)} أسئلة (${AR(pct)}٪). ${pct>=80?'عمل رائع!':'راجعي الأقسام التي أخطأتِ فيها.'}`;
+     if(!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:pct,tasks:Q.length},'*')}catch(e){}}}}
+   else{b.classList.add('wrong');card.classList.add('bad');fb.innerHTML='<b>حاولي مرة أخرى.</b>'}})});
+}
+
+/* book questions */
+{
+ const B=[['١. قوّمي فائدة الجسم الرقيق في الديدان المفلطحة.','يسمح بانتقال الأكسجين إلى الخلايا وخروج ثاني أكسيد الكربون والفضلات بالانتشار مباشرة، فلا تحتاج إلى أعضاء للتنفس والدوران.'],
+  ['٢. قارني بين تكيف الديدان الحرة والطفيلية.','الحرة: بقع عينية ومستقبلات كيميائية، وبلعوم وقناة هضمية، وانزلاق بالأهداب والمخاط. الطفيلية: ممصات وخطاطيف للالتصاق، وجهاز هضمي بدائي أو غائب، وتكاثر كبير ودورة حياة قد تحتاج إلى عائلين.'],
+  ['٣. قارني من حيث الهضم والتنفس والتكاثر والحركة.','الهضم: الحرة بالبلعوم والقناة الهضمية، والطفيلية تمتص غذاء العائل. التنفس: كلتاهما بالانتشار. التكاثر: كلتاهما جنسيًّا (غالبًا خنثى)، والحرة لاجنسيًّا بالتجديد. الحركة: الحرة تنزلق، والطفيلية تثبت نفسها في العائل.'],
+  ['٤. حلّلي أهمية الخلايا اللهبية.','توجّه الماء الزائد والفضلات إلى الأنابيب الإخراجية ثم خارج الجسم، فتحافظ على الاتزان الداخلي.'],
+  ['٥. صمّمي تجربة تحدّد البيئة المناسبة للبلاناريا.','ضعي البلاناريا في حوض نصفه مظلل ونصفه مضاء (أو ماء بدرجتي حرارة)، وسجّلي بعد مدة عدد الديدان في كل جزء، مع تكرار التجربة وثبات بقية العوامل. المتوقع: تتجمع في الجزء المظلل البارد.'],
+  ['٦. كيف تكيفت الطفيلية للعيش في مواطنها؟','الممصات والخطاطيف تمنع انجرافها، وامتصاص الغذاء مباشرة يغنيها عن جهاز هضمي معقد، وإنتاج أعداد كبيرة من البيوض ويرقات متكيفة لكل عائل يضمن استمرار دورة حياتها.'],
+  ['٧. ارسمي التناظر الجانبي في البلاناريا ووضّحي فائدته.','ارسمي خطًّا طوليًّا من الرأس إلى الذيل يقسمها نصفين متماثلين. فائدته: وجود رأس تتجمع فيه أعضاء الحس والعقد العصبية يتقدّم في الحركة، فتستكشف بيئتها وتجد الغذاء وتهرب من الأعداء بكفاءة.']];
+ $('#bookQ').innerHTML=B.map(b=>`<div class="card"><b>${b[0]}</b><details class="reveal"><summary>الإجابة</summary><p style="margin:0">${b[1]}</p></details></div>`).join('');
+}
+}
+</script>
+</body>
+</html>
