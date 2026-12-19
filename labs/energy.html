@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كيف تحصل المخلوقات الحية على الطاقة؟</title>
+<meta name="claude:search" content="درس أحياء تفاعلي مختصر باللغة العربية عن حصول المخلوقات الحية على الطاقة: قانونا الديناميكا الحرارية، والمخلوقات ذاتية التغذي وغير ذاتية التغذي، وعملية الأيض بمساري الهدم والبناء، والبناء الضوئي والتنفس الخلوي، وجزيء ATP وتحوله إلى ADP. تتتبع الطالبة تحول الطاقة وفقدها في السلسلة الغذائية، وتجري تجربة كاشف BTB افتراضية، وتكسر رابطة الفوسفات في ATP، ثم تجيب عن أسئلة التقويم. صفحة بألوان الشمس الذهبية وأخضر الأوراق.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* IDEA: ضوء الشمس يتحول إلى طاقة في الخلية — ذهبي للطاقة، أخضر للأوراق، بنفسجي لجزيء ATP */
+:root{color-scheme:light dark;--bg:light-dark(#f7f5ee,#11120d);--card:light-dark(#fff,#1c1d16);--ink:light-dark(#1f2118,#eceadf);--mut:light-dark(#585a4c,#b0ae9c);--line:light-dark(#e1ddcc,#36372b);--g:light-dark(#2f7d32,#7fd282);--g2:light-dark(#1d4f20,#bdecbf);--gl:light-dark(#e5f2e2,#1a2e1b);--acc:light-dark(#c26a00,#ffb54a);--sun:#f5b400;--atp:light-dark(#6a3fb0,#c4a6ff);--heat:light-dark(#c8371f,#ff8a6e);--ok:light-dark(#1f7a3a,#6fd27a);--no:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:1.25;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(26px,4vw,34px);color:var(--g2)}h3{font-size:20px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1040px;margin:auto}.alt{background:light-dark(#efeadb,#171810)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.btn{font:600 16px "IBM Plex Sans Arabic",sans-serif;min-height:44px;padding:8px 18px;border-radius:12px;border:1.5px solid var(--g);background:var(--g);color:light-dark(#fff,#11120d);cursor:pointer}
+.btn.o{background:transparent;color:var(--g)}.btn:disabled{opacity:.45;cursor:default}
+button:focus-visible,[tabindex]:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.mut{color:var(--mut)}.tag{display:inline-block;font-size:14px;background:var(--gl);color:var(--g2);border-radius:99px;padding:2px 12px}.note{font-size:14px;color:var(--mut)}
+.fig svg{display:block;width:100%;height:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:start}
+.chips,.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.chips{margin:8px 0}
+.chip{min-height:44px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:15px "IBM Plex Sans Arabic";cursor:pointer}
+.chip[aria-pressed=true]{background:var(--g);border-color:var(--g);color:light-dark(#fff,#11120d)}
+.chip.right{background:var(--ok);border-color:var(--ok);color:light-dark(#fff,#11120d)}.chip.wrong{background:var(--no);border-color:var(--no);color:#fff}
+.info{background:var(--gl);border-radius:14px;padding:12px 14px;margin-top:10px;min-height:70px}
+.reveal{margin-top:10px}.reveal summary{cursor:pointer;color:var(--g);font-weight:600;min-height:44px;display:flex;align-items:center}
+.sky{background:linear-gradient(180deg,light-dark(#fff4d6,#2a2410),light-dark(#e8f3dc,#17241a));border-radius:16px}
+.hot{cursor:pointer}.hot.on>:not(text){stroke:#ffd23a!important;stroke-width:5!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.hero{background:linear-gradient(180deg,light-dark(#fde9b4,#2c2409),var(--bg));padding-bottom:0}
+.hero h1{font-size:clamp(32px,6vw,50px);color:var(--g2);line-height:1.1}
+.hero p{max-width:64ch;margin:0}
+nav.scroll{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
+@media(min-width:900px){nav.scroll{justify-content:center;flex-wrap:wrap}}
+
+.goals{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.goals a{display:block;text-decoration:none;color:inherit}.goals b{display:block;color:var(--acc);font-family:"Readex Pro";font-size:15px}
+
+.flips{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}
+.flip{perspective:900px;border:0;background:none;padding:0;min-height:170px;cursor:pointer;font:inherit;color:inherit;text-align:start}
+.flip .in{position:relative;display:block;height:100%;min-height:170px;transition:transform .5s;transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;padding:16px;display:flex;flex-direction:column;justify-content:center;gap:4px;border:1px solid var(--line)}
+.flip .f{background:var(--card)}.flip .f strong{font-family:"Readex Pro";font-size:19px;color:var(--g2)}.flip .f i{font-style:normal;color:var(--mut);font-size:14px;direction:ltr;text-align:end}
+.flip .b{background:var(--gl);transform:rotateY(180deg);font-size:15px;line-height:1.6}
+.flip.rev .f{background:light-dark(#fdeccf,#2e2410)}
+
+.tl{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px;scroll-snap-type:x mandatory}
+.tl .chip{flex:none;scroll-snap-align:start;font-family:"Readex Pro"}
+
+.sorts{display:grid;gap:10px}
+.sort{display:grid;gap:8px;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+@media(max-width:680px){.sort{grid-template-columns:1fr}}
+.sort .opts{display:flex;gap:6px;flex-wrap:wrap}.sort.ok{border-color:var(--ok)}.sort.bad{border-color:var(--no)}.sort .fb{grid-column:1/-1;font-size:15px;margin:0}
+.status{font-weight:600}
+
+.kinds{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.kinds b{font-family:"Readex Pro";font-size:19px;color:var(--g2);display:block}
+.kinds .k{display:inline-block;font-size:13px;border-radius:99px;padding:0 10px;color:#fff;margin-bottom:6px}
+
+.eq{font:600 17px "IBM Plex Sans Arabic";direction:rtl;background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:8px 12px;margin-top:10px}
+.eq bdi{direction:ltr;unicode-bidi:isolate}
+.lab{display:grid;gap:16px;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center}
+@media(max-width:780px){.lab{grid-template-columns:1fr}}
+.steps{margin:0;padding-inline-start:22px}.steps li{margin-bottom:4px}
+.warn{border-inline-start:4px solid var(--heat);background:light-dark(#fdebe7,#2c1713);border-radius:10px;padding:8px 12px;font-size:15px}
+
+.sum{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:0 0 18px;padding:0;list-style:none}
+.sum li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.q{margin-bottom:12px}.q p{margin:0 0 8px;font-weight:600}.q .fb{font-weight:400;font-size:15px;margin:8px 0 0}
+.q.ok{border-color:var(--ok)}.q.bad{border-color:var(--no)}
+.score{font:700 clamp(28px,5vw,40px) "Readex Pro";color:var(--g)}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap" style="display:grid;gap:8px">
+    <span class="tag">الأحياء · الدرس <bdi dir="ltr">5-1</bdi></span>
+    <h1>كيف تحصل المخلوقات الحية على الطاقة؟<br><span style="font-size:.5em;color:var(--mut)">How Organisms Obtain Energy</span></h1>
+    <p><b>الفكرة الرئيسة:</b> تستخدم جميع المخلوقات الحية الطاقة للقيام بوظائفها الحيوية. في هذا الدرس تتتبعين الطاقة من الشمس إلى الغذاء، ثم إلى جزيء ATP الذي يزوّد خلاياك بها.</p>
+    <div class="fig"><svg id="heroSvg" viewBox="0 0 900 230" role="img" aria-label="الشمس ترسل الضوء إلى ورقة نبات، ثم تنتقل الطاقة إلى جزيء ATP في الخلية"></svg></div>
+  </div>
+</header>
+<nav class="scroll" aria-label="أقسام الدرس">
+  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#energy">تحولات الطاقة</a><a href="#auto">ذاتية التغذي</a><a href="#meta">الأيض</a><a href="#lab">تجربة <bdi dir="ltr">5-1</bdi></a><a href="#atp">ATP</a><a href="#quiz">التقويم</a>
+</nav>
+
+<section class="band" id="goals"><div class="wrap">
+  <h2>الأهداف</h2>
+  <p class="mut">بعد هذا الدرس ستكونين قادرة على أن:</p>
+  <div class="goals">
+    <a class="card" href="#energy"><b>الهدف الأول</b>تلخّصي قانوني الديناميكا الحرارية.</a>
+    <a class="card" href="#auto"><b>الهدف الثاني</b>تقارني بين المخلوقات ذاتية التغذي وغير ذاتية التغذي.</a>
+    <a class="card" href="#atp"><b>الهدف الثالث</b>تصفي آلية عمل جزيء الطاقة ATP في الخلية.</a>
+  </div>
+</div></section>
+
+<section class="band alt" id="vocab"><div class="wrap">
+  <h2>المفردات</h2>
+  <p class="mut">اضغطي على كل بطاقة لتقلبيها. البطاقة البرتقالية مراجعة لمفردة سابقة.</p>
+  <div class="flips" id="flips"></div>
+</div></section>
+
+<section class="band" id="energy"><div class="wrap">
+  <h2>تحولات الطاقة Energy Transformations</h2>
+  <p><b>الربط مع الحياة:</b> يُطلق على بعض المدن أحيانًا «مدينة لا تنام» لعدم توقف الحركة فيها، والخلايا الحية تشبه ذلك؛ فالتفاعلات الكيميائية فيها مستمرة حتى وأنتِ نائمة: جزيئات كبيرة تُبنى وتتحلل، ومواد تنتقل عبر الغشاء، ومعلومات وراثية تُنقل. وكل ذلك يحتاج إلى <b>الطاقة</b>، وهي <b>القدرة على إنجاز شغل</b>. أما <b>الديناميكا الحرارية</b> فهي دراسة تدفّق الطاقة وتحوّلها في الكون.</p>
+  <div class="two">
+    <div class="card">
+      <h3>القانون الأول: حفظ الطاقة</h3>
+      <p style="margin-top:0">الطاقة تتحول من شكل إلى آخر، ولا تفنى ولا تُستحدث إلا بمشيئة الله تعالى. تتبّعي الطاقة من طعامك إلى ركلة الكرة:</p>
+      <div class="fig sky"><svg id="law1Svg" viewBox="0 0 420 180" role="img" aria-label="تحول الطاقة الكيميائية في الطعام إلى طاقة ميكانيكية عند ركل الكرة"></svg></div>
+      <p id="law1Txt" aria-live="polite" style="min-height:3.5em"></p>
+      <div class="row"><button class="btn" id="law1Next">الخطوة التالية</button><button class="btn o" id="law1Reset">من جديد</button></div>
+    </div>
+    <div class="card">
+      <h3>القانون الثاني: فقدان طاقة عند كل تحوّل</h3>
+      <p style="margin-top:0">عند تحوّل الطاقة من شكل إلى آخر يُفقد جزء منها، يتحوّل غالبًا إلى <b>حرارة</b>. لذا تتناقص الطاقة القابلة للاستخدام كلما صعدنا في السلسلة الغذائية.</p>
+      <div class="fig sky"><svg id="law2Svg" viewBox="0 0 420 220" role="img" aria-label="أعمدة الطاقة المتاحة في السلسلة الغذائية تتناقص مع كل مستوى، ويخرج جزء منها حرارة"></svg></div>
+      <div class="row" style="margin-top:8px"><button class="btn" id="law2Next">انقلي الطاقة إلى المستوى التالي</button><button class="btn o" id="law2Reset">من جديد</button></div>
+      <p id="law2Txt" aria-live="polite" style="margin-bottom:0"></p>
+      <p class="note" style="margin:4px 0 0">أطوال الأعمدة توضيحية لإظهار التناقص، وليست قياسات من الكتاب.</p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>الشكل <bdi dir="ltr">5-1</bdi>: فهم الطاقة الخلوية</h3>
+    <p class="mut" style="margin-top:0">أدت الاكتشافات العلمية إلى فهم أعمق للبناء الضوئي والتنفس الخلوي. اختاري سنة:</p>
+    <div class="tl" id="tl"></div>
+    <div class="info" id="tlInfo" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="auto"><div class="wrap">
+  <h2>ذاتية التغذي وغير ذاتية التغذي Autotrophs and Heterotrophs</h2>
+  <div class="card">
+    <p class="mut" style="margin-top:0">الشكل <bdi dir="ltr">5-2</bdi>: اضغطي على كل مخلوق في السلسلة لتعرفي من أين يحصل على طاقته.</p>
+    <div class="fig sky"><svg id="chainSvg" viewBox="0 0 760 200" role="img" aria-label="سلسلة: الشمس ثم النبات ذاتي التغذي ثم حشرة غير ذاتية التغذي ثم الدعسوقة غير ذاتية التغذي"></svg></div>
+    <div class="info" id="chainInfo" aria-live="polite">اختاري مخلوقًا.</div>
+  </div>
+  <div class="kinds" style="margin-top:16px">
+    <div class="card"><span class="k" style="background:var(--g)">ذاتي التغذي</span><b>ضوئيًّا</b>مثل النباتات: تحوّل الطاقة الضوئية من الشمس إلى طاقة كيميائية.</div>
+    <div class="card"><span class="k" style="background:var(--acc)">ذاتي التغذي</span><b>كيميائيًّا</b>تستخدم مواد غير عضوية، مثل كبريتيد الهيدروجين، مصدرًا للطاقة.</div>
+    <div class="card"><span class="k" style="background:var(--heat)">غير ذاتي التغذي</span><b>يتغذى على غيره</b>مثل حشرة المن والدعسوقة: تبتلع الطعام وتهضمه لتحصل على الطاقة.</div>
+  </div>
+  <details class="reveal card"><summary>اربطي بين قانوني الديناميكا الحرارية والمخلوقات في الشكل <bdi dir="ltr">5-2</bdi>.</summary>
+    <p style="margin:0">القانون الأول: تتحول طاقة الشمس الضوئية إلى طاقة كيميائية في النبات، ثم تنتقل في الغذاء إلى الحشرة والدعسوقة دون أن تفنى. القانون الثاني: عند كل انتقال يُفقد جزء من الطاقة حرارةً، فتحصل الدعسوقة على طاقة قابلة للاستخدام أقل مما حصلت عليه الحشرة، وأقل مما خزّنه النبات.</p>
+  </details>
+  <h3 style="margin-top:22px">نشاط: صنّفي المخلوق</h3>
+  <div class="sorts" id="autoSort"></div>
+  <p class="status" id="autoScore" aria-live="polite"></p>
+</div></section>
+
+<section class="band" id="meta"><div class="wrap">
+  <h2>عملية الأيض Metabolism</h2>
+  <p><b>عملية الأيض</b> هي جميع التفاعلات الكيميائية في الخلية، وتتكوّن من مسارات يكون ناتج كل تفاعل فيها مادة متفاعلة للتفاعل التالي. ولها نوعان:</p>
+  <div class="two">
+    <div class="card"><h3 style="color:var(--heat)">مسارات الهدم</h3><p style="margin:0">تحلّل الجزيئات الكبيرة إلى جزيئات صغيرة، <b>فتتحرر طاقة</b>.</p></div>
+    <div class="card"><h3 style="color:var(--g)">مسارات البناء</h3><p style="margin:0">تبني جزيئات كبيرة من جزيئات صغيرة <b>باستخدام الطاقة</b> الناتجة عن مسارات الهدم.</p></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>الشكل <bdi dir="ltr">5-3</bdi>: دورة البناء الضوئي والتنفس الخلوي</h3>
+    <p class="mut" style="margin-top:0">اختاري عملية لتري ما يدخل فيها وما يخرج منها:</p>
+    <div class="chips" id="cycChips"></div>
+    <div class="lab">
+      <div class="fig sky"><svg id="cycSvg" viewBox="0 0 420 330" role="img" aria-label="دورة: البناء الضوئي يحوّل ثاني أكسيد الكربون والماء إلى سكر وأكسجين، والتنفس الخلوي يحوّلهما من جديد"></svg></div>
+      <div>
+        <div class="info" id="cycInfo" aria-live="polite"></div>
+        <div class="eq" id="cycEq"></div>
+      </div>
+    </div>
+  </div>
+  <details class="reveal card"><summary>حدّدي مساري الهدم والبناء في الشكل <bdi dir="ltr">5-3</bdi>.</summary><p style="margin:0">البناء الضوئي مسار <b>بناء</b>؛ يبني السكر (جزيء كبير) من ثاني أكسيد الكربون والماء باستخدام طاقة الضوء. والتنفس الخلوي مسار <b>هدم</b>؛ يحلّل السكر بوجود الأكسجين إلى ثاني أكسيد الكربون والماء، فتتحرر الطاقة.</p></details>
+  <h3 style="margin-top:22px">نشاط: هدم أم بناء؟</h3>
+  <div class="sorts" id="metaSort"></div>
+  <p class="status" id="metaScore" aria-live="polite"></p>
+</div></section>
+
+<section class="band alt" id="lab"><div class="wrap">
+  <h2>تجربة <bdi dir="ltr">5-1</bdi>: ربط البناء الضوئي بالتنفس الخلوي</h2>
+  <p>كيف تعمل العمليتان معًا في النظام البيئي؟ نستخدم <b>محلول بروموثيمول الأزرق (BTB)</b> كاشفًا لثاني أكسيد الكربون: لونه <b style="color:#2a6fd0">أزرق</b>، ويتحوّل إلى <b style="color:#c9a000">الأصفر</b> عند ذوبان ثاني أكسيد الكربون فيه.</p>
+  <div class="card">
+    <div class="lab">
+      <div class="fig sky"><svg id="labSvg" viewBox="0 0 420 300" role="img" aria-label="أنبوبا اختبار فيهما محلول BTB ونبات مائي، أحدهما مغطى بورق الألومنيوم"></svg></div>
+      <div>
+        <ol class="steps" id="labSteps"></ol>
+        <p id="labTxt" aria-live="polite" style="min-height:3em"></p>
+        <div class="row"><button class="btn" id="labNext">نفّذي الخطوة</button><button class="btn o" id="labReset">من جديد</button></div>
+      </div>
+    </div>
+    <p class="warn" style="margin:14px 0 0"><b>تحذير:</b> لا تنفخي بقوة حتى لا تخرج الفقاقيع من المحلول أو تُصابي بالصداع، وإياكِ وشفط المحلول بالماصة.</p>
+  </div>
+  <details class="reveal card"><summary>التحليل: إجابات مقترحة</summary>
+    <p><b>١. استنتجي الهدف من تغطية الأنبوب بورق الألومنيوم.</b> منع وصول الضوء إلى النبات، فلا يحدث بناء ضوئي ويحدث التنفس الخلوي فقط؛ فيكون الأنبوب ضابطًا نقارن به الأنبوب المكشوف.</p>
+    <p style="margin:0"><b>٢. فسّري كيف توضح نتائجك اعتماد العمليتين إحداهما على الأخرى.</b> في الأنبوب المكشوف استهلك البناء الضوئي ثاني أكسيد الكربون (الناتج عن التنفس) فعاد المحلول أزرق، وفي المغطى بقي أصفر لأن التنفس وحده يُنتج ثاني أكسيد الكربون. فنواتج التنفس الخلوي (CO₂ والماء) مواد متفاعلة في البناء الضوئي، ونواتج البناء الضوئي (السكر والأكسجين) مواد متفاعلة في التنفس الخلوي.</p>
+  </details>
+</div></section>
+
+<section class="band" id="atp"><div class="wrap">
+  <h2>ATP: وحدة الطاقة الخلوية</h2>
+  <p>توجد الطاقة في أشكال عدة: ضوئية وميكانيكية وحرارية وكيميائية. وتُخزَّن الطاقة الكيميائية في الجزيئات الحيوية، ثم تتحوّل عند الحاجة، كتحوّلها إلى طاقة ميكانيكية عند انقباض العضلات. ويعدّ <b>أدينوسين ثلاثي الفوسفات ATP</b> أهم هذه الجزيئات، وهو الناقل الأكثر انتشارًا في خلايا جميع المخلوقات الحية.</p>
+  <div class="card">
+    <h3>الشكل <bdi dir="ltr">5-4</bdi>: تركيب ATP ووظيفته</h3>
+    <p class="mut" style="margin-top:0">اضغطي على أجزاء الجزيء، ثم حرّري الطاقة أو خزّنيها:</p>
+    <div class="lab">
+      <div class="fig sky"><svg id="atpSvg" viewBox="0 0 460 250" role="img" aria-label="جزيء ATP: الأدينين وسكر الرايبوز وثلاث مجموعات فوسفات"></svg></div>
+      <div>
+        <div class="info" id="atpInfo" aria-live="polite">اختاري جزءًا من الجزيء.</div>
+        <div class="row" style="margin-top:10px"><button class="btn" id="atpRel">حرّري الطاقة</button><button class="btn o" id="atpSto">خزّني الطاقة</button></div>
+        <p id="atpTxt" aria-live="polite" style="margin-bottom:0"></p>
+      </div>
+    </div>
+  </div>
+  <p class="note">قد يتحوّل ADP أحيانًا إلى أدينوسين أحادي الفوسفات (AMP) بفقد مجموعة فوسفات أخرى، لكن الطاقة المتحررة من ذلك قليلة جدًّا؛ لذا فمعظم تفاعلات الطاقة في الخلية تتضمن ATP و ADP.</p>
+</div></section>
+
+<section class="band alt" id="quiz"><div class="wrap">
+  <h2>التقويم <bdi dir="ltr">5-1</bdi></h2>
+  <h3>الخلاصة</h3>
+  <ul class="sum">
+    <li>يسيطر قانونا الديناميكا الحرارية على انتقال الطاقة وتحولها من شكل إلى آخر في المخلوقات الحية.</li>
+    <li>تصنع بعض المخلوقات غذاءها بنفسها، ويحصل بعضها الآخر على الطاقة من الغذاء الذي يتناوله.</li>
+    <li>تخزّن الخلايا الطاقة وتحررها بتفاعلات الهدم والبناء.</li>
+    <li>الطاقة المتحررة من تحلّل جزيء ATP تدعم الأنشطة الخلوية.</li>
+  </ul>
+  <p class="mut">أجيبي عن الأسئلة. تُحسب الدرجة من المحاولة الأولى في كل سؤال.</p>
+  <div id="quizBox"></div>
+  <div class="card" id="quizEnd" hidden style="text-align:center"><div class="score" id="quizScore"></div><p id="quizMsg" style="margin:0"></p></div>
+  <h3 style="margin-top:22px">أسئلة الكتاب: إجابات مقترحة</h3>
+  <div class="two" id="bookQ"></div>
+</div></section>
+
+<footer class="band" style="padding-top:0"><div class="wrap note">مصدر المحتوى: كتاب الأحياء، الدرس <bdi dir="ltr">5-1</bdi> «كيف تحصل المخلوقات الحية على الطاقة؟» (الصفحات 122–126). الرسوم تخطيطية وليست بمقياس حقيقي.</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const T=(x,y,t,fs=14,fill='#1f2118',w=600)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="${fs}" font-weight="${w}" fill="${fill}">${t}</text>`;
+const LB=(x,y,t,fs=14)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="${fs}" font-weight="600" fill="#fff" stroke="#2b2a12" stroke-width="4" paint-order="stroke">${t}</text>`;
+const sun=(cx,cy,r)=>`<g>${[...Array(12)].map((_,i)=>{const a=i*Math.PI/6;return `<path d="M${cx+Math.cos(a)*(r+6)} ${cy+Math.sin(a)*(r+6)} L${cx+Math.cos(a)*(r+18)} ${cy+Math.sin(a)*(r+18)}" stroke="#f5b400" stroke-width="5" stroke-linecap="round"/>`}).join('')}<circle cx="${cx}" cy="${cy}" r="${r}" fill="#ffc531" stroke="#e39a00" stroke-width="3"/></g>`;
+const leaf=(cx,cy,s=1,rot=0)=>`<g transform="translate(${cx} ${cy}) rotate(${rot}) scale(${s})"><path d="M-40 0 Q0 -34 40 0 Q0 34 -40 0Z" fill="#4caf50" stroke="#2e7d32" stroke-width="2.5"/><path d="M-40 0 H40" stroke="#2e7d32" stroke-width="2"/>${[-20,0,20].map(x=>`<path d="M${x} 0 l10 -12 M${x} 0 l10 12" stroke="#2e7d32" stroke-width="1.5"/>`).join('')}</g>`;
+const ladybug=(cx,cy,s=1)=>`<g transform="translate(${cx} ${cy}) scale(${s})"><circle cx="0" cy="-22" r="11" fill="#222"/><ellipse rx="24" ry="22" fill="#d62828" stroke="#222" stroke-width="2"/><path d="M0 -22 V22" stroke="#222" stroke-width="2"/>${[[-11,-8],[11,-8],[-12,8],[12,8],[0,2]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="4.5" fill="#222"/>`).join('')}</g>`;
+const aphid=(cx,cy,s=1)=>`<g transform="translate(${cx} ${cy}) scale(${s})"><ellipse rx="16" ry="10" fill="#9ccc65" stroke="#558b2f" stroke-width="2"/><circle cx="16" cy="-2" r="6" fill="#7cb342" stroke="#558b2f" stroke-width="1.5"/>${[-8,0,8].map(x=>`<path d="M${x} 8 l-4 8 M${x} -8 l-4 -8" stroke="#558b2f" stroke-width="1.5"/>`).join('')}<path d="M20 -6 l10 -10" stroke="#558b2f" stroke-width="1.5"/></g>`;
+
+/* hero */
+{
+ let s=sun(90,100,42);
+ s+=`<path d="M150 100 H330" stroke="#f5b400" stroke-width="6" stroke-dasharray="14 10"><animate attributeName="stroke-dashoffset" from="48" to="0" dur="1.4s" repeatCount="indefinite"/></path>`;
+ s+=leaf(420,100,1.9);
+ s+=`<path d="M510 100 H640" stroke="#6a3fb0" stroke-width="6" stroke-dasharray="14 10"><animate attributeName="stroke-dashoffset" from="48" to="0" dur="1.4s" repeatCount="indefinite"/></path>`;
+ s+=`<g transform="translate(700 100)"><polygon points="0,-30 26,-15 26,15 0,30 -26,15 -26,-15" fill="#5c8fd6" stroke="#2f5fa8" stroke-width="3"/>${[0,1,2].map(i=>`<polygon points="${70+i*46},-18 ${90+i*46},18 ${50+i*46},18" fill="#f6a04d" stroke="#c26a00" stroke-width="2.5"/><text x="${70+i*46}" y="12" text-anchor="middle" font-family="Readex Pro" font-size="15" fill="#5a2c00">P</text>`).join('')}</g>`;
+ s+=LB(90,190,'ضوء الشمس',16)+LB(420,190,'غذاء (طاقة كيميائية)',16)+LB(775,190,'ATP في الخلية',16);
+ $('#heroSvg').innerHTML=RM?s.replace(/<animate[^>]*\/>/g,''):s;
+}
+
+/* vocab */
+const VOC=[['الطاقة','energy','القدرة على إنجاز شغل.'],
+ ['الديناميكا الحرارية','thermodynamics','دراسة تدفّق الطاقة وتحوّلها في الكون.'],
+ ['عملية الأيض','metabolism','جميع التفاعلات الكيميائية في الخلية.'],
+ ['التنفس الخلوي','cellular respiration','مسار هدم تُحلَّل فيه المواد العضوية لتحرير الطاقة اللازمة للخلية، ويُستخدم فيه الأكسجين، وينتج عنه ثاني أكسيد الكربون والماء.'],
+ ['أدينوسين ثلاثي الفوسفات','ATP','أهم الجزيئات الحيوية التي تزوّد الخلايا بالطاقة الكيميائية.'],
+ ['ذاتي التغذي (أصل الكلمة)','Autotroph','من الكلمة اليونانية Autotrophos، وتعني «بناء المخلوق الحي غذاءه بنفسه».'],
+ ['المستوى الغذائي (مراجعة)','trophic level','كل خطوة في السلسلة الغذائية أو الشبكة الغذائية.',1]];
+$('#flips').innerHTML=VOC.map(v=>`<button class="flip${v[3]?' rev':''}" aria-pressed="false"><span class="in"><span class="f"><strong>${v[0]}</strong><i>${v[1]}</i><span class="mut" style="font-size:13px">اضغطي للقلب</span></span><span class="b">${v[2]}</span></span></button>`).join('');
+$$('.flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+
+/* law 1 */
+{
+ const S=[['طاقة كيميائية في الطعام','تُخزَّن الطاقة في الطعام على شكل <b>طاقة كيميائية</b> في روابط جزيئاته.'],
+  ['طاقة كيميائية في جسمك','عندما تأكلين يتحوّل الطعام إلى جزيئات في جسمك تخزّن <b>الطاقة الكيميائية</b> نفسها، ولم تُستحدث طاقة جديدة.'],
+  ['طاقة ميكانيكية','عندما تركضين أو تركلين الكرة تتحوّل الطاقة الكيميائية إلى <b>طاقة ميكانيكية</b> (حركة)، ويخرج جزء منها حرارة. الطاقة تغيّر شكلها ولا تفنى.']];
+ let st=0;
+ const draw=()=>{
+  const on=i=>i<=st;
+  let s='';
+  const box=(x,i,icon)=>`<g opacity="${on(i)?1:.3}"><rect x="${x-55}" y="30" width="110" height="90" rx="16" fill="#fff" stroke="${i===st?'#c26a00':'#bbb'}" stroke-width="${i===st?4:2}"/>${icon}</g>`;
+  s+=box(350,0,`<circle cx="350" cy="78" r="26" fill="#e53935"/><path d="M350 52 q4 -12 14 -14" stroke="#5d4037" stroke-width="4" fill="none"/><ellipse cx="362" cy="48" rx="9" ry="5" fill="#4caf50"/>`);
+  s+=box(210,1,`<path d="M190 55 q20 -14 40 0 v40 q-20 18 -40 0Z" fill="#ffccbc" stroke="#bf6040" stroke-width="2.5"/><circle cx="210" cy="78" r="9" fill="#f6a04d"/><path d="M204 78 h12 M210 72 v12" stroke="#fff" stroke-width="2.5"/>`);
+  const bx=st===2?95:70;
+  s+=box(70,2,`<path d="M40 100 l20 -30 l10 6" stroke="#6d4c41" stroke-width="7" stroke-linecap="round" fill="none"/><circle cx="${bx}" cy="85" r="16" fill="#fff" stroke="#222" stroke-width="2.5"/><path d="M${bx-8} 79 l8 -5 l8 5 l-3 9 h-10z" fill="#222"/>${st===2?`<path d="M${bx+20} 80 h14 M${bx+20} 90 h10" stroke="#c26a00" stroke-width="3" stroke-linecap="round"/>`:''}`);
+  [[290,265],[150,125]].forEach(([a,b],i)=>s+=`<path d="M${a} 75 L${b} 75" stroke="${st>i?'#c26a00':'#ccc'}" stroke-width="4" marker-end="url(#ah)"/>`);
+  if(st===2)s+=`<path d="M60 26 q6 -10 0 -18 M80 26 q6 -10 0 -18" stroke="#c8371f" stroke-width="3" fill="none"/>`+T(70,12,'حرارة',12,'#c8371f');
+  s=`<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#c26a00"/></marker></defs>`+s;
+  s+=T(350,150,'في الطعام',14)+T(210,150,'في جسمك',14)+T(70,150,'ركلة الكرة',14);
+  $('#law1Svg').innerHTML=s;$('#law1Txt').innerHTML=`<b>${AR(st+1)}. ${S[st][0]}:</b> ${S[st][1]}`;$('#law1Next').disabled=st===2};
+ $('#law1Next').onclick=()=>{if(st<2)st++;draw()};$('#law1Reset').onclick=()=>{st=0;draw()};draw();
+}
+
+/* law 2 */
+{
+ const L=[['النبات',100,'#4caf50'],['حشرة المن',55,'#9ccc65'],['الدعسوقة',28,'#d62828']];
+ let st=0;
+ const draw=()=>{
+  let s='';const base=170;
+  L.forEach((l,i)=>{const x=330-i*120,h=on(i)?l[1]*1.3:0;
+   s+=`<rect x="${x-32}" y="${base-130}" width="64" height="130" rx="8" fill="#fff" fill-opacity=".5" stroke="#bbb" stroke-dasharray="5 4"/>`;
+   s+=`<rect x="${x-32}" y="${base-h}" width="64" height="${h}" rx="8" fill="${l[2]}" style="transition:all .6s"/>`;
+   s+=T(x,base+22,l[0],14);
+   if(i<st)s+=`<g>${[0,1,2].map(k=>`<path d="M${x-60+k*10} ${base-40-k*6} q8 -10 0 -20 q-8 -10 0 -20" stroke="#c8371f" stroke-width="2.5" fill="none" opacity=".85"/>`).join('')}</g>`+T(x-62,base-110,'حرارة',12,'#c8371f');
+   if(i>0)s+=`<path d="M${x+88} ${base-70} L${x+40} ${base-70}" stroke="#c26a00" stroke-width="3" marker-end="url(#ah2)"/>`;
+  });
+  s=`<defs><marker id="ah2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#c26a00"/></marker></defs>`+s+T(210,212,'الطاقة القابلة للاستخدام في كل مستوى غذائي',13,'#585a4c',400);
+  $('#law2Svg').innerHTML=s;
+  $('#law2Txt').innerHTML=['يخزّن النبات الطاقة الكيميائية التي صنعها من ضوء الشمس.','أكلت حشرة المن النبات: انتقل جزء من الطاقة، وفُقد جزء آخر حرارة.','أكلت الدعسوقة حشرة المن: الطاقة المتاحة أقل مرة أخرى. السلسلة الغذائية مثال واضح على القانون الثاني.'][st];
+  $('#law2Next').disabled=st===2};
+ const on=i=>i<=st;
+ $('#law2Next').onclick=()=>{if(st<2)st++;draw()};$('#law2Reset').onclick=()=>{st=0;draw()};draw();
+}
+
+/* timeline */
+{
+ const E=[['1772م','تمكّن جوزف بريستلي من تحديد أن النباتات تأخذ ثاني أكسيد الكربون وتطلق الأكسجين.'],
+  ['1844م','كان هيوجو فون مول أول من لاحظ وجود البلاستيدات الخضراء في الخلايا النباتية.'],
+  ['1881–1882م','ظهر أن البلاستيدات الخضراء عضيات مسؤولة عن عملية البناء الضوئي.'],
+  ['1948م','اكتشف يوجين كينيدي وألبرت لينينجر أن الميتوكندريا مسؤولة عن التنفس الخلوي.'],
+  ['1980م','في أثناء دراسة الميتوكندريا في ذبابة الفاكهة والفئران، اكتُشف أن توقف الميتوكندريا عن العمل يسبب الهرم.'],
+  ['1993م','اكتُشفت مستحاثات (أحافير) تدل على أن بعض الخلايا البدائية كانت تقوم بالبناء الضوئي.'],
+  ['2002م','اقتُرح أن الاختلافات بين الميتوكندريا السليمة والسرطانية قد تساعد على الكشف المبكر عن السرطان، وربما على علاجات جديدة له.']];
+ $('#tl').innerHTML=E.map((e,i)=>`<button class="chip" data-i="${i}" aria-pressed="false">${AR(e[0])}</button>`).join('');
+ const show=i=>{$$('#tl .chip').forEach(c=>c.setAttribute('aria-pressed',+c.dataset.i===i));$('#tlInfo').innerHTML=`<b>${AR(E[i][0])}:</b> ${E[i][1]}`};
+ $$('#tl .chip').forEach(c=>c.onclick=()=>show(+c.dataset.i));show(0);
+}
+
+/* food chain figure */
+{
+ const C={sun:['الشمس','المصدر الرئيس لمعظم الطاقة في المخلوقات الحية، سخّرها الله تعالى. لا تُعدّ مخلوقًا في السلسلة، لكنها تمدّها بالطاقة.'],
+  plant:['النبات: ذاتي التغذي','يصنع غذاءه بنفسه؛ يحوّل <b>الطاقة الضوئية</b> من الشمس إلى <b>طاقة كيميائية</b> بالبناء الضوئي، فهو ذاتي التغذي ضوئيًّا.'],
+  aphid:['حشرة المن: غير ذاتية التغذي','لا تصنع غذاءها، بل تتغذى على النبات وتهضمه لتحصل على الطاقة.'],
+  bug:['الدعسوقة: غير ذاتية التغذي','تتغذى على حشرة المن. تصلها طاقة أقل لأن جزءًا منها فُقد حرارة في كل انتقال.']};
+ let sel=null;
+ const draw=()=>{let s='';
+  s+=`<g class="hot" data-p="sun">${sun(680,95,38)}</g>`;
+  s+=`<g class="hot" data-p="plant"><path d="M490 170 V70" stroke="#5d4037" stroke-width="5"/>${leaf(465,110,1,-30)}${leaf(515,85,1,30)}</g>`;
+  s+=`<g class="hot" data-p="aphid">${leaf(300,110,1.3)}${aphid(300,104,1.2)}</g>`;
+  s+=`<g class="hot" data-p="bug">${leaf(110,115,1.4)}${ladybug(110,108,1.1)}</g>`;
+  [[620,560],[420,370],[230,180]].forEach(([a,b])=>s+=`<path d="M${a} 100 L${b} 100" stroke="#c8371f" stroke-width="6" marker-end="url(#ah3)"/>`);
+  s=`<defs><marker id="ah3" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#c8371f"/></marker></defs>`+s;
+  s+=T(680,180,'الشمس',15)+T(490,190,'ذاتي التغذي',15,'#2e7d32')+T(300,190,'غير ذاتي التغذي',15,'#c8371f')+T(110,190,'غير ذاتي التغذي',15,'#c8371f');
+  $('#chainSvg').innerHTML=s;
+  $$('#chainSvg .hot').forEach(g=>{g.classList.toggle('on',g.dataset.p===sel);g.setAttribute('tabindex','0');g.setAttribute('role','button');g.setAttribute('aria-label',C[g.dataset.p][0]);
+   const go=()=>{sel=g.dataset.p;draw();$('#chainInfo').innerHTML=`<b>${C[sel][0]}:</b> ${C[sel][1]}`;};g.onclick=go;g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}})};
+ draw();
+}
+
+/* sorter */
+function sorter(box,score,OPT,ST,msg){
+ let r=0,d=0;
+ $(box).innerHTML=ST.map((s,i)=>`<div class="card sort" data-i="${i}"><span>${s[0]}</span><div class="opts">${OPT.map((o,j)=>`<button class="chip" data-j="${j}">${o}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
+ $$(box+' .sort').forEach(row=>{const a=ST[row.dataset.i][1];row.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(row.dataset.done)return;row.dataset.done=1;d++;const ok=+b.dataset.j===a;if(ok)r++;
+  b.classList.add(ok?'right':'wrong');if(!ok)row.querySelector(`[data-j="${a}"]`).classList.add('right');row.classList.add(ok?'ok':'bad');const fb=row.querySelector('.fb');fb.hidden=false;fb.textContent=(ok?'صحيح. ':`الإجابة: ${OPT[a]}. `)+(ST[row.dataset.i][2]||'');
+  if(d===ST.length)$(score).textContent=`${msg} ${AR(r)} من ${AR(ST.length)}.`;})});
+}
+sorter('#autoSort','#autoScore',['ذاتي ضوئيًّا','ذاتي كيميائيًّا','غير ذاتي'],[
+ ['شجرة النخيل',0,'تحوّل الطاقة الضوئية إلى طاقة كيميائية.'],
+ ['بكتيريا تستخدم كبريتيد الهيدروجين مصدرًا للطاقة',1,'تستخدم مادة غير عضوية بدل الضوء.'],
+ ['حشرة المن',2,'تتغذى على النبات.'],
+ ['الدعسوقة',2,'تبتلع حشرة المن وتهضمها.'],
+ ['الإنسان',2,'يحصل على الطاقة من الغذاء الذي يتناوله.'],
+ ['نبات القمح',0,'يصنع غذاءه بالبناء الضوئي.']],'صنّفتِ صحيحًا');
+sorter('#metaSort','#metaScore',['هدم','بناء'],[
+ ['تحليل جزيئات كبيرة إلى جزيئات صغيرة',0,''],
+ ['تتحرّر فيه الطاقة',0,''],
+ ['يستخدم الطاقة لبناء جزيئات كبيرة',1,''],
+ ['البناء الضوئي: تكوين السكر من CO₂ والماء',1,''],
+ ['التنفس الخلوي: تحليل السكر بوجود الأكسجين',0,''],
+ ['ارتباط ADP بمجموعة فوسفات لتكوين ATP',1,'تُخزَّن الطاقة في الرابطة الجديدة.']],'أجبتِ صحيحًا عن');
+
+/* metabolism cycle */
+{
+ const M={ps:['البناء الضوئي (مسار بناء)','تستخدم المخلوقات ذاتية التغذي <b>طاقة الضوء</b> لتكوين <b>سكر الجلوكوز والأكسجين</b> من ثاني أكسيد الكربون والماء. تتحول طاقة الشمس الضوئية إلى طاقة كيميائية مخزنة في السكر.','ثاني أكسيد الكربون + ماء + طاقة ضوئية ← سكر + أكسجين','ps'],
+  cr:['التنفس الخلوي (مسار هدم)','تحلّل الخلية المواد العضوية كالسكر <b>باستخدام الأكسجين</b> لتحرير الطاقة اللازمة لها، وينتج <b>ثاني أكسيد الكربون والماء</b>. يحدث في المخلوقات غير ذاتية التغذي وذاتية التغذي أيضًا.','سكر + أكسجين ← ثاني أكسيد الكربون + ماء + طاقة','cr']};
+ let k='ps',t=0,raf;
+ $('#cycChips').innerHTML=Object.entries(M).map(([key,v])=>`<button class="chip" data-k="${key}">${v[0]}</button>`).join('');
+ const P={top:[210,110],right:[350,200],bottom:[210,280],left:[70,200]};
+ const arcR=`M240 120 Q340 130 345 180`,arcR2=`M335 220 Q320 270 250 280`,arcL=`M170 280 Q90 270 78 220`,arcL2=`M80 180 Q90 130 180 120`;
+ const draw=()=>{
+  const ps=k==='ps';
+  let s=`<defs><marker id="ah4" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#8e2a3a"/></marker></defs>`;
+  s+=sun(210,40,22);
+  s+=`<path d="M210 70 V88" stroke="#f5b400" stroke-width="4" stroke-dasharray="4 4"/>`;
+  [arcR,arcR2,arcL,arcL2].forEach((d,i)=>{const act=ps?i<2:i>=2;s+=`<path d="${d}" fill="none" stroke="${act?'#8e2a3a':'#c9b8b8'}" stroke-width="${act?8:5}" marker-end="url(#ah4)" id="arc${i}"/>`});
+  s+=`<rect x="140" y="90" width="140" height="44" rx="14" fill="${ps?'#2e7d32':'#fff'}" stroke="#2e7d32" stroke-width="2.5"/>`+T(210,117,'البناء الضوئي',15,ps?'#fff':'#2e7d32');
+  s+=`<rect x="140" y="262" width="140" height="44" rx="14" fill="${!ps?'#c26a00':'#fff'}" stroke="#c26a00" stroke-width="2.5"/>`+T(210,289,'التنفس الخلوي',15,!ps?'#fff':'#c26a00');
+  s+=`<rect x="300" y="180" width="110" height="40" rx="12" fill="#fff" stroke="#999"/>`+T(355,205,'سكر + O₂',15);
+  s+=`<rect x="8" y="180" width="120" height="40" rx="12" fill="#fff" stroke="#999"/>`+T(68,205,'CO₂ + H₂O',15);
+  s+=`<g id="dots"></g>`;
+  $('#cycSvg').innerHTML=s;
+  $$('#cycChips .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.k===k));
+  $('#cycInfo').innerHTML=`<b>${M[k][0]}:</b> ${M[k][1]}`;$('#cycEq').textContent=M[k][2];
+ };
+ const anim=()=>{const ids=k==='ps'?['arc0','arc1']:['arc2','arc3'];const g=$('#dots');if(!g)return;let h='';
+  ids.forEach(id=>{const p=document.getElementById(id);if(!p)return;const L=p.getTotalLength();[0,.33,.66].forEach(o=>{const pt=p.getPointAtLength(((t+o)%1)*L);h+=`<circle cx="${pt.x}" cy="${pt.y}" r="5" fill="#ffd23a" stroke="#8e2a3a"/>`})});
+  g.innerHTML=h;t=(t+.006)%1;raf=requestAnimationFrame(anim)};
+ $$('#cycChips .chip').forEach(c=>c.onclick=()=>{k=c.dataset.k;draw()});
+ draw();if(!RM)anim();
+}
+
+/* BTB lab */
+{
+ const STEPS=['انفخي في محلول BTB بالماصة','املئي أنبوبين بالمحلول الأصفر','ضعي نباتًا مائيًّا في كل أنبوب وغطّي أحدهما بالألومنيوم','اتركيهما في ضوء خافت طوال الليل','اكشفي الأنبوب المغطى وسجّلي النتائج'];
+ const MSG=['محلول BTB أزرق في البداية. اضغطي «نفّذي الخطوة» لتنفخي فيه برفق.',
+  'تحوّل المحلول إلى <b>الأصفر</b>: ذاب فيه ثاني أكسيد الكربون من زفيرك.',
+  'أصبح لديكِ أنبوبان متماثلان من المحلول الأصفر.',
+  'في كل أنبوب نبات مائي طوله 6 cm. الأنبوب (ب) مغطى بورق الألومنيوم، والأنبوبان مغلقان بإحكام.',
+  'مرّ الليل... ما الذي تتوقعين أنه حدث في كل أنبوب؟',
+  '<b>الأنبوب (أ) المكشوف عاد أزرق</b>: استهلك النبات ثاني أكسيد الكربون في البناء الضوئي. <b>الأنبوب (ب) المغطى بقي أصفر</b>: بلا ضوء لا يحدث بناء ضوئي، والتنفس الخلوي يُنتج ثاني أكسيد الكربون.'];
+ let st=0;
+ const BL='#3d7fe0',YE='#e8c22a';
+ const tube=(x,col,plant,foil,lbl)=>{let s=`<rect x="${x-26}" y="60" width="52" height="190" rx="26" fill="#fff" fill-opacity=".5" stroke="#666" stroke-width="2.5"/>`;
+  s+=`<rect x="${x-23}" y="95" width="46" height="152" rx="23" fill="${col}" fill-opacity=".85" style="transition:fill 1.2s"/>`;
+  if(plant)s+=`<path d="M${x} 240 C${x-8} 200 ${x+8} 170 ${x} 115" stroke="#2e7d32" stroke-width="4" fill="none"/>${[130,155,180,205,228].map((y,i)=>`<ellipse cx="${x+(i%2?8:-8)}" cy="${y}" rx="9" ry="4" fill="#43a047" transform="rotate(${i%2?-25:25} ${x+(i%2?8:-8)} ${y})"/>`).join('')}`;
+  if(foil)s+=`<rect x="${x-29}" y="56" width="58" height="198" rx="27" fill="url(#foil)" stroke="#888" stroke-width="2"/>`;
+  if(st>=1)s+=`<rect x="${x-28}" y="48" width="56" height="16" rx="5" fill="#555"/>`;
+  return s+T(x,280,lbl,15)};
+ const draw=()=>{let s=`<defs><linearGradient id="foil" x1="0" x2="1"><stop offset="0" stop-color="#bfc4c8"/><stop offset=".3" stop-color="#f2f4f5"/><stop offset=".6" stop-color="#aab0b5"/><stop offset="1" stop-color="#e3e6e8"/></linearGradient></defs>`;
+  if(st===0){s+=`<path d="M120 120 h180 l-20 130 h-140z" fill="#fff" fill-opacity=".6" stroke="#666" stroke-width="2.5"/><path d="M128 150 h164 l-15 97 h-134z" fill="${BL}" opacity=".85"/><path d="M210 30 V200" stroke="#888" stroke-width="6" stroke-linecap="round"/>`+T(210,280,'كأس فيها 100 mL من BTB',15)}
+  else if(st===1){s+=`<path d="M120 120 h180 l-20 130 h-140z" fill="#fff" fill-opacity=".6" stroke="#666" stroke-width="2.5"/><path d="M128 150 h164 l-15 97 h-134z" fill="${YE}" opacity=".9"/><path d="M210 30 V200" stroke="#888" stroke-width="6" stroke-linecap="round"/>${[[190,210],[220,190],[235,225],[200,180]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" fill="#fff" opacity=".8"/>`).join('')}`+T(210,280,'تحوّل إلى الأصفر',15)}
+  else{const night=st===4;
+   if(night)s+=`<rect width="420" height="300" rx="16" fill="#1b2340" opacity=".55"/><circle cx="370" cy="40" r="18" fill="#fff6c8"/>`;
+   const aCol=st>=5?BL:YE;
+   s+=tube(140,aCol,st>=3,false,'(أ) مكشوف')+tube(280,YE,st>=3,st>=3&&st<5,'(ب) مغطى');
+   if(st>=5)s+=`<g opacity=".9"><rect x="244" y="20" width="72" height="26" rx="6" fill="url(#foil)" stroke="#888"/>`+T(280,38,'نُزع الغطاء',11)+`</g>`;
+  }
+  $('#labSvg').innerHTML=s;
+  $('#labSteps').innerHTML=STEPS.map((x,i)=>`<li style="${i<st?'color:var(--mut);text-decoration:line-through':i===st?'font-weight:600':''}">${x}</li>`).join('');
+  $('#labTxt').innerHTML=MSG[st];$('#labNext').disabled=st>=5;$('#labNext').textContent=st===4?'اكشفي الأنبوب':'نفّذي الخطوة';
+ };
+ $('#labNext').onclick=()=>{if(st<5)st++;draw()};$('#labReset').onclick=()=>{st=0;draw()};draw();
+}
+
+/* ATP */
+{
+ const I={ade:['الأدينين','قاعدة نيتروجينية، وهي جزء من النيوكليوتيد.'],
+  rib:['سكر الرايبوز','سكر خماسي يرتبط به الأدينين ومجموعات الفوسفات.'],
+  p:['مجموعة الفوسفات','في ATP ثلاث مجموعات فوسفات. <b>تُخزَّن الطاقة في الرابطة</b> بين المجموعتين الثانية والثالثة.'],
+  bond:['الرابطة بين الفوسفات الثانية والثالثة','عندما تتكسر تتحرر طاقة تدعم الأنشطة الخلوية.'],
+  energy:['الطاقة المتحررة','تستخدمها الخلية في أنشطتها، مثل انقباض العضلات.']};
+ let atp=true,sel=null;
+ const draw=()=>{let s='';const y=110;
+  s+=`<g class="hot" data-p="ade"><polygon points="70,${y-50} 100,${y-33} 100,${y+1} 70,${y+18} 40,${y+1} 40,${y-33}" fill="#5c8fd6" stroke="#2f5fa8" stroke-width="3"/><polygon points="100,${y-33} 130,${y-43} 145,${y-16} 125,${y+6} 100,${y+1}" fill="#5c8fd6" stroke="#2f5fa8" stroke-width="3"/></g>`;
+  s+=`<path d="M125 ${y+6} L150 ${y+30}" stroke="#555" stroke-width="3"/>`;
+  s+=`<g class="hot" data-p="rib"><polygon points="170,${y+12} 195,${y+30} 186,${y+60} 154,${y+60} 145,${y+30}" fill="#8bbf8f" stroke="#3f7f45" stroke-width="3"/></g>`;
+  const px=[235,285,335];
+  s+=`<path d="M195 ${y+36} L${px[0]-20} ${y+36}" stroke="#555" stroke-width="3"/>`;
+  const n=atp?3:2;
+  for(let i=0;i<3;i++){let x=px[i],yy=y+36,op=1;
+   if(i===2&&!atp){x=385;yy=y+80}
+   if(i>0&&i<n)s+=`<path d="M${px[i-1]+20} ${y+36} L${px[i]-20} ${y+36}" stroke="#555" stroke-width="3"/>`;
+   s+=`<g class="hot" data-p="p" style="transition:transform .6s"><polygon points="${x},${yy-20} ${x+20},${yy+16} ${x-20},${yy+16}" fill="#f6a04d" stroke="#c26a00" stroke-width="2.5"/><text x="${x}" y="${yy+10}" text-anchor="middle" font-family="Readex Pro" font-size="15" fill="#5a2c00">P</text></g>`;
+  }
+  if(atp)s+=`<g class="hot" data-p="bond"><path d="M${px[1]+20} ${y+36} L${px[2]-20} ${y+36}" stroke="#e53935" stroke-width="7"/><circle cx="${(px[1]+px[2])/2}" cy="${y+36}" r="14" fill="#fff" fill-opacity=".01" stroke="#fff0"/></g>`;
+  else s+=`<g class="hot" data-p="energy">${[...Array(10)].map((_,k)=>{const a=k*Math.PI/5;return `<path d="M${400+Math.cos(a)*22} ${y-20+Math.sin(a)*22} L${400+Math.cos(a)*36} ${y-20+Math.sin(a)*36}" stroke="#f5b400" stroke-width="4" stroke-linecap="round"/>`}).join('')}<circle cx="400" cy="${y-20}" r="20" fill="#ffd23a" stroke="#e39a00" stroke-width="2.5"/>${T(400,y-15,'طاقة',12,'#5a2c00')}</g>${T(385,y+128,'فوسفات حرّة',13)}`;
+  s+=`<path d="M40 ${y+95} H${atp?355:305}" stroke="#333" stroke-width="2"/>`+`<text x="${atp?197:172}" y="${y+122}" text-anchor="middle" font-family="Readex Pro" font-size="22" fill="#6a3fb0">${atp?'ATP':'ADP'}</text>`;
+  s+=T(70,y-62,'أدينين',13)+T(170,y+82,'رايبوز',13);
+  $('#atpSvg').innerHTML=s;
+  $$('#atpSvg .hot').forEach(g=>{g.classList.toggle('on',g.dataset.p===sel);g.onclick=()=>{sel=g.dataset.p;draw();$('#atpInfo').innerHTML=`<b>${I[sel][0]}:</b> ${I[sel][1]}`}});
+  $('#atpRel').disabled=!atp;$('#atpSto').disabled=atp;
+  $('#atpTxt').innerHTML=atp?'<b>ATP</b> = أدينين + رايبوز + ثلاث مجموعات فوسفات. الطاقة مخزّنة في الرابطة الحمراء.':'تكسّرت الرابطة بإضافة الماء، فتكوّن <b>ADP</b> (أدينوسين ثنائي الفوسفات) ومجموعة فوسفات حرّة، و<b>تحرّرت طاقة</b>.';
+ };
+ $('#atpRel').onclick=()=>{atp=false;sel='energy';draw();$('#atpInfo').innerHTML=`<b>${I.energy[0]}:</b> ${I.energy[1]}`};
+ $('#atpSto').onclick=()=>{atp=true;sel=null;draw();$('#atpInfo').innerHTML='ارتبط ADP بمجموعة فوسفات أخرى فتكوّن ATP من جديد، وخُزّنت الطاقة في الرابطة الفوسفاتية.'};
+ draw();
+}
+
+/* quiz */
+{
+ const Q=[
+  ['ما المصدر الرئيس لمعظم الطاقة في المخلوقات الحية؟',['الشمس','الغذاء','جزيء ATP'],0,'تنتقل طاقتها من المخلوقات ذاتية التغذي إلى غير ذاتية التغذي.'],
+  ['ماذا ينص القانون الأول في الديناميكا الحرارية؟',['الطاقة تتحول من شكل إلى آخر ولا تفنى ولا تُستحدث','يُفقد جزء من الطاقة عند كل تحوّل','الطاقة تُستحدث في الخلايا الحية'],0,'ويُسمّى قانون حفظ الطاقة.'],
+  ['لماذا تتناقص الطاقة المتاحة كلما صعدنا في السلسلة الغذائية؟',['لأن جزءًا منها يُفقد غالبًا حرارة عند كل تحوّل','لأن الطاقة تفنى','لأن المخلوقات العليا لا تأكل كثيرًا'],0,'هذا هو القانون الثاني في الديناميكا الحرارية.'],
+  ['أيّ المخلوقات التالية ذاتي التغذي كيميائيًّا؟',['بكتيريا تستخدم كبريتيد الهيدروجين','النبات الأخضر','الدعسوقة'],0,'النبات ذاتي التغذي ضوئيًّا، والدعسوقة غير ذاتية التغذي.'],
+  ['ما عملية الأيض؟',['جميع التفاعلات الكيميائية في الخلية','تحليل الغذاء في المعدة فقط','تحوّل الضوء إلى حرارة'],0,'وتتكون من مسارات هدم وبناء.'],
+  ['ما الذي يميّز مسارات الهدم؟',['تحلّل الجزيئات الكبيرة وتحرّر الطاقة','تبني جزيئات كبيرة وتستهلك الطاقة','لا تتضمن تفاعلات كيميائية'],0,'التنفس الخلوي مثال عليها.'],
+  ['ما نواتج التنفس الخلوي؟',['ثاني أكسيد الكربون والماء والطاقة','السكر والأكسجين','الضوء والماء'],0,'السكر والأكسجين نواتج البناء الضوئي.'],
+  ['ممّ يتكوّن جزيء ATP؟',['أدينين وسكر رايبوز وثلاث مجموعات فوسفات','أدينين وسكر جلوكوز ومجموعتي فوسفات','ثلاث قواعد نيتروجينية وسكر رايبوز'],0,'وهو نيوكليوتيد.'],
+  ['كيف يحرّر ATP الطاقة؟',['بتكسّر الرابطة بين مجموعتي الفوسفات الثانية والثالثة','بارتباطه بمجموعة فوسفات إضافية','بتحلّل الأدينين'],0,'فيتكوّن ADP ومجموعة فوسفات حرّة.']];
+ const order=Q.map(q=>{const o=q[1].map((t,i)=>[t,i]);for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}return o});
+ let first=0,done=0;
+ $('#quizBox').innerHTML=Q.map((q,i)=>`<div class="card q" data-i="${i}"><p>${AR(i+1)}. ${q[0]}</p><div class="chips">${order[i].map(o=>`<button class="chip" data-j="${o[1]}">${o[0]}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
+ $$('#quizBox .q').forEach(card=>{const q=Q[card.dataset.i];let tries=0,solved=false;
+  card.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(solved||b.classList.contains('wrong'))return;tries++;const ok=+b.dataset.j===q[2];const fb=card.querySelector('.fb');fb.hidden=false;
+   if(ok){solved=true;b.classList.add('right');card.classList.remove('bad');card.classList.add('ok');if(tries===1)first++;done++;fb.innerHTML=`<b>${tries===1?'أحسنتِ.':'صحيح الآن.'}</b> ${q[3]}`;
+    if(done===Q.length){const pct=Math.round(first/Q.length*100);$('#quizEnd').hidden=false;$('#quizScore').textContent=`${AR(first)} / ${AR(Q.length)}`;$('#quizMsg').textContent=`أصبتِ من المحاولة الأولى في ${AR(first)} أسئلة (${AR(pct)}٪). ${pct>=80?'عمل رائع!':'راجعي الأقسام التي أخطأتِ فيها.'}`;
+     if(!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:pct,tasks:Q.length},'*')}catch(e){}}}}
+   else{b.classList.add('wrong');card.classList.add('bad');fb.innerHTML='<b>حاولي مرة أخرى.</b>'}})});
+}
+
+/* book questions */
+{
+ const B=[['١. حدّدي المصدر الرئيس للطاقة في المخلوقات الحية.','الشمس؛ تحوّل المخلوقات ذاتية التغذي ضوئيًّا طاقتها الضوئية إلى طاقة كيميائية في الغذاء، ثم تنتقل إلى المخلوقات غير ذاتية التغذي عندما تتغذى عليها.'],
+  ['٢. اشرحي القانون الأول في الديناميكا الحرارية.','قانون حفظ الطاقة: الطاقة تتحول من شكل إلى آخر، ولا تفنى ولا تُستحدث إلا بمشيئة الله. مثال: تتحول الطاقة الكيميائية في الطعام إلى طاقة ميكانيكية عند ركل الكرة.'],
+  ['٣. قارني بين مساري البناء والهدم.','الهدم يحلّل الجزيئات الكبيرة إلى صغيرة ويحرّر الطاقة (مثل التنفس الخلوي)، والبناء يبني جزيئات كبيرة من صغيرة ويستهلك الطاقة (مثل البناء الضوئي). والمساران مرتبطان؛ فالطاقة المتحررة من الهدم تُستخدم في البناء.'],
+  ['٤. فسّري كيف يخزّن ATP الطاقة ويحررها.','تُخزَّن الطاقة في الرابطة بين مجموعتي الفوسفات الثانية والثالثة. عندما تتكسر يتكوّن ADP ومجموعة فوسفات حرّة وتتحرر طاقة. وعندما يرتبط ADP بمجموعة فوسفات أخرى يتكوّن ATP وتُخزَّن الطاقة من جديد.'],
+  ['٥. اكتبي مقالة تصف فيها قوانين الديناميكا الحرارية بأمثلة من الأحياء.','عناصر مقترحة للمقالة: تعريف الديناميكا الحرارية؛ القانون الأول بمثال تحوّل الضوء إلى طاقة كيميائية في البناء الضوئي، ثم إلى طاقة ميكانيكية في العضلات؛ القانون الثاني بمثال السلسلة الغذائية وفقد الحرارة عند كل مستوى غذائي؛ خاتمة تربط القانونين بحاجة المخلوقات المستمرة إلى الغذاء.'],
+  ['٦. استخدمي التشابه لتوضيح العلاقة بين البناء الضوئي والتنفس الخلوي.','مثال: البناء الضوئي كمن يشحن بطارية بالطاقة الشمسية (يخزّن الطاقة في السكر)، والتنفس الخلوي كاستخدام البطارية لتشغيل جهاز (يحرّر الطاقة المخزنة). وما يُستهلك في إحداهما يُنتج في الأخرى، كدورة لا تتوقف.']];
+ $('#bookQ').innerHTML=B.map(b=>`<div class="card"><b>${b[0]}</b><details class="reveal"><summary>الإجابة</summary><p style="margin:0">${b[1]}</p></details></div>`).join('');
+}
+}
+</script>
+</body>
+</html>
