@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>العناصر الممثلة</title>
+<meta name="claude:search" content="درس علوم تفاعلي مختصر باللغة العربية عن العناصر الممثلة في الجدول الدوري: الفلزات القلوية والقلوية الأرضية، وعائلات البورون والكربون والنيتروجين والأكسجين، والهالوجينات، والغازات النبيلة. تستكشف الطالبة الجدول الدوري بالضغط على العناصر، وتقارن نشاط الفلزات في الماء، وتكوّن أملاحًا من الهالوجينات، وتضيء أنابيب الغازات النبيلة، ثم تجيب عن أسئلة التقويم.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* IDEA: ألوان الجدول الدوري في الكتاب — أزرق للفلزات، أخضر لأشباه الفلزات، أصفر للافلزات */
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f9,#0f1217);--card:light-dark(#fff,#191d24);--ink:light-dark(#1b2230,#e7ebf2);--mut:light-dark(#566072,#a9b2c2);--line:light-dark(#dbe1ea,#313845);--p:light-dark(#1f5fae,#8bb8f2);--p2:light-dark(#173f73,#c4dafa);--pl:light-dark(#e3edf9,#172437);--acc:light-dark(#b8560a,#ffb15c);--met:#6fa8e8;--mtd:#8ccf7e;--non:#f5d34a;--ok:light-dark(#1f7a3a,#6fd27a);--no:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:1.25;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(26px,4vw,34px);color:var(--p2)}h3{font-size:20px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1040px;margin:auto}.alt{background:light-dark(#e9eef5,#141820)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.btn{font:600 16px "IBM Plex Sans Arabic",sans-serif;min-height:44px;padding:8px 18px;border-radius:12px;border:1.5px solid var(--p);background:var(--p);color:light-dark(#fff,#0f1217);cursor:pointer}
+.btn.o{background:transparent;color:var(--p)}.btn:disabled{opacity:.45;cursor:default}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.mut{color:var(--mut)}.tag{display:inline-block;font-size:14px;background:var(--pl);color:var(--p2);border-radius:99px;padding:2px 12px}.note{font-size:14px;color:var(--mut)}
+.fig svg{display:block;width:100%;height:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:start}
+.chips,.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.chips{margin:8px 0}
+.chip{min-height:44px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:15px "IBM Plex Sans Arabic";cursor:pointer}
+.chip[aria-pressed=true]{background:var(--p);border-color:var(--p);color:light-dark(#fff,#0f1217)}
+.chip.right{background:var(--ok);border-color:var(--ok);color:light-dark(#fff,#0f1217)}.chip.wrong{background:var(--no);border-color:var(--no);color:#fff}
+.info{background:var(--pl);border-radius:14px;padding:12px 14px;margin-top:10px;min-height:70px}
+.reveal{margin-top:10px}.reveal summary{cursor:pointer;color:var(--p);font-weight:600;min-height:44px;display:flex;align-items:center}
+.lab{display:grid;gap:16px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center}
+@media(max-width:780px){.lab{grid-template-columns:1fr}}
+.stage{background:linear-gradient(180deg,light-dark(#eef4fb,#1a2230),light-dark(#dfe9f5,#121822));border-radius:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.hero{background:linear-gradient(180deg,light-dark(#d9e7f8,#16233a),var(--bg));padding-bottom:20px}
+.hero h1{font-size:clamp(34px,6vw,52px);color:var(--p2);line-height:1.1}
+.hero p{max-width:64ch;margin:0}
+nav.scroll{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.scroll a{flex:none;text-decoration:none;color:var(--p2);font-size:15px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
+@media(min-width:900px){nav.scroll{justify-content:center;flex-wrap:wrap}}
+
+.goals{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.goals a{display:block;text-decoration:none;color:inherit}.goals b{display:block;color:var(--acc);font-family:"Readex Pro";font-size:15px}
+
+.flips{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}
+.flip{perspective:900px;border:0;background:none;padding:0;min-height:160px;cursor:pointer;font:inherit;color:inherit;text-align:start}
+.flip .in{position:relative;display:block;height:100%;min-height:160px;transition:transform .5s;transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;padding:16px;display:flex;flex-direction:column;justify-content:center;gap:4px;border:1px solid var(--line)}
+.flip .f{background:var(--card)}.flip .f strong{font-family:"Readex Pro";font-size:19px;color:var(--p2)}.flip .f i{font-style:normal;color:var(--mut);font-size:14px;direction:ltr;text-align:end}
+.flip .b{background:var(--pl);transform:rotateY(180deg);font-size:15px;line-height:1.6}
+.flip.rev .f{background:light-dark(#fdecd6,#2e2214)}
+
+/* periodic table */
+.pt{direction:ltr;display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) 22px repeat(6,minmax(0,1fr));gap:4px;max-width:620px;margin:auto}
+.gh{font:600 12px "Readex Pro";text-align:center;color:var(--mut);border:0;background:none;cursor:pointer;min-height:32px;border-radius:8px;padding:0}
+.gh[aria-pressed=true]{background:var(--p);color:light-dark(#fff,#0f1217)}
+.el{aspect-ratio:1;border-radius:8px;border:1px solid rgba(0,0,0,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:"Readex Pro";color:#1b2230;cursor:pointer;padding:0;line-height:1.05;transition:transform .15s,opacity .2s}
+.el b{font-size:clamp(14px,2.6vw,20px)}.el small{font-size:clamp(9px,1.4vw,11px)}
+.el.m{background:var(--met)}.el.s{background:var(--mtd)}.el.n{background:var(--non)}.el.x{background:light-dark(#d5dae2,#3a4150);cursor:default;color:var(--mut)}
+.el.dim{opacity:.28}.el.sel{outline:3px solid var(--acc);outline-offset:1px;transform:scale(1.08);z-index:1}
+.gap{border-radius:6px;background:repeating-linear-gradient(135deg,light-dark(#d5dae2,#2a303b) 0 4px,transparent 4px 8px)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;font-size:14px;margin-top:10px}.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-inline-end:4px}
+.ginfo h3{margin-bottom:4px}.ginfo ul{margin:6px 0 0;padding-inline-start:20px}
+
+.sorts{display:grid;gap:10px}
+.sort{display:grid;gap:8px;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+@media(max-width:680px){.sort{grid-template-columns:1fr}}
+.sort .opts{display:flex;gap:6px;flex-wrap:wrap}.sort.ok{border-color:var(--ok)}.sort.bad{border-color:var(--no)}.sort .fb{grid-column:1/-1;font-size:15px;margin:0}
+.status{font-weight:600}
+.warn{border-inline-start:4px solid var(--no);background:light-dark(#fdebe7,#2c1713);border-radius:10px;padding:8px 12px;font-size:15px}
+.eq{font:600 18px "Readex Pro";background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:8px 12px;margin-top:10px;text-align:center}
+
+.sum{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:0 0 18px;padding:0;list-style:none}
+.sum li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.q{margin-bottom:12px}.q p{margin:0 0 8px;font-weight:600}.q .fb{font-weight:400;font-size:15px;margin:8px 0 0}
+.q.ok{border-color:var(--ok)}.q.bad{border-color:var(--no)}
+.score{font:700 clamp(28px,5vw,40px) "Readex Pro";color:var(--p)}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap" style="display:grid;gap:8px">
+    <span class="tag">العلوم · الدرس ٢</span>
+    <h1>العناصر الممثلة</h1>
+    <p>للعناصر الممثلة دور أساسي في جسمك والبيئة المحيطة والأشياء التي تتعاملين معها يوميًّا. تقع في المجموعتين ١ و٢ والمجموعات من ١٣ إلى ١٨، وتضم فلزات وأشباه فلزات ولافلزات.</p>
+  </div>
+</header>
+<nav class="scroll" aria-label="أقسام الدرس">
+  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#table">الجدول الدوري</a><a href="#g12">المجموعتان ١ و٢</a><a href="#g1316">المجموعات ١٣–١٦</a><a href="#g17">الهالوجينات</a><a href="#g18">الغازات النبيلة</a><a href="#quiz">التقويم</a>
+</nav>
+
+<section class="band" id="goals"><div class="wrap">
+  <h2>الأهداف</h2>
+  <p class="mut">بعد هذا الدرس ستكونين قادرة على أن:</p>
+  <div class="goals">
+    <a class="card" href="#table"><b>الهدف الأول</b>تتعرّفي خصائص العناصر الممثلة.</a>
+    <a class="card" href="#g1316"><b>الهدف الثاني</b>تحدّدي استخدامات العناصر الممثلة.</a>
+    <a class="card" href="#sortSec"><b>الهدف الثالث</b>تصنّفي العناصر إلى مجموعات بناءً على تشابه خصائصها.</a>
+  </div>
+</div></section>
+
+<section class="band alt" id="vocab"><div class="wrap">
+  <h2>المفردات</h2>
+  <p class="mut">اضغطي على كل بطاقة لتقلبيها. البطاقة البرتقالية مراجعة لمفردة سابقة.</p>
+  <div class="flips" id="flips"></div>
+</div></section>
+
+<section class="band" id="table"><div class="wrap">
+  <h2>العناصر الممثلة في الجدول الدوري</h2>
+  <p>اضغطي على رقم مجموعة لتعرفي خصائصها، أو على عنصر لتعرفي نوعه واستخدامه. المجموعات من ٣ إلى ١٢ (المخطّطة) ليست من العناصر الممثلة.</p>
+  <div class="card">
+    <div class="pt" id="pt"></div>
+    <div class="legend"><span><i style="background:var(--met)"></i>فلز</span><span><i style="background:var(--mtd)"></i>شبه فلز</span><span><i style="background:var(--non)"></i>لافلز</span></div>
+    <div class="info ginfo" id="ptInfo" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="g12"><div class="wrap">
+  <h2>المجموعتان ١ و٢</h2>
+  <p>توجد عناصر المجموعتين ١ و٢ في الطبيعة دائمًا متحدة مع عناصر أخرى؛ بسبب ميلها إلى الاتحاد بعناصر أخرى لتكوين مواد جديدة. وجميعها فلزات ما عدا الهيدروجين.</p>
+  <div class="two">
+    <div class="card"><h3 style="color:var(--p)">الفلزات القلوية (المجموعة ١)</h3><p style="margin:0">لامعة وصلبة، كثافتها منخفضة ودرجة انصهارها منخفضة. <b>يزداد نشاطها كلما انتقلنا إلى أسفل المجموعة</b>. الليثيوم في بطاريات الكاميرات، والصوديوم في ملح الطعام، والصوديوم والبوتاسيوم ضروريان لأجسامنا (في البطاطا والموز).</p></div>
+    <div class="card"><h3 style="color:var(--p)">الفلزات القلوية الأرضية (المجموعة ٢)</h3><p style="margin:0">أكثر كثافة وصلابة، ودرجات انصهارها عالية مقارنة بالقلوية. نشطة، لكنها <b>ليست بنشاط الفلزات القلوية</b>. البريليوم في الزمرد، والمغنيسيوم في كلوروفيل النباتات الخضراء.</p></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>محاكاة: من الأنشط؟</h3>
+    <p class="mut" style="margin-top:0">اختاري فلزًّا وأسقطي قطعة صغيرة منه في الماء، ثم قارني شدة التفاعل.</p>
+    <div class="chips" id="wChips"></div>
+    <div class="lab">
+      <div class="fig stage"><svg id="wSvg" viewBox="0 0 360 260" role="img" aria-label="كأس ماء تسقط فيها قطعة فلز وتتصاعد فقاعات بحسب نشاطه"></svg></div>
+      <div>
+        <div class="info" id="wInfo" aria-live="polite">اختاري فلزًّا ثم اضغطي «أسقطي في الماء».</div>
+        <div class="row" style="margin-top:10px"><button class="btn" id="wDrop">أسقطي في الماء</button></div>
+        <p class="note">رسم توضيحي يقارن النشاط فقط. هذه التفاعلات خطرة، فلا تُجرى إلا في المختبر بكميات صغيرة جدًّا وبإشراف المعلمة.</p>
+      </div>
+    </div>
+  </div>
+  <details class="reveal card"><summary>ماذا قرأت؟ ما أسماء العناصر التي تنتمي إلى مجموعة الفلزات القلوية الأرضية؟</summary><p style="margin:0">البريليوم، والمغنيسيوم، والكالسيوم، والسترونشيوم، والباريوم، والراديوم.</p></details>
+</div></section>
+
+<section class="band" id="g1316"><div class="wrap">
+  <h2>المجموعات ١٣ – ١٦</h2>
+  <p>لاحظي أن عناصر المجموعات ١٣–١٨ ليست جميعها صلبة كما في المجموعتين ١ و٢. فهناك مجموعة واحدة تضم فلزات ولافلزات وأشباه فلزات، وتوجد في حالات المادة الثلاث: الصلبة والسائلة والغازية. اختاري عائلة:</p>
+  <div class="chips" id="famChips"></div>
+  <div class="card"><div id="famBox" aria-live="polite"></div></div>
+  <div class="card" style="margin-top:16px">
+    <h3>أشباه الموصلات Semiconductors</h3>
+    <p style="margin:0">السليكون والجرمانيوم من أشباه الفلزات، ويستخدمان في صناعة الأجهزة الإلكترونية بوصفهما <b>أشباه موصلات</b>: مواد توصل الكهرباء بدرجة أقل من الفلزات وأكثر من اللافلزات. ويدخل السليكون مع كميات قليلة من عناصر أخرى في صناعة رقاقات الحاسوب.</p>
+    <div class="fig" style="margin-top:10px"><svg id="semiSvg" viewBox="0 0 600 90" role="img" aria-label="مقياس التوصيل الكهربائي: اللافلزات أقلها، ثم أشباه الموصلات، ثم الفلزات أعلاها"></svg></div>
+  </div>
+  <details class="reveal card"><summary>ماذا قرأت؟ هل يستطيع جسمك الحصول على النيتروجين عند تنفس الهواء الجوي؟ وضّحي ذلك.</summary><p style="margin:0">لا. رغم أن أكثر من ٨٠٪ من الهواء الذي نتنفسه نيتروجين، فإن الجسم لا يستطيع أخذ حاجته منه عند التنفس؛ إذ تحوّل البكتيريا غاز النيتروجين أولًا إلى مواد يسهل على جذور النباتات امتصاصها، ثم يأخذ الجسم حاجته من النيتروجين بتناول النباتات.</p></details>
+</div></section>
+
+<section class="band alt" id="g17"><div class="wrap">
+  <h2>المجموعة ١٧ – الهالوجينات Halogens</h2>
+  <p>جميع عناصرها لافلزات ما عدا الأستاتين، فهو شبه فلز مشع. وتعني «الهالوجينات» <b>«مكوّنات الأملاح»</b>؛ إذ تكوّن جميعها أملاحًا متشابهة عند اتحادها مع الصوديوم أو أي فلز قلوي. أنشطها الفلور، ثم الكلور، فالبروم، ثم اليود أقلها نشاطًا. يضاف الكلور إلى مياه المسابح للتعقيم وقتل البكتيريا، وتحتاج أجهزة جسمك إلى اليود.</p>
+  <div class="card">
+    <h3>اصنعي ملحًا</h3>
+    <p class="mut" style="margin-top:0">اختاري فلزًّا قلويًّا وهالوجينًا:</p>
+    <div class="row"><b style="min-width:6em">فلز قلوي:</b><div class="chips" id="sMet"></div></div>
+    <div class="row"><b style="min-width:6em">هالوجين:</b><div class="chips" id="sHal"></div></div>
+    <div class="lab">
+      <div class="fig stage"><svg id="saltSvg" viewBox="0 0 360 200" role="img" aria-label="ذرة فلز قلوي تتحد مع ذرة هالوجين لتكوين ملح"></svg></div>
+      <div>
+        <div class="eq" id="saltEq"></div>
+        <div class="info" id="saltInfo" aria-live="polite"></div>
+        <button class="btn" id="saltGo" style="margin-top:10px">ادمجي العنصرين</button>
+      </div>
+    </div>
+  </div>
+  <details class="reveal card"><summary>ماذا قرأت؟ ماذا ينتج عن اتحاد الهالوجينات مع الفلزات القلوية؟</summary><p style="margin:0">تنتج <b>أملاح</b>، مثل ملح الطعام كلوريد الصوديوم الذي يتكوّن من الصوديوم والكلور.</p></details>
+</div></section>
+
+<section class="band" id="g18"><div class="wrap">
+  <h2>المجموعة ١٨ – الغازات النبيلة Noble gases</h2>
+  <p>سمّيت بالغازات النبيلة لأنها توجد في الطبيعة منفردة، ونادرًا ما تتحد مع عناصر أخرى بسبب نشاطها القليل جدًّا. الهيليوم أقل كثافة من الهواء ولا يشتعل، لذلك يملأ البالونات ومناطيد قياس الطقس، ويفضَّل على الهيدروجين الأخف منه لأنه آمن.</p>
+  <div class="card">
+    <h3>أضيئي اللوحة الإعلانية</h3>
+    <p class="mut" style="margin-top:0">عندما يمرّ التيار الكهربائي في أنابيب فيها غاز نبيل، تتوهج بلون يختلف حسب نوع الغاز. اختاري غازًا:</p>
+    <div class="chips" id="gasChips"></div>
+    <div class="fig stage" style="background:#0d1220"><svg id="neonSvg" viewBox="0 0 600 170" role="img" aria-label="أنبوب إضاءة على شكل كلمة يتوهج بلون الغاز المختار"></svg></div>
+    <div class="info" id="gasInfo" aria-live="polite"></div>
+  </div>
+  <details class="reveal card"><summary>ماذا قرأت؟ لماذا تستخدم الغازات النبيلة في الإضاءة؟</summary><p style="margin:0">لأنها تتوهج بألوان مختلفة عند مرور التيار الكهربائي فيها، فتُستخدم في اللوحات الإعلانية. ولأنها قليلة النشاط، فهي تحفظ الفتيل (سلك التنجستن) في المصابيح من الاحتراق، فتدوم المصابيح فترة أطول.</p></details>
+</div></section>
+
+<section class="band alt" id="sortSec"><div class="wrap">
+  <h2>نشاط: صنّفي العنصر</h2>
+  <p class="mut">هل العنصر فلز أم شبه فلز أم لافلز؟</p>
+  <div class="sorts" id="sortBox"></div>
+  <p class="status" id="sortScore" aria-live="polite"></p>
+</div></section>
+
+<section class="band" id="quiz"><div class="wrap">
+  <h2>مراجعة الدرس ٢</h2>
+  <h3>الخلاصة</h3>
+  <ul class="sum">
+    <li>تتحد عناصر المجموعتين ١ و٢ مع عناصر أخرى، وجميعها فلزات ما عدا الهيدروجين.</li>
+    <li>عناصر الفلزات القلوية الأرضية أقل نشاطًا من عناصر الفلزات القلوية.</li>
+    <li>نجد في المجموعة الواحدة من المجموعات ١٣–١٨ عناصر فلزية ولافلزية وأشباه فلزات.</li>
+    <li>النيتروجين والفوسفور ضروريان للمخلوقات الحية، وتكوّن الهالوجينات أملاحًا مع الفلزات القلوية.</li>
+  </ul>
+  <p class="mut">أجيبي عن الأسئلة. تُحسب الدرجة من المحاولة الأولى في كل سؤال.</p>
+  <div id="quizBox"></div>
+  <div class="card" id="quizEnd" hidden style="text-align:center"><div class="score" id="quizScore"></div><p id="quizMsg" style="margin:0"></p></div>
+  <h3 style="margin-top:22px">اختبري نفسك: إجابات مقترحة لأسئلة الكتاب</h3>
+  <div class="two" id="bookQ"></div>
+</div></section>
+
+<footer class="band" style="padding-top:0"><div class="wrap note">مصدر المحتوى: كتاب العلوم، الدرس ٢ «العناصر الممثلة» (الصفحات ١٨٥–١٩١). الرسوم تخطيطية وليست بمقياس حقيقي.</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const T=(x,y,t,fs=14,fill='#1b2230',w=600,f='IBM Plex Sans Arabic')=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="${f}" font-size="${fs}" font-weight="${w}" fill="${fill}">${t}</text>`;
+const CL={m:'فلز',s:'شبه فلز',n:'لافلز'};
+
+/* vocab */
+const VOC=[['الفلزات القلوية','alkali metals','عناصر المجموعة ١ (ما عدا الهيدروجين): لامعة وصلبة، كثافتها ودرجة انصهارها منخفضتان، ونشطة جدًّا.'],
+ ['الفلزات القلوية الأرضية','alkaline earth metals','عناصر المجموعة ٢: أكثر كثافة وصلابة ودرجات انصهارها أعلى، ونشطة لكن أقل من الفلزات القلوية.'],
+ ['أشباه الموصلات','semiconductors','مواد توصل الكهرباء بدرجة أقل من الفلزات وأكثر من اللافلزات، مثل السليكون والجرمانيوم.'],
+ ['الهالوجينات','halogens','عناصر المجموعة ١٧، ويعني اسمها «مكوّنات الأملاح».'],
+ ['الغازات النبيلة','noble gases','عناصر المجموعة ١٨: توجد في الطبيعة منفردة، ونادرًا ما تتحد مع غيرها لقلة نشاطها.'],
+ ['العدد الذري (مراجعة)','atomic number','عدد البروتونات في نواة ذرة العنصر.',1]];
+$('#flips').innerHTML=VOC.map(v=>`<button class="flip${v[3]?' rev':''}" aria-pressed="false"><span class="in"><span class="f"><strong>${v[0]}</strong><i>${v[1]}</i><span class="mut" style="font-size:13px">اضغطي للقلب</span></span><span class="b">${v[2]}</span></span></button>`).join('');
+$$('.flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+
+/* elements: [symbol, arabic, Z, class, note] by group, periods 2..7 (He period 1) */
+const G={
+ 1:{name:'الفلزات القلوية',col:0,el:[['Li','الليثيوم',3,'m','يُستعمل في بطاريات الكاميرات.'],['Na','الصوديوم',11,'m','يوجد في ملح الطعام (كلوريد الصوديوم)، وهو ضروري لجسمك.'],['K','البوتاسيوم',19,'m','ضروري لجسمك، ويوجد بكميات قليلة في البطاطا والموز.'],['Rb','الروبيديوم',37,'m','فلز قلوي أنشط من البوتاسيوم.'],['Cs','السيزيوم',55,'m','من أنشط الفلزات القلوية.'],['Fr','الفرانسيوم',87,'m','فلز قلوي نادر ومشع يقع في أسفل المجموعة.']],
+  info:'جميعها فلزات، لامعة وصلبة، كثافتها منخفضة ودرجات انصهارها منخفضة. يزداد نشاطها كلما انتقلنا إلى أسفل المجموعة، وتميل إلى الاتحاد بعناصر أخرى.'},
+ 2:{name:'الفلزات القلوية الأرضية',col:1,el:[['Be','البريليوم',4,'m','يوجد في الزمرد.'],['Mg','المغنيسيوم',12,'m','يوجد في كلوروفيل النباتات الخضراء.'],['Ca','الكالسيوم',20,'m','فلز قلوي أرضي يوجد متحدًا مع عناصر أخرى.'],['Sr','السترونشيوم',38,'m','فلز قلوي أرضي.'],['Ba','الباريوم',56,'m','فلز قلوي أرضي.'],['Ra','الراديوم',88,'m','فلز قلوي أرضي مشع.']],
+  info:'جميعها فلزات، أكثر كثافة وصلابة ودرجات انصهارها أعلى من الفلزات القلوية. نشطة لكن أقل من الفلزات القلوية.'},
+ 13:{name:'عائلة البورون',col:3,el:[['B','البورون',5,'s','يُستخدم في صناعة الأطباق التي تُنقل من الثلاجة إلى الفرن دون أن تتكسر.'],['Al','الألومنيوم',13,'m','يُستخدم في علب المشروبات الغازية، وأواني الطهي، وهياكل الطائرات، والنوافذ.'],['Ga','الجاليوم',31,'m','درجة انصهاره منخفضة جدًّا فينصهر إذا وضعته في يدك، ويُستعمل في رقاقات الحاسوب.'],['In','الإنديوم',49,'m','فلز من عائلة البورون.'],['Tl','الثاليوم',81,'m','فلز من عائلة البورون.']],
+  info:'جميع عناصرها فلزات صلبة ما عدا البورون، فهو شبه فلز أسود وهش.'},
+ 14:{name:'عائلة الكربون',col:4,el:[['C','الكربون',6,'n','له أشكال مختلفة منها الماس والجرافيت، وتحتوي أجسام جميع المخلوقات الحية على مركباته.'],['Si','السليكون',14,'s','متوافر في الرمل (الكوارتز)، ويدخل في صناعة الزجاج ورقاقات الحاسوب، وهو شبه موصل.'],['Ge','الجرمانيوم',32,'s','شبه موصل يُستخدم في الأجهزة الإلكترونية.'],['Sn','القصدير',50,'m','يُستخدم في حشو الأسنان، وفي طلاء علب حفظ الأطعمة الفولاذية من الداخل.'],['Pb','الرصاص',82,'m','يقي الجسم من أشعة X، ويدخل في بطاريات السيارات والسبائك منخفضة الانصهار، وحاويات المواد المشعة.']],
+  info:'تضم لافلزًّا واحدًا (الكربون)، وشبهي فلز (السليكون والجرمانيوم)، وفلزين (القصدير والرصاص) وهما أثقل عناصرها.'},
+ 15:{name:'عائلة النيتروجين',col:5,el:[['N','النيتروجين',7,'n','يكوّن أكثر من ٨٠٪ من الهواء، ويدخل في تركيب المواد التي تخزّن المعلومات الجينية. والأمونيا (نيتروجين وهيدروجين) سماد ومنظف وتُستخدم في التبريد وصناعة النايلون.'],['P','الفوسفور',15,'n','الأحمر الأقل نشاطًا في رؤوس أعواد الثقاب، والأبيض أكثر نشاطًا. مركباته أساسية في الأسنان والعظام وفي الأسمدة.'],['As','الزرنيخ',33,'s','شبه فلز سام يتراكم في الشعر.'],['Sb','الأنتيمون',51,'s','شبه فلز من عائلة النيتروجين.'],['Bi','البزموث',83,'m','فلز في أسفل المجموعة.']],
+  info:'في أعلاها لافلزان: النيتروجين والفوسفور، وهما ضروريان للمخلوقات الحية ويدخلان في كثير من الصناعات.'},
+ 16:{name:'عائلة الأكسجين',col:6,el:[['O','الأكسجين',8,'n','يكوّن نحو ٢٠٪ من الهواء، ويحتاج إليه الجسم لإنتاج الطاقة، وهو ضروري للاشتعال. والأوزون شكل له يحمي من الإشعاعات الشمسية الضارة.'],['S','الكبريت',16,'n','لافلز صلب أصفر، يُستخدم في صناعة حمض الكبريتيك، الحمض الأكثر استخدامًا في العالم.'],['Se','السيلينيوم',34,'n','يوصل الكهرباء عند تعرضه للضوء، فيُستخدم في الخلايا الشمسية وعدادات الضوء وآلات التصوير الضوئي.'],['Te','التيلوريوم',52,'s','من العناصر الأثقل في المجموعة، شبه فلز.'],['Po','البولونيوم',84,'s','أثقل عناصر المجموعة، شبه فلز.']],
+  info:'أول عنصرين فيها، الأكسجين والكبريت، أساسيان في الحياة، بينما العنصران الأثقل التيلوريوم والبولونيوم أشباه فلزات.'},
+ 17:{name:'الهالوجينات',col:7,el:[['F','الفلور',9,'n','أنشط عناصر المجموعة.'],['Cl','الكلور',17,'n','يضاف إلى مياه المسابح للتعقيم وقتل البكتيريا، ويكوّن مع الصوديوم ملح الطعام.'],['Br','البروم',35,'n','هالوجين أقل نشاطًا من الكلور.'],['I','اليود',53,'n','تحتاج إليه أجهزة جسمك، ويضاف إلى ملح الطعام.'],['At','الأستاتين',85,'s','شبه فلز مشع.']],
+  info:'جميعها لافلزات ما عدا الأستاتين. تكوّن أملاحًا متشابهة مع الفلزات القلوية. أنشطها الفلور ثم الكلور فالبروم ثم اليود.'},
+ 18:{name:'الغازات النبيلة',col:8,el:[['He','الهيليوم',2,'n','أقل كثافة من الهواء ولا يشتعل؛ يملأ البالونات ومناطيد الطقس ومناطيد الكاميرات.'],['Ne','النيون',10,'n','يتوهج بلون برتقالي مائل إلى الأحمر في اللوحات الإعلانية.'],['Ar','الأرجون',18,'n','الغاز النبيل الأكثر توافرًا، اكتُشف عام ١٨٩٤م، ويتوهج بلون أزرق بنفسجي.'],['Kr','الكريبتون',36,'n','يُستخدم مع النيتروجين في المصابيح العادية، وفي إنارة أرضية مدارج المطارات.'],['Xe','الزينون',54,'n','يُستخدم مع الكريبتون والأرجون في المصابيح فتدوم فترة أطول.'],['Rn','الرادون',86,'n','غاز مشع ينتج من تحلل اليورانيوم في التربة والصخور، مضر جدًّا ويسبب سرطان الرئة.']],
+  info:'غازات توجد منفردة، ونادرًا ما تتحد مع غيرها لقلة نشاطها. تُستخدم في الإضاءة والبالونات.'}};
+const ALL={};Object.entries(G).forEach(([g,v])=>v.el.forEach((e,i)=>ALL[e[0]]={e,g:+g,i}));
+
+/* periodic table */
+{
+ const cols=[1,2,0,13,14,15,16,17,18];
+ let h=cols.map(g=>g?`<button class="gh" data-g="${g}" aria-pressed="false">${AR(g)}</button>`:'<span></span>').join('');
+ for(let p=1;p<=7;p++){
+  cols.forEach(g=>{
+   if(!g){h+=p>=4?'<span class="gap" aria-hidden="true"></span>':'<span></span>';return}
+   if(p===1){if(g===1)h+=`<span class="el x" title="الهيدروجين ليس من الفلزات القلوية"><small>1</small><b>H</b></span>`;else if(g===18)h+=cell('He');else h+='<span></span>';return}
+   const arr=G[g].el;const idx=g===18?p-1:p-2;const e=arr[idx];h+=e?cell(e[0]):'<span></span>';
+  });
+ }
+ function cell(s){const e=ALL[s].e;return `<button class="el ${e[3]}" data-s="${s}" aria-label="${e[1]}، العدد الذري ${e[2]}"><small>${e[2]}</small><b>${s}</b></button>`}
+ $('#pt').innerHTML=h;
+ const showG=g=>{$$('.gh').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.g===g));$$('.el[data-s]').forEach(b=>{b.classList.toggle('dim',ALL[b.dataset.s].g!==g);b.classList.remove('sel')});
+  const v=G[g];$('#ptInfo').innerHTML=`<h3>المجموعة ${AR(g)}: ${v.name}</h3><p style="margin:0">${v.info}</p><p class="note" style="margin:6px 0 0">العناصر: ${v.el.map(e=>e[1]).join('، ')}.</p>`};
+ const showE=s=>{const {e,g}=ALL[s];$$('.gh').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.g===g));$$('.el[data-s]').forEach(b=>{b.classList.toggle('dim',ALL[b.dataset.s].g!==g);b.classList.toggle('sel',b.dataset.s===s)});
+  $('#ptInfo').innerHTML=`<h3>${e[1]} <bdi dir="ltr">${s}</bdi></h3><p style="margin:0"><span class="tag">${CL[e[3]]}</span> <span class="tag">العدد الذري ${AR(e[2])}</span> <span class="tag">المجموعة ${AR(g)}: ${G[g].name}</span></p><p style="margin:6px 0 0">${e[4]}</p>`};
+ $$('.gh').forEach(b=>b.onclick=()=>showG(+b.dataset.g));$$('.el[data-s]').forEach(b=>b.onclick=()=>showE(b.dataset.s));
+ showG(1);
+}
+
+/* water reactivity */
+{
+ const W=[['Li','الليثيوم',1,'فلز قلوي: يتفاعل مع الماء بهدوء نسبيًّا، وتتصاعد فقاعات.'],['Na','الصوديوم',2,'أنشط من الليثيوم لأنه أسفل منه في المجموعة ١: يتحرك فوق الماء وتزداد الفقاعات.'],['K','البوتاسيوم',3,'أنشط من الصوديوم: تفاعل عنيف جدًّا قد يصحبه لهب.'],['Mg','المغنيسيوم',0.3,'فلز قلوي أرضي: نشاطه أقل كثيرًا من الفلزات القلوية، فلا يكاد يتفاعل مع الماء البارد.'],['Ca','الكالسيوم',0.8,'فلز قلوي أرضي: يتفاعل ببطء، وأقل نشاطًا من الفلزات القلوية.']];
+ let k=0,on=false,t=0,raf,bubbles=[];
+ $('#wChips').innerHTML=W.map((w,i)=>`<button class="chip" data-i="${i}">${w[1]} <bdi dir="ltr">${w[0]}</bdi></button>`).join('');
+ const base=()=>`<path d="M90 70 V230 Q90 245 105 245 H255 Q270 245 270 230 V70" fill="#fff" fill-opacity=".35" stroke="#5a6a80" stroke-width="3"/><rect x="93" y="110" width="174" height="132" rx="10" fill="#7fb6f0" opacity=".55"/>`;
+ const draw=()=>{const w=W[k];let s=base();
+  const y=on?112:40;const x=180+(on&&w[2]>=2?Math.sin(t*3)*50:0);
+  s+=`<rect x="${x-14}" y="${y-12}" width="28" height="18" rx="4" fill="#c7ccd4" stroke="#5a6a80" stroke-width="2"/>`;
+  if(on){bubbles.forEach(b=>s+=`<circle cx="${b.x}" cy="${b.y}" r="${b.r}" fill="#fff" opacity=".8"/>`);
+   if(w[2]>=3)s+=`<path d="M${x-10} ${y-14} Q${x} ${y-50-Math.sin(t*9)*8} ${x+10} ${y-14}Z" fill="#c084fc" opacity=".85"/><path d="M${x-5} ${y-14} Q${x} ${y-34} ${x+5} ${y-14}Z" fill="#f0abfc"/>`;}
+  s+=T(180,24,w[1]+' '+(on?'في الماء':''),15,'#1b2230');
+  const lvl=Math.min(w[2]/3,1);s+=`<rect x="290" y="70" width="18" height="170" rx="9" fill="#fff" stroke="#5a6a80"/><rect x="290" y="${240-170*lvl}" width="18" height="${170*lvl}" rx="9" fill="${on?'#e2562b':'#ddd'}"/>`+T(299,258,'النشاط',11);
+  $('#wSvg').innerHTML=s};
+ const step=()=>{t+=.03;const w=W[k];const n=Math.round(w[2]*2);for(let i=0;i<n;i++)if(Math.random()<.5)bubbles.push({x:110+Math.random()*140,y:240,r:2+Math.random()*3*Math.max(w[2],.5),v:1+Math.random()*w[2]});
+  bubbles.forEach(b=>b.y-=b.v);bubbles=bubbles.filter(b=>b.y>112).slice(-160);draw();raf=requestAnimationFrame(step)};
+ const pick=i=>{k=i;on=false;bubbles=[];cancelAnimationFrame(raf);$$('#wChips .chip').forEach(c=>c.setAttribute('aria-pressed',+c.dataset.i===i));$('#wInfo').innerHTML=`اختاري «أسقطي في الماء» لتري نشاط <b>${W[i][1]}</b>.`;draw()};
+ $$('#wChips .chip').forEach(c=>c.onclick=()=>pick(+c.dataset.i));
+ $('#wDrop').onclick=()=>{on=true;bubbles=[];$('#wInfo').innerHTML=`<b>${W[k][1]}:</b> ${W[k][3]}`;cancelAnimationFrame(raf);if(RM){for(let i=0;i<W[k][2]*25;i++)bubbles.push({x:110+Math.random()*140,y:120+Math.random()*120,r:3,v:0});draw()}else step()};
+ pick(0);
+}
+
+/* families 13-16 */
+{
+ const F=[13,14,15,16];
+ $('#famChips').innerHTML=F.map(g=>`<button class="chip" data-g="${g}">المجموعة ${AR(g)}: ${G[g].name}</button>`).join('');
+ const show=g=>{$$('#famChips .chip').forEach(c=>c.setAttribute('aria-pressed',+c.dataset.g===g));
+  $('#famBox').innerHTML=`<p style="margin-top:0">${G[g].info}</p><div class="sorts">${G[g].el.map(e=>`<div class="row" style="gap:10px;align-items:flex-start"><span class="el ${e[3]}" style="width:52px;flex:none;cursor:default"><small>${e[2]}</small><b>${e[0]}</b></span><span><b>${e[1]}</b> <span class="mut" style="font-size:14px">(${CL[e[3]]})</span><br>${e[4]}</span></div>`).join('')}</div>`};
+ $$('#famChips .chip').forEach(c=>c.onclick=()=>show(+c.dataset.g));show(14);
+ let s=`<defs><linearGradient id="cg" x1="1" x2="0"><stop offset="0" stop-color="#f5d34a"/><stop offset=".5" stop-color="#8ccf7e"/><stop offset="1" stop-color="#6fa8e8"/></linearGradient></defs><rect x="20" y="20" width="560" height="26" rx="13" fill="url(#cg)"/>`;
+ s+=T(510,72,'لافلزات: توصيل ضعيف',12,'currentColor')+T(300,72,'أشباه موصلات (Si ،Ge)',12,'currentColor')+T(90,72,'فلزات: توصيل جيد',12,'currentColor');
+ $('#semiSvg').innerHTML=s;$('#semiSvg').style.color='var(--ink)';
+}
+
+/* salt maker */
+{
+ const M=[['Li','الليثيوم'],['Na','الصوديوم'],['K','البوتاسيوم']],H=[['F','الفلور','فلوريد',4],['Cl','الكلور','كلوريد',3],['Br','البروم','بروميد',2],['I','اليود','يوديد',1]];
+ let m=1,h=1,done=false;
+ $('#sMet').innerHTML=M.map((x,i)=>`<button class="chip" data-i="${i}">${x[1]}</button>`).join('');
+ $('#sHal').innerHTML=H.map((x,i)=>`<button class="chip" data-i="${i}">${x[1]}</button>`).join('');
+ const atom=(x,y,r,fill,sym)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" stroke="#334" stroke-width="2"/>`+T(x,y+6,sym,17,'#1b2230',700,'Readex Pro');
+ const draw=()=>{const mx=done?150:70,hx=done?210:290;let s='';
+  s+=`<g style="transition:all .6s">${atom(mx,95,34,'#6fa8e8',M[m][0])}${atom(hx,95,28,'#f5d34a',H[h][0])}</g>`;
+  if(done)s+=`<rect x="105" y="45" width="150" height="100" rx="20" fill="none" stroke="#e2562b" stroke-width="3" stroke-dasharray="6 5"/>`+T(180,175,'ملح: '+H[h][2]+' '+M[m][1],16,'#173f73');
+  else s+=T(180,100,'+',30,'#566072')+T(70,160,'فلز قلوي',13)+T(290,160,'هالوجين',13);
+  $('#saltSvg').innerHTML=s;
+  $$('#sMet .chip').forEach(c=>c.setAttribute('aria-pressed',+c.dataset.i===m));$$('#sHal .chip').forEach(c=>c.setAttribute('aria-pressed',+c.dataset.i===h));
+  $('#saltEq').innerHTML=`<bdi dir="ltr">${M[m][0]} + ${H[h][0]} → ${M[m][0]}${H[h][0]}</bdi>`;
+  $('#saltInfo').innerHTML=done?`تكوّن <b>${H[h][2]} ${M[m][1]}</b>، وهو ملح. ${m===1&&h===1?'هذا هو ملح الطعام!':''} نشاط ${H[h][1]}: ${'●'.repeat(H[h][3])}${'○'.repeat(4-H[h][3])}`:'اضغطي «ادمجي العنصرين».';
+ };
+ $$('#sMet .chip').forEach(c=>c.onclick=()=>{m=+c.dataset.i;done=false;draw()});$$('#sHal .chip').forEach(c=>c.onclick=()=>{h=+c.dataset.i;done=false;draw()});
+ $('#saltGo').onclick=()=>{done=true;draw()};draw();
+}
+
+/* neon */
+{
+ const N=[['He','الهيليوم','#ffe066','يتوهج <b>بلون أصفر</b>. ويُستخدم أيضًا في ملء البالونات ومناطيد الطقس لأنه أخف من الهواء ولا يشتعل.'],['Ne','النيون','#ff6a3d','يتوهج <b>بلون برتقالي مائل إلى الأحمر</b>، وهو الأشهر في اللوحات الإعلانية.'],['Ar','الأرجون','#8a7dff','يتوهج <b>بلون أزرق بنفسجي</b>. وهو أكثر الغازات النبيلة توافرًا، ويُستخدم مع النيتروجين في المصابيح لحفظ الفتيل من الاحتراق.']];
+ $('#gasChips').innerHTML=N.map((n,i)=>`<button class="chip" data-i="${i}">${n[1]} <bdi dir="ltr">${n[0]}</bdi></button>`).join('')+`<button class="chip" data-i="-1">أطفئي التيار</button>`;
+ const show=i=>{$$('#gasChips .chip').forEach(c=>c.setAttribute('aria-pressed',+c.dataset.i===i));const c=i<0?'#3a4252':N[i][2];
+  $('#neonSvg').innerHTML=`<defs><filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="${i<0?0:6}" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><text x="300" y="112" text-anchor="middle" font-family="Readex Pro" font-size="84" font-weight="500" fill="none" stroke="${c}" stroke-width="5" filter="url(#glow)" direction="ltr">welcome</text><text x="300" y="155" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="14" fill="#9aa4b5">${i<0?'لا يمرّ تيار كهربائي':'يمرّ تيار كهربائي في أنبوب '+N[i][1]}</text>`;
+  $('#gasInfo').innerHTML=i<0?'بلا تيار كهربائي لا يتوهج الغاز.':`<b>${N[i][1]}:</b> ${N[i][3]}`};
+ $$('#gasChips .chip').forEach(c=>c.onclick=()=>show(+c.dataset.i));show(1);
+}
+
+/* sorter */
+{
+ const OPT=['فلز','شبه فلز','لافلز'],K={m:0,s:1,n:2};
+ const ST=['Na','B','C','Si','Sn','N','S','At','Al','Ne'].map(s=>{const e=ALL[s].e;return [`${e[1]} <bdi dir="ltr">(${s})</bdi>`,K[e[3]],`المجموعة ${AR(ALL[s].g)}.`]});
+ let r=0,d=0;
+ $('#sortBox').innerHTML=ST.map((s,i)=>`<div class="card sort" data-i="${i}"><span>${s[0]}</span><div class="opts">${OPT.map((o,j)=>`<button class="chip" data-j="${j}">${o}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
+ $$('#sortBox .sort').forEach(row=>{const a=ST[row.dataset.i][1];row.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(row.dataset.done)return;row.dataset.done=1;d++;const ok=+b.dataset.j===a;if(ok)r++;
+  b.classList.add(ok?'right':'wrong');if(!ok)row.querySelector(`[data-j="${a}"]`).classList.add('right');row.classList.add(ok?'ok':'bad');const fb=row.querySelector('.fb');fb.hidden=false;fb.textContent=(ok?'صحيح. ':`الإجابة: ${OPT[a]}. `)+ST[row.dataset.i][2];
+  if(d===ST.length)$('#sortScore').textContent=`صنّفتِ صحيحًا ${AR(r)} من ${AR(ST.length)}.`})});
+}
+
+/* quiz */
+{
+ const Q=[
+  ['أين تقع العناصر الممثلة في الجدول الدوري؟',['في المجموعتين ١ و٢ والمجموعات ١٣–١٨','في المجموعات ٣–١٢ فقط','في الدورة الأولى فقط'],0,'المجموعات ٣–١٢ ليست من العناصر الممثلة.'],
+  ['لماذا توجد عناصر المجموعتين ١ و٢ في الطبيعة متحدة دائمًا مع عناصر أخرى؟',['بسبب ميلها إلى الاتحاد بعناصر أخرى','لأنها غازات خاملة','لأن كثافتها عالية جدًّا'],0,'فهي عناصر نشطة.'],
+  ['كيف يتغير نشاط الفلزات القلوية كلما انتقلنا إلى أسفل المجموعة ١؟',['يزداد','يقل','لا يتغير'],0,'لذا البوتاسيوم أنشط من الصوديوم، والصوديوم أنشط من الليثيوم.'],
+  ['أيّ العبارات صحيحة عن الفلزات القلوية الأرضية مقارنة بالقلوية؟',['أقل نشاطًا وأكثر كثافة وصلابة','أكثر نشاطًا وأقل كثافة','لافلزات غازية'],0,'ودرجات انصهارها أعلى أيضًا.'],
+  ['ما العنصر شبه الفلز في عائلة البورون؟',['البورون','الألومنيوم','الجاليوم'],0,'بقية عناصر المجموعة فلزات.'],
+  ['ما أشباه الموصلات؟',['مواد توصل الكهرباء بدرجة أقل من الفلزات وأكثر من اللافلزات','مواد لا توصل الكهرباء أبدًا','فلزات توصل الكهرباء أفضل من غيرها'],0,'مثل السليكون والجرمانيوم في رقاقات الحاسوب.'],
+  ['ما العنصران اللافلزيان الضروريان للمخلوقات الحية في أعلى المجموعة ١٥؟',['النيتروجين والفوسفور','الكبريت والسيلينيوم','الزرنيخ والأنتيمون'],0,'يدخلان في تركيب المواد الحيوية والأسمدة.'],
+  ['ماذا يعني اسم «الهالوجينات»؟',['مكوّنات الأملاح','الغازات الخاملة','حاملات الضوء'],0,'فهي تكوّن أملاحًا مع الفلزات القلوية.'],
+  ['لماذا نادرًا ما تتحد الغازات النبيلة مع عناصر أخرى؟',['لأن نشاطها قليل جدًّا','لأنها فلزات صلبة','لأنها أنشط العناصر'],0,'لذلك توجد في الطبيعة منفردة.']];
+ const order=Q.map(q=>{const o=q[1].map((t,i)=>[t,i]);for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}return o});
+ let first=0,done=0;
+ $('#quizBox').innerHTML=Q.map((q,i)=>`<div class="card q" data-i="${i}"><p>${AR(i+1)}. ${q[0]}</p><div class="chips">${order[i].map(o=>`<button class="chip" data-j="${o[1]}">${o[0]}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
+ $$('#quizBox .q').forEach(card=>{const q=Q[card.dataset.i];let tries=0,solved=false;
+  card.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(solved||b.classList.contains('wrong'))return;tries++;const ok=+b.dataset.j===q[2];const fb=card.querySelector('.fb');fb.hidden=false;
+   if(ok){solved=true;b.classList.add('right');card.classList.remove('bad');card.classList.add('ok');if(tries===1)first++;done++;fb.innerHTML=`<b>${tries===1?'أحسنتِ.':'صحيح الآن.'}</b> ${q[3]}`;
+    if(done===Q.length){const pct=Math.round(first/Q.length*100);$('#quizEnd').hidden=false;$('#quizScore').textContent=`${AR(first)} / ${AR(Q.length)}`;$('#quizMsg').textContent=`أصبتِ من المحاولة الأولى في ${AR(first)} أسئلة (${AR(pct)}٪). ${pct>=80?'عمل رائع!':'راجعي الأقسام التي أخطأتِ فيها.'}`;
+     if(!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:pct,tasks:Q.length},'*')}catch(e){}}}}
+   else{b.classList.add('wrong');card.classList.add('bad');fb.innerHTML='<b>حاولي مرة أخرى.</b>'}})});
+}
+
+/* book questions */
+{
+ const B=[['١. قارني بين عناصر المجموعة ١ وعناصر المجموعة ١٧.','عناصر المجموعة ١ فلزات (ما عدا الهيدروجين) لامعة وصلبة وكثافتها منخفضة، أما عناصر المجموعة ١٧ فلافلزات ما عدا الأستاتين (شبه فلز). وتتشابهان في أن كلتيهما نشطة جدًّا، وتتحدان معًا لتكوين الأملاح، مثل كلوريد الصوديوم. ويزداد نشاط المجموعة ١ إلى أسفل، بينما يقل نشاط الهالوجينات من الفلور إلى اليود.'],
+  ['٢. اذكري استخدامين لعنصر واحد من كل مجموعة من مجموعات العناصر الممثلة.','أمثلة: الصوديوم (ملح الطعام، ضروري للجسم)، المغنيسيوم (يوجد في كلوروفيل النباتات الخضراء)، الألومنيوم (علب المشروبات، هياكل الطائرات)، السليكون (الزجاج، رقاقات الحاسوب)، النيتروجين (الأمونيا للأسمدة، والتبريد)، الأكسجين (التنفس، الاشتعال)، الكلور (تعقيم المسابح، ملح الطعام)، النيون (اللوحات الإعلانية) والهيليوم (البالونات، مناطيد الطقس).'],
+  ['٣. حدّدي المجموعة التي لا تتحد عناصرها مع عناصر أخرى.','المجموعة ١٨ (الغازات النبيلة)؛ فهي توجد منفردة، ونادرًا ما تتحد مع غيرها لقلة نشاطها.'],
+  ['٤. التفكير الناقد: هل تتوقعين أن يتحد الفرانسيوم مع الماء بشكل أكبر من السيزيوم أم أقل؟','أكبر؛ لأن الفرانسيوم يقع أسفل السيزيوم في المجموعة ١، ونشاط الفلزات القلوية يزداد كلما انتقلنا إلى أسفل المجموعة.'],
+  ['٥. توقّعي: ما قابلية الأستاتين لتكوين الملح مقارنة بباقي عناصر المجموعة ١٧؟ وهل هناك نمط لنشاط عناصرها؟','نعم، هناك نمط: يقل النشاط من الفلور إلى الكلور فالبروم ثم اليود، أي كلما انتقلنا إلى أسفل المجموعة. لذا نتوقع أن تكون قابلية الأستاتين لتكوين الملح أقل من بقية الهالوجينات.']];
+ $('#bookQ').innerHTML=B.map(b=>`<div class="card"><b>${b[0]}</b><details class="reveal"><summary>الإجابة</summary><p style="margin:0">${b[1]}</p></details></div>`).join('');
+}
+}
+</script>
+</body>
+</html>
