@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>البناء الضوئي</title>
+<meta name="claude:search" content="درس أحياء تفاعلي مختصر باللغة العربية عن البناء الضوئي: معادلته ومرحلتاه، وتركيب البلاستيدة الخضراء، والأصباغ وطيف امتصاصها، ونقل الإلكترون والأسموزية الكيميائية، وحلقة كالفن، ونباتات C4 و CAM. تحرّك الطالبة طول الموجة على طيف الامتصاص، وتتبّع الإلكترون عبر غشاء الثايلاكويد، وتدير حلقة كالفن خطوة خطوة، ثم تجيب عن أسئلة التقويم. صفحة بأخضر البلاستيدات وذهبي الشمس.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* IDEA: الضوء يدخل البلاستيدة الخضراء ويخرج سكرًا — أخضر للبلاستيدة، ذهبي للضوء، بنفسجي لـ ATP، أزرق لـ NADPH */
+:root{color-scheme:light dark;--bg:light-dark(#f4f7ef,#0f140f);--card:light-dark(#fff,#18201a);--ink:light-dark(#1b2418,#e6eee0);--mut:light-dark(#55604f,#a9b5a2);--line:light-dark(#d8e0cf,#2f3b2f);--g:light-dark(#2e7d32,#7fd282);--g2:light-dark(#1b4d1e,#c0ecc1);--gl:light-dark(#e3f1df,#1a2b1c);--acc:light-dark(#b86e00,#ffbf5a);--atp:light-dark(#6a3fb0,#c4a6ff);--nad:light-dark(#1f63b8,#8cc0ff);--ok:light-dark(#1f7a3a,#6fd27a);--no:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:1.25;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(26px,4vw,34px);color:var(--g2)}h3{font-size:20px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1040px;margin:auto}.alt{background:light-dark(#e8f0e0,#131b13)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.btn{font:600 16px "IBM Plex Sans Arabic",sans-serif;min-height:44px;padding:8px 18px;border-radius:12px;border:1.5px solid var(--g);background:var(--g);color:light-dark(#fff,#0f140f);cursor:pointer}
+.btn.o{background:transparent;color:var(--g)}.btn:disabled{opacity:.45;cursor:default}
+button:focus-visible,[tabindex]:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.mut{color:var(--mut)}.tag{display:inline-block;font-size:14px;background:var(--gl);color:var(--g2);border-radius:99px;padding:2px 12px}.note{font-size:14px;color:var(--mut)}
+.fig svg{display:block;width:100%;height:auto;color:var(--ink)}.fig .bx{fill:var(--card);stroke:var(--line)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:start}
+.chips,.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.chips{margin:8px 0}
+.chip{min-height:44px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:15px "IBM Plex Sans Arabic";cursor:pointer}
+.chip[aria-pressed=true] .mut{color:inherit}
+.chip[aria-pressed=true]{background:var(--g);border-color:var(--g);color:light-dark(#fff,#0f140f)}
+.chip.right{background:var(--ok);border-color:var(--ok);color:light-dark(#fff,#0f140f)}.chip.wrong{background:var(--no);border-color:var(--no);color:#fff}
+.info{background:var(--gl);border-radius:14px;padding:12px 14px;margin-top:10px;min-height:70px}
+.reveal{margin-top:10px}.reveal summary{cursor:pointer;color:var(--g);font-weight:600;min-height:44px;display:flex;align-items:center}
+.hot{cursor:pointer}.hot.on>*{stroke:#ffb300!important;stroke-width:4!important}
+.lab{display:grid;gap:16px;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center}
+@media(max-width:780px){.lab{grid-template-columns:1fr}}
+bdi.l{direction:ltr;unicode-bidi:isolate}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(180deg,light-dark(#d9efc9,#16281a),var(--bg));padding-bottom:0}
+.hero h1{font-size:clamp(32px,6vw,50px);color:var(--g2);line-height:1.1}
+.hero p{max-width:64ch;margin:0}
+nav.scroll{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
+@media(min-width:900px){nav.scroll{justify-content:center;flex-wrap:wrap}}
+</style>
+<header class="band hero">
+  <div class="wrap" style="display:grid;gap:8px">
+    <span class="tag">الأحياء · الدرس <bdi class="l">5-2</bdi></span>
+    <h1>البناء الضوئي<br><span style="font-size:.5em;color:var(--mut)">Photosynthesis</span></h1>
+    <p><b>الفكرة الرئيسة:</b> تتحوّل الطاقة الضوئية بعد امتصاصها إلى طاقة كيميائية في أثناء عملية البناء الضوئي. تتبّعي في هذا الدرس رحلة الضوء من الورقة إلى جزيء السكر.</p>
+    <div class="fig"><svg id="heroSvg" viewBox="0 0 900 240" role="img" aria-label="الشمس ترسل الضوء إلى ورقة، يدخلها ثاني أكسيد الكربون والماء، ويخرج منها الجلوكوز والأكسجين"></svg></div>
+  </div>
+</header>
+<nav class="scroll" aria-label="أقسام الدرس">
+  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#process">العملية</a><a href="#chloro">البلاستيدة</a><a href="#pig">الأصباغ</a><a href="#etc">نقل الإلكترون</a><a href="#calvin">حلقة كالفن</a><a href="#alt">مسارات بديلة</a><a href="#lab">تجربة <bdi class="l">5-2</bdi></a><a href="#quiz">التقويم</a>
+</nav>
+
+<style>
+.goals{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.goals a{display:block;text-decoration:none;color:inherit}.goals b{display:block;color:var(--acc);font-family:"Readex Pro";font-size:15px}
+</style>
+<section class="band" id="goals"><div class="wrap">
+  <h2>الأهداف</h2>
+  <p class="mut">بعد هذا الدرس ستكونين قادرة على أن:</p>
+  <div class="goals">
+    <a class="card" href="#process"><b>الهدف الأول</b>تلخّصي مرحلتي عملية البناء الضوئي.</a>
+    <a class="card" href="#chloro"><b>الهدف الثاني</b>توضّحي وظيفة البلاستيدة الخضراء في أثناء التفاعلات الضوئية.</a>
+    <a class="card" href="#etc"><b>الهدف الثالث</b>تصفي عملية نقل الإلكترونات وترسميها.</a>
+  </div>
+</div></section>
+
+<style>
+.flips{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}
+.flip{perspective:900px;border:0;background:none;padding:0;min-height:170px;cursor:pointer;font:inherit;color:inherit;text-align:start}
+.flip .in{position:relative;display:block;height:100%;min-height:170px;transition:transform .5s;transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;padding:16px;display:flex;flex-direction:column;justify-content:center;gap:4px;border:1px solid var(--line)}
+.flip .f{background:var(--card)}.flip .f strong{font-family:"Readex Pro";font-size:19px;color:var(--g2)}.flip .f i{font-style:normal;color:var(--mut);font-size:14px;direction:ltr;text-align:end}
+.flip .b{background:var(--gl);transform:rotateY(180deg);font-size:15px;line-height:1.6}
+.flip.rev .f{background:light-dark(#fdeccf,#2e2410)}
+</style>
+<section class="band alt" id="vocab"><div class="wrap">
+  <h2>المفردات</h2>
+  <p class="mut">اضغطي على كل بطاقة لتقلبيها. البطاقتان البرتقاليتان مراجعة ومفردة أكاديمية.</p>
+  <div class="flips" id="flips"></div>
+</div></section>
+
+<style>
+.eq{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;direction:ltr;font:600 22px "Readex Pro";margin:8px 0}
+.eq .chip{font:600 20px "Readex Pro"}.eq span{color:var(--mut)}
+.atoms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px;text-align:center}
+.atoms div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px}
+.atoms b{display:block;font:700 22px "Readex Pro";color:var(--g)}
+</style>
+<section class="band" id="process"><div class="wrap">
+  <h2>عملية البناء الضوئي</h2>
+  <p><b>الربط مع الحياة:</b> البطارية تحوّل الطاقة الكيميائية إلى كهربائية، والمذياع يحوّل الكهربائية إلى موجات صوتية. وبطريقة مشابهة تحوّل المخلوقات ذاتية التغذي، ومنها النباتات، <b>الطاقة الضوئية إلى طاقة كيميائية</b> تصنع بها السكر.</p>
+  <div class="card">
+    <h3>المعادلة الكيميائية</h3>
+    <p class="mut" style="margin-top:0">اضغطي على أي جزيء لتعرفي دوره، ثم عدّي الذرات في الطرفين.</p>
+    <div class="eq" id="eq"></div>
+    <div class="info" id="eqInfo" aria-live="polite">الضوء والكلوروفيل فوق السهم: الضوء مصدر الطاقة، والكلوروفيل يمتصه.</div>
+    <div class="row" style="margin-top:10px"><button class="btn o" id="atomBtn">عدّي الذرات</button></div>
+    <div class="atoms" id="atoms" hidden></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>مرحلتان مترابطتان</h3>
+    <p class="mut" style="margin-top:0">اختاري مرحلة لتري ما يدخل فيها وما يخرج منها، ولاحظي ما تتبادله المرحلتان.</p>
+    <div class="chips" id="phChips"></div>
+    <div class="fig"><svg id="phSvg" viewBox="0 0 720 300" role="img" aria-label="التفاعلات الضوئية تنتج ATP و NADPH تستخدمهما حلقة كالفن، وتعيد إليها ADP و NADP+"></svg></div>
+    <div class="info" id="phInfo" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="chloro"><div class="wrap">
+  <h2>البلاستيدات الخضراء Chloroplasts</h2>
+  <p>عضيات كبيرة تشبه القرص، توجد بشكل رئيس في خلايا الأوراق، وتمتص الطاقة الضوئية. فيها جزءان ضروريان للبناء الضوئي: <b>الثايلاكويدات</b> التي تترتب في رزم تسمى <b>الغرانا</b>، و<b>الحشوة (اللُّحمة)</b> التي تملأ ما حولها.</p>
+  <div class="card">
+    <div class="chips" id="zoomChips"></div>
+    <div class="lab">
+      <div class="fig"><svg id="chSvg" viewBox="0 0 480 300" role="img" aria-label="رسم للبلاستيدة الخضراء: الغشاء الخارجي والداخلي والغرانا والثايلاكويد والحشوة"></svg></div>
+      <div>
+        <p class="mut" style="margin:0">اضغطي على أجزاء البلاستيدة، أو اختاري مرحلة لتري أين تحدث:</p>
+        <div class="chips" id="chPhase"></div>
+        <div class="info" id="chInfo" aria-live="polite">اختاري جزءًا.</div>
+      </div>
+    </div>
+  </div>
+  <details class="reveal card"><summary>ماذا قرأتِ؟ ميّزي بين الثايلاكويد والحشوة.</summary><p style="margin:0">الثايلاكويد أغشية مسطحة تشبه الكيس تترتب في رزم (غرانا)، وفيها الأصباغ وتحدث فيها <b>التفاعلات الضوئية</b>. أما الحشوة فسائل يملأ الفراغات المحيطة بالغرانا، وتحدث فيها <b>حلقة كالفن</b> (التفاعلات اللاضوئية).</p></details>
+</div></section>
+
+<style>
+.spec{height:22px;border-radius:8px;background:linear-gradient(90deg,#7a00c8,#2a3cff 18%,#00a6ff 30%,#00c853 45%,#ffe600 58%,#ff9800 70%,#ff1a1a 88%,#a00000);direction:ltr}
+input[type=range]{width:100%;accent-color:var(--g);min-height:44px;direction:ltr}
+.bars{display:grid;gap:6px;margin-top:8px}
+.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3em;gap:8px;align-items:center;font-size:15px}
+.bar i{display:block;height:14px;border-radius:7px;transition:width .3s}
+.bar .tr{background:var(--line);border-radius:7px}
+</style>
+<section class="band" id="pig"><div class="wrap">
+  <h2>الأصباغ Pigments</h2>
+  <p>الأصباغ جزيئات ملونة تمتص الضوء، وتوجد في أغشية الثايلاكويد. تمتص الأصباغ المختلفة أطوالًا موجية محددة من الضوء. أهمها <b>الكلوروفيل (a)</b> و<b>الكلوروفيل (b)</b>، ومعها أصباغ إضافية مثل <b>الكاروتينات</b>.</p>
+  <div class="card">
+    <h3>الشكل <bdi class="l">5-6</bdi>: طيف الامتصاص</h3>
+    <p class="mut" style="margin-top:0">حرّكي المؤشر على ألوان الطيف، واضغطي على اسم صبغة لإخفائها أو إظهارها.</p>
+    <div class="chips" id="pgChips"></div>
+    <div class="fig"><svg id="pgSvg" viewBox="0 0 600 270" role="img" aria-label="منحنيات امتصاص الكلوروفيل a و b والكاروتينات بين 400 و 700 نانومتر"></svg></div>
+    <label for="wl" class="note">الطول الموجي: <b id="wlv"></b></label>
+    <input type="range" id="wl" min="400" max="700" step="5" value="450">
+    <div class="bars" id="pgBars"></div>
+    <div class="info" id="pgInfo" aria-live="polite"></div>
+    <p class="note" style="margin:6px 0 0">المنحنيات مبسّطة وقيمها تقريبية لتوضيح أماكن القمم، وليست قياسات من الكتاب.</p>
+  </div>
+  <div class="two" style="margin-top:16px">
+    <div class="card">
+      <h3>لماذا تتلوّن الأوراق في الخريف؟</h3>
+      <p style="margin-top:0">الكلوروفيل أكثر الأصباغ شيوعًا ووفرة فيطغى عليها. حرّكي المؤشر لتحلّلي الكلوروفيل كما يحدث في الخريف (الشكل <bdi class="l">5-7</bdi>):</p>
+      <div class="fig"><svg id="leafSvg" viewBox="0 0 300 170" role="img" aria-label="ورقة يتغيّر لونها من الأخضر إلى البرتقالي"></svg></div>
+      <label for="chl" class="note">كمية الكلوروفيل في الورقة: <b id="chlv"></b></label>
+      <input type="range" id="chl" min="0" max="100" value="100">
+      <p id="leafTxt" aria-live="polite" style="margin:0"></p>
+    </div>
+    <details class="card reveal" style="margin:0"><summary>كوّني فرضية: إذا لم يحتوِ النبات على الكلوروفيل b، فما أثر ذلك في امتصاص الضوء؟</summary>
+      <p style="margin:0">جرّبي إخفاء «كلوروفيل b» في الرسم. سيقل امتصاص النبات للضوء في المنطقة الزرقاء (قرب 450–470 nm) وجزء من المنطقة البرتقالية الحمراء (قرب 640 nm)، فتقل الطاقة الضوئية التي يحصل عليها، ويقل غالبًا معدل البناء الضوئي.</p>
+    </details>
+  </div>
+</div></section>
+
+<style>
+.steps{display:flex;gap:6px;flex-wrap:wrap}
+.steps .chip{font-family:"Readex Pro";min-width:44px}
+.tally{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.tally span{border-radius:99px;padding:2px 12px;font-size:15px;border:1px solid var(--line);background:var(--card)}
+</style>
+<section class="band alt" id="etc"><div class="wrap">
+  <h2>المرحلة الأولى: التفاعلات الضوئية ونقل الإلكترون</h2>
+  <p>يتميّز غشاء الثايلاكويد بمساحة سطح كبيرة تتسع لأعداد كبيرة من نواقل الإلكترون، وفيه نوعان من البروتينات المعقّدة يسميان <b>النظامين الضوئيين I و II</b>، يحتويان أصباغًا تمتص الضوء.</p>
+  <div class="card">
+    <h3>الشكل <bdi class="l">5-8</bdi>: تتبّعي الإلكترون</h3>
+    <div class="steps" id="etSteps"></div>
+    <div class="fig" style="margin-top:8px"><svg id="etSvg" viewBox="0 0 760 340" role="img" aria-label="غشاء الثايلاكويد: النظام الضوئي الثاني ونواقل الإلكترون والنظام الضوئي الأول والفيرودوكسين وإنزيم بناء ATP"></svg></div>
+    <div class="tally" id="etTally"></div>
+    <div class="info" id="etInfo" aria-live="polite"></div>
+    <div class="row" style="margin-top:10px"><button class="btn" id="etNext">الخطوة التالية</button><button class="btn o" id="etReset">من جديد</button></div>
+  </div>
+  <details class="reveal card"><summary>ماذا قرأتِ؟ لخّصي وظيفة الماء في أثناء الأسموزية الكيميائية.</summary><p style="margin:0">يتحلّل جزيء الماء فيوفّر <b>الإلكترونات</b> التي تعوّض ما فقده النظام الضوئي II لتبدأ سلسلة نقل الإلكترون، ويوفّر كذلك <b>البروتونات H<sup>+</sup></b> التي تتراكم داخل الثايلاكويد، ثم تتدفق عبر إنزيم بناء ATP إلى الحشوة فيتكوّن ATP. ويخرج الأكسجين ناتجًا غير مستخدم.</p></details>
+</div></section>
+
+<section class="band" id="calvin"><div class="wrap">
+  <h2>المرحلة الثانية: حلقة كالفن Calvin Cycle</h2>
+  <p>جزيئات ATP و NADPH تحمل طاقة كبيرة لكنها غير مستقرة بما يكفي لتخزينها مددًا طويلة؛ لذا تُخزَّن الطاقة في جزيئات عضوية مثل الجلوكوز في <b>حلقة كالفن</b>، وهي تفاعلات لا تعتمد على الضوء وتحدث في الحشوة.</p>
+  <div class="card">
+    <h3>الشكل <bdi class="l">5-9</bdi>: أديري الحلقة</h3>
+    <div class="steps" id="cvSteps"></div>
+    <div class="lab" style="margin-top:8px">
+      <div class="fig"><svg id="cvSvg" viewBox="-30 0 500 400" role="img" aria-label="حلقة كالفن بخطواتها الأربع"></svg></div>
+      <div>
+        <div class="info" id="cvInfo" aria-live="polite" style="margin-top:0"></div>
+        <div class="tally" id="cvTally"></div>
+        <div class="row" style="margin-top:10px"><button class="btn" id="cvNext">الخطوة التالية</button><button class="btn o" id="cvReset">من جديد</button></div>
+      </div>
+    </div>
+    <p class="note" style="margin:10px 0 0">إنزيم روبيسكو من أهم الإنزيمات الحيوية لأنه يحوّل CO<sub>2</sub> غير العضوي إلى جزيئات عضوية؛ لذا يظهر هنا عند تثبيت الكربون في الخطوة الأولى. (ورد اسمه في نص الكتاب ضمن الخطوة الرابعة.)</p>
+  </div>
+  <details class="reveal card"><summary>حدّدي المركب الذي يخزّن الطاقة في نهاية حلقة كالفن.</summary><p style="margin:0">جليسر ألدهايد 3-الفوسفات <b>(G3P)</b>؛ يخرج جزيئان منه من الحلقة لبناء الجلوكوز والفركتوز والنشا وغيرها من المركبات العضوية.</p></details>
+  <h3 style="margin-top:22px">نشاط: تفاعلات ضوئية أم حلقة كالفن؟</h3>
+  <div class="sorts" id="phSort"></div>
+  <p class="status" id="phScore" aria-live="polite"></p>
+</div></section>
+
+<style>
+.sorts{display:grid;gap:10px}
+.sort{display:grid;gap:8px;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+@media(max-width:680px){.sort{grid-template-columns:1fr}}
+.sort .opts{display:flex;gap:6px;flex-wrap:wrap}.sort.ok{border-color:var(--ok)}.sort.bad{border-color:var(--no)}.sort .fb{grid-column:1/-1;font-size:15px;margin:0}
+.status{font-weight:600}
+.meter{display:grid;grid-template-columns:7em minmax(0,1fr);gap:8px;align-items:center;font-size:15px;margin-top:6px}
+.meter .tr{background:var(--line);border-radius:7px;height:14px}.meter i{display:block;height:14px;border-radius:7px;background:var(--nad);transition:width .4s}
+.facts{margin:8px 0 0;padding-inline-start:20px}
+</style>
+<section class="band alt" id="alt"><div class="wrap">
+  <h2>مسارات بديلة Alternative Pathways</h2>
+  <p>في البيئات الجافة والحارة تفقد النباتات كميات كبيرة من الماء، فيقل البناء الضوئي. وقد وهب الله سبحانه وتعالى نباتات المناخات القاسية مسارات بديلة تمكّنها من تحويل أكبر قدر من الطاقة.</p>
+  <div class="card">
+    <div class="chips" id="altPlant"></div>
+    <div class="chips" id="altTime"></div>
+    <div class="lab">
+      <div class="fig"><svg id="altSvg" viewBox="0 0 420 260" role="img" aria-label="ثغر في ورقة نبات مفتوح أو مغلق، مع دخول ثاني أكسيد الكربون وخروج بخار الماء"></svg></div>
+      <div>
+        <div class="info" id="altInfo" aria-live="polite" style="margin-top:0"></div>
+        <div class="meter"><span>فقد الماء</span><div class="tr"><i id="altWater"></i></div></div>
+        <p class="note" style="margin:6px 0 0">طول الشريط توضيحي للمقارنة فقط.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="lab"><div class="wrap">
+  <h2>تجربة <bdi class="l">5-2</bdi>: ملاحظة البلاستيدات الخضراء</h2>
+  <div class="two">
+    <div class="card">
+      <p style="margin-top:0"><b>كيف تبدو البلاستيدات الخضراء؟</b> تعتمد معظم الأنظمة البيئية والمخلوقات الحية على هذه العُضيات الصغيرة جدًّا.</p>
+      <ol style="margin:0;padding-inline-start:22px">
+        <li>املئي بطاقة السلامة في دليل التجارب العملية.</li>
+        <li>لاحظي شرائح خلايا نباتية وأخرى للطحالب الخضراء بالمجهر المركب.</li>
+        <li>حدّدي البلاستيدات الخضراء في الخلايا التي تلاحظينها.</li>
+        <li>اعملي جدول بيانات لملاحظاتك، وارسمي البلاستيدات داخل الخلايا.</li>
+      </ol>
+    </div>
+    <details class="card reveal" style="margin:0"><summary>التحليل: إجابات مقترحة</summary>
+      <p><b>١. قارني بين خصائص البلاستيدات الخضراء في الخلايا المختلفة.</b> في خلايا ورقة النبات تظهر بلاستيدات كثيرة صغيرة قرصية أو بيضية، موزّعة قرب جدار الخلية. وقد يختلف شكلها وعددها في الطحالب الخضراء؛ ففي بعضها بلاستيدة كبيرة على شكل شريط حلزوني أو كأس. تختلف الإجابة حسب الشرائح المستخدمة.</p>
+      <p style="margin:0"><b>٢. كوّني فرضية: لماذا تختلف أوراق النبات الخضراء في لونها؟</b> لاختلاف كمية الكلوروفيل وأنواع الأصباغ الإضافية (مثل الكاروتينات) وكميتها في الأوراق، وقد يختلف عدد البلاستيدات الخضراء في خلاياها.</p>
+    </details>
+  </div>
+</div></section>
+
+<style>
+.sum{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:0 0 18px;padding:0;list-style:none}
+.sum li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.q{margin-bottom:12px}.q p{margin:0 0 8px;font-weight:600}.q .fb{font-weight:400;font-size:15px;margin:8px 0 0}
+.q.ok{border-color:var(--ok)}.q.bad{border-color:var(--no)}
+.score{font:700 clamp(28px,5vw,40px) "Readex Pro";color:var(--g)}
+</style>
+<section class="band alt" id="quiz"><div class="wrap">
+  <h2>التقويم <bdi class="l">5-2</bdi></h2>
+  <h3>الخلاصة</h3>
+  <ul class="sum">
+    <li>تحتوي النباتات على بلاستيدات خضراء وأصباغ تمتص الضوء، وتحوّل الطاقة الضوئية إلى طاقة كيميائية.</li>
+    <li>تمر عملية البناء الضوئي بمرحلتين تضمّان تفاعلات ضوئية وحلقة كالفن.</li>
+    <li>في التفاعلات الضوئية تمتص المخلوقات ذاتية التغذي الطاقة الضوئية وتحوّلها إلى طاقة كيميائية في صورة ATP و NADPH.</li>
+    <li>في حلقة كالفن تُستخدم الطاقة المخزنة في ATP و NADPH لإنتاج الكربوهيدرات ومنها الجلوكوز.</li>
+  </ul>
+  <p class="mut">أجيبي عن الأسئلة. تُحسب الدرجة من المحاولة الأولى في كل سؤال.</p>
+  <div id="quizBox"></div>
+  <div class="card" id="quizEnd" hidden style="text-align:center"><div class="score" id="quizScore"></div><p id="quizMsg" style="margin:0"></p></div>
+  <h3 style="margin-top:22px">أسئلة الكتاب: إجابات مقترحة</h3>
+  <div class="two" id="bookQ"></div>
+</div></section>
+
+<footer class="band" style="padding-top:0"><div class="wrap note">مصدر المحتوى: كتاب الأحياء، الدرس <bdi class="l">5-2</bdi> «البناء الضوئي» (الصفحات 127–134). الرسوم تخطيطية وليست بمقياس حقيقي.</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const noAnim=s=>RM?s.replace(/<animate[^>]*\/>|<animateMotion[\s\S]*?<\/animateMotion>/g,''):s;
+const T=(x,y,t,fs=14,fill='currentColor',w=600)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="${fs}" font-weight="${w}" fill="${fill}">${t}</text>`;
+const TL=(x,y,t,fs=14,fill='currentColor')=>`<text x="${x}" y="${y}" text-anchor="middle" direction="ltr" font-family="Readex Pro" font-size="${fs}" font-weight="600" fill="${fill}">${t}</text>`;
+const sun=(cx,cy,r)=>`<g>${[...Array(12)].map((_,i)=>{const a=i*Math.PI/6;return `<path d="M${cx+Math.cos(a)*(r+6)} ${cy+Math.sin(a)*(r+6)} L${cx+Math.cos(a)*(r+16)} ${cy+Math.sin(a)*(r+16)}" stroke="#f5b400" stroke-width="5" stroke-linecap="round"/>`}).join('')}<circle cx="${cx}" cy="${cy}" r="${r}" fill="#ffc531" stroke="#e39a00" stroke-width="3"/></g>`;
+const bolt=(x,y)=>`<path d="M${x} ${y} q-8 10 0 18 q8 8 0 18 q-8 8 0 16" stroke="#f5b400" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+const mk=(id,c)=>`<marker id="${id}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="${c}"/></marker>`;
+const press=(sel,attr,val)=>$$(sel).forEach(c=>c.setAttribute('aria-pressed',c.dataset[attr]===String(val)));
+
+/* hero */
+{
+ let s=`<defs>${mk('ha','#b86e00')}</defs>`+sun(90,90,40);
+ s+=`<path d="M145 100 L330 115" stroke="#f5b400" stroke-width="6" stroke-dasharray="14 10"><animate attributeName="stroke-dashoffset" from="48" to="0" dur="1.4s" repeatCount="indefinite"/></path>`;
+ s+=`<g transform="translate(450 120)"><path d="M-110 0 Q0 -90 110 0 Q0 90 -110 0Z" fill="#4caf50" stroke="#2e7d32" stroke-width="4"/><path d="M-110 0 H110" stroke="#2e7d32" stroke-width="3"/>${[-60,-20,20,60].map(x=>`<path d="M${x} 0 l22 -26 M${x} 0 l22 26" stroke="#2e7d32" stroke-width="2.5"/>`).join('')}</g>`;
+ s+=`<path d="M380 225 L410 180" stroke="#5d7a8c" stroke-width="4" marker-end="url(#ha)"/>`+TL(360,232,'6H₂O',17)+`<path d="M330 40 L380 70" stroke="#5d7a8c" stroke-width="4" marker-end="url(#ha)"/>`+TL(310,36,'6CO₂',17);
+ s+=`<path d="M575 120 L660 120" stroke="#b86e00" stroke-width="5" marker-end="url(#ha)"/>`;
+ s+=`<g transform="translate(740 105)"><polygon points="0,-38 33,-19 33,19 0,38 -33,19 -33,-19" fill="#ffe08a" stroke="#b86e00" stroke-width="3"/>${TL(0,6,'C₆H₁₂O₆',15,'#5a2c00')}</g>`;
+ s+=`<path d="M560 70 Q610 30 650 40" stroke="#5d7a8c" stroke-width="4" fill="none" marker-end="url(#ha)"/>`+TL(690,46,'6O₂',17);
+ s+=T(90,170,'ضوء الشمس',16)+T(450,236,'البلاستيدات في الورقة',15)+T(740,170,'جلوكوز',16);
+ $('#heroSvg').innerHTML=noAnim(s);
+}
+
+/* vocab */
+const VOC=[['الثايلاكويد','thylakoid','مجموعة من الأغشية المسطّحة تشبه الكيس داخل البلاستيدة الخضراء، تحدث فيها التفاعلات الضوئية.'],
+ ['الغرانا','grana','رزم متراصّة من الثايلاكويدات.'],
+ ['الحشوة (اللُّحمة)','stroma','سائل يملأ الفراغات المحيطة بالغرانا، وفيه تحدث حلقة كالفن.'],
+ ['الصبغة','pigment','جزيء ملوّن يمتص الضوء، ويوجد في أغشية الثايلاكويد.'],
+ ['ناقل الإلكترون NADP⁺','NADP⁺','جزيء يستقبل الإلكترونات من الفيرودوكسين في نهاية سلسلة نقل الإلكترون، فيتكوّن NADPH المخزّن للطاقة.'],
+ ['حلقة كالفن','Calvin cycle','المرحلة الثانية من البناء الضوئي؛ تُخزَّن فيها الطاقة في جزيئات عضوية مثل الجلوكوز، ولا تعتمد على الضوء.'],
+ ['إنزيم روبيسكو','rubisco','من أهم الإنزيمات الحيوية؛ يحوّل جزيئات CO₂ غير العضوية إلى جزيئات عضوية تستخدمها الخلية.'],
+ ['الكربوهيدرات (مراجعة)','carbohydrates','مركبات عضوية تحوي الكربون والهيدروجين والأكسجين فقط بنسب (1:2:1) بالترتيب.',1],
+ ['النقل (مفردة أكاديمية)','Transport','حمل شيء من مكان إلى آخر. تنقل جزيئات NADP⁺ الإلكترونات في أثناء البناء الضوئي.',1]];
+$('#flips').innerHTML=VOC.map(v=>`<button class="flip${v[3]?' rev':''}" aria-pressed="false"><span class="in"><span class="f"><strong>${v[0]}</strong><i>${v[1]}</i><span class="mut" style="font-size:13px">اضغطي للقلب</span></span><span class="b">${v[2]}</span></span></button>`).join('');
+$$('.flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+
+/* equation */
+{
+ const E=[['6CO₂','co2','<b>ثاني أكسيد الكربون (متفاعل):</b> يدخل من الهواء عبر الثغور، ويُثبَّت في حلقة كالفن.'],'+',
+  ['6H₂O','h2o','<b>الماء (متفاعل):</b> تمتصه الجذور، ويتحلل في التفاعلات الضوئية فيوفّر الإلكترونات والبروتونات H⁺.'],
+  ['→','ar','<b>فوق السهم الضوء والكلوروفيل:</b> الضوء مصدر الطاقة، والكلوروفيل يمتصه.'],
+  ['C₆H₁₂O₆','glu','<b>الجلوكوز (ناتج):</b> سكر يخزّن الطاقة الكيميائية، يُبنى في حلقة كالفن، وقد يتحد مع سكريات أخرى لتكوين النشا.'],'+',
+  ['6O₂','o2','<b>الأكسجين (ناتج):</b> يخرج من تحلّل الماء في التفاعلات الضوئية ناتجًا غير مستخدم.']];
+ $('#eq').innerHTML=E.map(e=>typeof e==='string'?`<span>${e}</span>`:`<button class="chip" data-k="${e[1]}" aria-pressed="false">${e[0]}</button>`).join('');
+ $$('#eq .chip').forEach(c=>c.onclick=()=>{press('#eq .chip','k',c.dataset.k);$('#eqInfo').innerHTML=E.find(e=>e[1]===c.dataset.k)[2]});
+ $('#atomBtn').onclick=()=>{const a=$('#atoms');a.hidden=false;a.innerHTML=[['C','6','6'],['H','12','12'],['O','12 + 6 = 18','6 + 12 = 18']].map(r=>`<div><b>${r[0]}</b>المتفاعلات: <bdi class="l">${r[1]}</bdi><br>النواتج: <bdi class="l">${r[2]}</bdi></div>`).join('');$('#eqInfo').innerHTML='عدد كل نوع من الذرات متساوٍ في الطرفين؛ فالمعادلة <b>موزونة</b>.'};
+}
+
+/* two phases */
+{
+ const P={lr:['التفاعلات الضوئية (تعتمد على الضوء)','تحدث في <b>أغشية الثايلاكويد</b>. تمتص الأصباغ الضوء، ويتحلل الماء فيخرج <b>الأكسجين</b>، وتُخزَّن الطاقة في <b>ATP</b> و<b>NADPH</b>.'],
+  cv:['حلقة كالفن (لا تعتمد على الضوء)','تحدث في <b>الحشوة</b>. تستخدم ATP و NADPH القادمين من المرحلة الأولى مع <b>CO₂</b> لإنتاج <b>الجلوكوز</b>، وتعيد ADP و NADP⁺ إلى المرحلة الأولى.']};
+ let k='lr';
+ $('#phChips').innerHTML=Object.entries(P).map(([key,v])=>`<button class="chip" data-k="${key}">${v[0].split(' (')[0]}</button>`).join('');
+ const draw=()=>{const lr=k==='lr';
+  let s=`<defs>${mk('pa','#6a3fb0')}${mk('pb','#1f63b8')}${mk('pc','#5d7a8c')}</defs>`;
+  s+=`<rect x="440" y="80" width="250" height="140" rx="22" fill="${lr?'#2e7d32':'#e3f1df'}" stroke="#2e7d32" stroke-width="3"/>`+T(565,140,'التفاعلات الضوئية',18,lr?'#fff':'#1b4d1e')+T(565,168,'الثايلاكويد',14,lr?'#e3f1df':'#2e7d32',400);
+  s+=`<rect x="30" y="80" width="250" height="140" rx="22" fill="${!lr?'#b86e00':'#fdf0d8'}" stroke="#b86e00" stroke-width="3"/>`+T(155,140,'حلقة كالفن',18,!lr?'#fff':'#7a4800')+T(155,168,'الحشوة',14,!lr?'#fdf0d8':'#b86e00',400);
+  s+=`<path d="M438 115 H285" stroke="#6a3fb0" stroke-width="4" marker-end="url(#pa)"/>`+TL(360,105,'ATP · NADPH',15,'#6a3fb0');
+  s+=`<path d="M285 190 H438" stroke="#1f63b8" stroke-width="4" marker-end="url(#pb)"/>`+TL(360,212,'ADP · NADP⁺',15,'#1f63b8');
+  s+=sun(600,28,14)+`<path d="M590 48 L575 76" stroke="#f5b400" stroke-width="4"/>`;
+  s+=`<path d="M500 268 V224" stroke="#5d7a8c" stroke-width="3" marker-end="url(#pc)"/>`+TL(500,288,'H₂O',15);
+  s+=`<path d="M650 224 V268" stroke="#5d7a8c" stroke-width="3" marker-end="url(#pc)"/>`+TL(650,288,'O₂',15);
+  s+=`<path d="M100 32 V76" stroke="#5d7a8c" stroke-width="3" marker-end="url(#pc)"/>`+TL(100,24,'CO₂',15);
+  s+=`<path d="M155 224 V268" stroke="#5d7a8c" stroke-width="3" marker-end="url(#pc)"/>`+T(155,292,'جلوكوز',15);
+  $('#phSvg').innerHTML=s;press('#phChips .chip','k',k);$('#phInfo').innerHTML=`<b>${P[k][0]}:</b> ${P[k][1]}`};
+ $$('#phChips .chip').forEach(c=>c.onclick=()=>{k=c.dataset.k;draw()});draw();
+}
+
+/* chloroplast */
+{
+ const Z={leaf:['الورقة','تحتوي الورقة طبقات من الخلايا، وخلاياها غنية بالبلاستيدات الخضراء.'],cell:['الخلية النباتية','في الخلية النباتية بلاستيدات خضراء كثيرة، إلى جانب النواة والفجوة والميتوكندريا وجهاز جولجي والجدار الخلوي.'],chl:['البلاستيدة الخضراء','عضية تشبه القرص تمتص الطاقة الضوئية وتقوم بالبناء الضوئي. اضغطي على أجزائها في الرسم.']};
+ const I={out:['الغشاء الخارجي','يحيط بالبلاستيدة الخضراء.'],inn:['الغشاء الداخلي','يقع تحت الغشاء الخارجي ويحيط بالحشوة.'],gr:['الغرانا','رزم متراصّة من الثايلاكويدات تشبه أكوام القطع النقدية.'],th:['الثايلاكويد','غشاء مسطّح يشبه الكيس، فيه الأصباغ والنظامان الضوئيان، وهو <b>مكان حدوث المرحلة الأولى</b> (التفاعلات الضوئية).'],st:['الحشوة (اللُّحمة)','سائل يملأ الفراغات المحيطة بالغرانا، وهي <b>مكان حدوث المرحلة الثانية</b> (حلقة كالفن).']};
+ let sel=null,ph=null;
+ $('#zoomChips').innerHTML=Object.entries(Z).map(([k,v],i)=>`<button class="chip" data-k="${k}">${AR(i+1)}. ${v[0]}</button>`).join('');
+ $('#chPhase').innerHTML=`<button class="chip" data-k="1">أين المرحلة الأولى؟</button><button class="chip" data-k="2">أين المرحلة الثانية؟</button>`;
+ const stacks=[[150,150],[230,120],[300,175],[370,135]];
+ const draw=()=>{
+  let s=`<g class="hot${sel==='out'?' on':''}" data-p="out"><ellipse cx="240" cy="150" rx="225" ry="130" fill="#a5d6a7" stroke="#2e7d32" stroke-width="5"/></g>`;
+  s+=`<g class="hot${sel==='st'||ph===2?' on':''}" data-p="st"><ellipse cx="240" cy="150" rx="208" ry="114" fill="${ph===2?'#fff3b0':'#c8e6c9'}" stroke="#388e3c" stroke-width="3"/></g>`;
+  s+=`<g class="hot${sel==='inn'?' on':''}" data-p="inn"><ellipse cx="240" cy="150" rx="208" ry="114" fill="none" stroke="#388e3c" stroke-width="6" stroke-opacity=".01"/></g>`;
+  s+=`<path d="M170 150 H210 M262 130 H272 M340 158 H350" stroke="#43a047" stroke-width="5"/>`;
+  stacks.forEach(([x,y],j)=>{s+=`<g class="hot${sel==='gr'?' on':''}" data-p="gr">`;for(let i=0;i<6;i++){const yy=y-30+i*11,hl=(j===1&&i===2);s+=`<ellipse cx="${x}" cy="${yy}" rx="34" ry="7" fill="${ph===1?'#ffd23a':'#2e7d32'}" stroke="#1b5e20" stroke-width="1.5" ${hl?'data-th="1"':''}/>`}s+=`</g>`});
+  s+=`<g class="hot${sel==='th'?' on':''}" data-p="th"><ellipse cx="230" cy="112" rx="34" ry="7" fill="${ph===1?'#ffb300':'#66bb6a'}" stroke="#1b5e20" stroke-width="2"/></g>`;
+  s+=T(80,30,'الغشاء الخارجي',13)+T(230,92,'ثايلاكويد',12)+T(150,195,'غرانا',13)+T(400,220,'الحشوة',13);
+  $('#chSvg').innerHTML=s;
+  $$('#chSvg .hot').forEach(g=>{g.setAttribute('tabindex','0');g.setAttribute('role','button');g.setAttribute('aria-label',I[g.dataset.p][0]);
+   const go=e=>{e.stopPropagation();sel=g.dataset.p;ph=null;draw();$('#chInfo').innerHTML=`<b>${I[sel][0]}:</b> ${I[sel][1]}`;press('#chPhase .chip','k','x')};
+   g.onclick=go;g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go(e)}}});
+ };
+ $$('#zoomChips .chip').forEach(c=>c.onclick=()=>{press('#zoomChips .chip','k',c.dataset.k);$('#chInfo').innerHTML=`<b>${Z[c.dataset.k][0]}:</b> ${Z[c.dataset.k][1]}`});
+ $$('#chPhase .chip').forEach(c=>c.onclick=()=>{ph=+c.dataset.k;sel=null;draw();press('#chPhase .chip','k',ph);$('#chInfo').innerHTML=ph===1?'<b>المرحلة الأولى (التفاعلات الضوئية)</b> تحدث في <b>أغشية الثايلاكويد</b> المظلّلة بالأصفر، حيث توجد الأصباغ.':'<b>المرحلة الثانية (حلقة كالفن)</b> تحدث في <b>الحشوة</b> المظلّلة بالأصفر، وهي السائل المحيط بالغرانا.'});
+ press('#zoomChips .chip','k','chl');draw();
+}
+
+/* pigments */
+{
+ const g=(x,m,s)=>Math.exp(-((x-m)**2)/(2*s*s));
+ const PG=[['a','كلوروفيل a','#1b8a3a',x=>.7*g(x,430,14)+.6*g(x,662,11)+.12*g(x,615,18)],
+  ['b','كلوروفيل b','#7cb342',x=>.95*g(x,455,12)+.45*g(x,642,10)],
+  ['c','الكاروتينات','#e65100',x=>.62*g(x,450,13)+.8*g(x,482,15)+.3*g(x,425,10)]];
+ const on={a:1,b:1,c:1};
+ const W=600,H=270,x0=50,x1=585,y0=225,y1=20;
+ const X=w=>x0+(w-400)/300*(x1-x0),Y=v=>y0-v*(y0-y1);
+ const cname=w=>w<425?'البنفسجي':w<490?'الأزرق':w<520?'الأخضر المزرق':w<565?'الأخضر':w<590?'الأصفر':w<625?'البرتقالي':'الأحمر';
+ $('#pgChips').innerHTML=PG.map(p=>`<button class="chip" data-k="${p[0]}" aria-pressed="true"><span style="display:inline-block;width:14px;height:14px;border-radius:50%;background:${p[2]};vertical-align:middle;margin-inline-end:6px"></span>${p[1]}</button>`).join('');
+ const draw=()=>{const wl=+$('#wl').value;
+  let s=`<defs><linearGradient id="spg" x1="0" x2="1"><stop offset="0" stop-color="#7a00c8"/><stop offset=".18" stop-color="#2a3cff"/><stop offset=".3" stop-color="#00a6ff"/><stop offset=".45" stop-color="#00c853"/><stop offset=".58" stop-color="#ffe600"/><stop offset=".7" stop-color="#ff9800"/><stop offset=".88" stop-color="#ff1a1a"/><stop offset="1" stop-color="#a00000"/></linearGradient></defs>`;
+  s+=`<rect x="${x0}" y="${y1}" width="${x1-x0}" height="${y0-y1}" fill="url(#spg)" opacity=".16"/>`;
+  [400,500,600,700].forEach(w=>s+=`<path d="M${X(w)} ${y0} v6" stroke="currentColor"/>`+TL(X(w),y0+22,w,13));
+  s+=`<path d="M${x0} ${y1} V${y0} H${x1}" stroke="currentColor" fill="none" stroke-width="1.5"/>`+T(318,H-2,'الطول الموجي (nm)',13,'currentColor',400);
+  s+=`<text x="16" y="${(y0+y1)/2}" transform="rotate(-90 16 ${(y0+y1)/2})" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="13" fill="currentColor">الامتصاص</text>`;
+  PG.forEach(p=>{if(!on[p[0]])return;let d='';for(let w=400;w<=700;w+=3)d+=(w===400?'M':'L')+X(w).toFixed(1)+' '+Y(p[3](w)).toFixed(1);s+=`<path d="${d}" fill="none" stroke="${p[2]}" stroke-width="3.5" ${p[0]==='a'?'stroke-dasharray="9 5"':''}/>`});
+  s+=`<path d="M${X(wl)} ${y1} V${y0}" stroke="currentColor" stroke-width="2"/>`;
+  PG.forEach(p=>{if(on[p[0]])s+=`<circle cx="${X(wl)}" cy="${Y(p[3](wl))}" r="6" fill="${p[2]}" stroke="#fff" stroke-width="2"/>`});
+  $('#pgSvg').innerHTML=s;
+  $('#wlv').textContent=`${AR(wl)} nm (الضوء ${cname(wl)})`;
+  const vals=PG.map(p=>on[p[0]]?p[3](wl):0);
+  $('#pgBars').innerHTML=PG.map((p,i)=>`<div class="bar"><span>${p[1]}</span><span class="tr"><i style="width:${Math.round(vals[i]*100)}%;background:${p[2]}"></i></span><span>${on[p[0]]?AR(Math.round(vals[i]*100))+'٪':'—'}</span></div>`).join('');
+  const mx=Math.max(...vals);
+  $('#pgInfo').innerHTML=mx>.45?`الضوء ${cname(wl)} <b>يُمتص جيدًا</b>${vals[2]===mx&&on.c?'، وتسهم الكاروتينات في امتصاصه':''}، فتستخدم النبتة طاقته في البناء الضوئي.`:mx>.15?`الضوء ${cname(wl)} يُمتص امتصاصًا متوسطًا.`:`الضوء ${cname(wl)} <b>يُمتص قليلًا ويُعكس</b>. ${wl>=500&&wl<590?'لهذا نرى أجزاء النبات التي تحوي الكلوروفيل باللون الأخضر.':''}`;
+  $$('#pgChips .chip').forEach(c=>c.setAttribute('aria-pressed',!!on[c.dataset.k]));
+ };
+ $$('#pgChips .chip').forEach(c=>c.onclick=()=>{on[c.dataset.k]=on[c.dataset.k]?0:1;draw()});
+ $('#wl').oninput=draw;draw();
+ const mix=(a,b,t)=>'#'+[0,2,4].map(i=>Math.round(parseInt(a.substr(i,2),16)*t+parseInt(b.substr(i,2),16)*(1-t)).toString(16).padStart(2,'0')).join('');
+ const leaf=()=>{const c=+$('#chl').value,t=c/100,col=mix('3a9a3a','e8892b',t);
+  $('#leafSvg').innerHTML=`<g transform="translate(150 85) rotate(-15)"><path d="M-120 0 Q0 -80 120 0 Q0 80 -120 0Z" fill="${col}" stroke="${mix('1f5e22','a04a10',t)}" stroke-width="4"/><path d="M-120 0 H120" stroke="${mix('1f5e22','a04a10',t)}" stroke-width="3"/>${[-70,-30,10,50].map(x=>`<path d="M${x} 0 l22 -24 M${x} 0 l22 24" stroke="${mix('1f5e22','a04a10',t)}" stroke-width="2"/>`).join('')}</g>`;
+  $('#chlv').textContent=AR(c)+'٪';
+  $('#leafTxt').innerHTML=c>70?'الكلوروفيل وفير؛ يطغى لونه الأخضر على الأصباغ الأخرى.':c>25?'بدأ الكلوروفيل يتحلّل، فظهرت ألوان الكاروتينات الصفراء والبرتقالية.':'تحلّل معظم الكلوروفيل؛ ظهرت ألوان الأصباغ الأخرى بوضوح كما في الخريف.'};
+ $('#chl').oninput=leaf;leaf();
+}
+
+/* electron transport */
+{
+ const S=[['البداية','غشاء الثايلاكويد: الحشوة في الأعلى، وفراغ الثايلاكويد في الأسفل. اضغطي «الخطوة التالية».'],
+  ['A','يمتص <b>النظام الضوئي II</b> الضوء فيحفّز الإلكترونات. وتؤدي الطاقة الضوئية إلى <b>تحلّل جزيء الماء</b>، فينتج إلكترونات تدخل سلسلة النقل، وأيونات <b>H⁺</b> تبقى في فراغ الثايلاكويد، و<b>الأكسجين</b> ناتجًا غير مستخدم.'],
+  ['B','تنتقل الإلكترونات المحفّزة إلى جزيء مستقبل في الغشاء، ثم عبر سلسلة من <b>نواقل الإلكترون</b> إلى النظام الضوئي I. وكلما انتقلت عبر الغشاء <b>ضُخّت البروتونات</b> إلى فراغ الثايلاكويد.'],
+  ['C','يُعاد تحفيز الإلكترونات بالضوء في <b>النظام الضوئي I</b>، فتنتقل إلى بروتين <b>الفيرودوكسين</b>، ثم إلى ناقل الإلكترون <b>NADP⁺</b> فيتكوّن <b>NADPH</b>. وتُعوَّض إلكترونات النظام I من النظام II.'],
+  ['D','<b>الأسموزية الكيميائية:</b> تتراكم البروتونات في فراغ الثايلاكويد، فيصبح تركيزها داخله مرتفعًا وفي الحشوة منخفضًا: <b>تدرّج في التركيز</b>.'],
+  ['E','تنتقل البروتونات مع تدرّج التركيز من فراغ الثايلاكويد إلى الحشوة عبر قنوات <b>إنزيم بناء ATP</b>، وكلما عبرت أُضيفت مجموعة فوسفات إلى ADP <b>فتكوّن ATP</b>.']];
+ let st=0;
+ $('#etSteps').innerHTML=S.map((x,i)=>`<button class="chip" data-k="${i}">${i?x[0]:'▶'}</button>`).join('');
+ const hp=(x,y)=>`<g><circle cx="${x}" cy="${y}" r="9" fill="#c2185b"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="10" font-family="Readex Pro" fill="#fff" direction="ltr">H+</text></g>`;
+ const LUM=[[90,300],[160,320],[230,290],[300,315],[370,300],[440,320],[510,295],[580,315],[130,275],[260,270],[400,278],[520,268],[340,325],[200,325],[470,282],[620,298]];
+ const draw=()=>{
+  let s=`<defs>${mk('ea','#8e2a3a')}${mk('eb','#c2185b')}</defs>`;
+  s+=T(80,30,'الحشوة',15)+T(90,334,'فراغ الثايلاكويد',14);
+  s+=`<rect x="0" y="140" width="760" height="60" fill="#e9c98f" opacity=".5"/>`;
+  for(let x=8;x<760;x+=16)s+=`<circle cx="${x}" cy="143" r="6" fill="#64a6d8"/><circle cx="${x}" cy="197" r="6" fill="#64a6d8"/>`;
+  const comp=(x,w,c,lbl,act)=>`<rect x="${x-w/2}" y="122" width="${w}" height="96" rx="20" fill="${c}" stroke="${act?'#ffb300':'#333'}" stroke-width="${act?5:1.5}"/>`+T(x,112,lbl,13);
+  s+=comp(130,70,'#2e9d55','النظام الضوئي II',st===1)+comp(245,60,'#8d8fd6','نواقل',st===2)+comp(360,70,'#2e9d55','النظام الضوئي I',st===3)+comp(470,46,'#f48fb1','فيرودوكسين',st===3);
+  s+=`<rect x="650" y="110" width="70" height="120" rx="24" fill="#f6c58a" stroke="${st===5?'#ffb300':'#333'}" stroke-width="${st===5?5:1.5}"/><rect x="672" y="140" width="26" height="60" fill="#e8a65a"/>`+T(600,250,'إنزيم بناء ATP',13);
+  if(st>=1)s+=bolt(110,38)+bolt(150,38);
+  if(st>=3)s+=bolt(345,38)+bolt(380,38);
+  if(st>=1){s+=TL(80,262,'H₂O',15)+`<path d="M95 255 Q115 240 120 222" stroke="#8e2a3a" stroke-width="2.5" fill="none" marker-end="url(#ea)"/>`+TL(40,300,'½O₂',14)+`<path d="M70 268 L50 286" stroke="#8e2a3a" stroke-width="2" marker-end="url(#ea)"/>`}
+  const path='M130 170 C190 120 220 210 245 170 S330 140 360 170 S440 200 470 170 C510 140 540 120 560 80';
+  if(st>=1){const end=st===1?'M130 170 L130 170':st===2?'M130 170 C190 120 220 210 245 170 S330 140 360 170':path;
+   s+=`<path d="${end}" fill="none" stroke="#222" stroke-width="3" stroke-dasharray="6 5" opacity=".7"/>`;
+   const tgt=st===1?[130,170]:st===2?[360,170]:[560,80];
+   s+=`<circle r="8" fill="#ffeb3b" stroke="#222" stroke-width="2" cx="${tgt[0]}" cy="${tgt[1]}">${st>=2&&st<=3?`<animateMotion dur="1.6s" repeatCount="indefinite" path="${end}"/>`:''}</circle>`+(st<=3?TL(tgt[0]+14,tgt[1]-10,'e⁻',13):'')}
+  if(st>=3)s+=`<rect x="520" y="40" width="96" height="30" rx="10" fill="#cfe3ff" stroke="#1f63b8" stroke-width="2"/>`+TL(568,61,'NADPH',15,'#0d3a75')+TL(620,96,'NADP⁺ + H⁺',13);
+  const nH=[0,3,8,10,16,12][st];
+  LUM.slice(0,nH).forEach(([x,y])=>s+=hp(x,y));
+  if(st>=2&&st<=4)s+=`<path d="M245 110 V95 M245 205 V250" stroke="#c2185b" stroke-width="3" marker-end="url(#eb)"/>`+hp(245,88);
+  if(st===5){s+=`<path d="M685 290 V60" stroke="#c2185b" stroke-width="4" marker-end="url(#eb)"/>`;
+   s+=`<g>${hp(685,260)}${RM?'':`<animateTransform attributeName="transform" type="translate" from="0 0" to="0 -190" dur="1.6s" repeatCount="indefinite"/>`}</g>`;
+   s+=TL(610,40,'ADP + P',14)+`<path d="M640 45 Q660 30 680 30" stroke="#6a3fb0" stroke-width="2.5" fill="none" marker-end="url(#ea)"/>`+`<g>${[...Array(8)].map((_,k)=>{const a=k*Math.PI/4;return `<path d="M${725+Math.cos(a)*20} ${30+Math.sin(a)*20} L${725+Math.cos(a)*28} ${30+Math.sin(a)*28}" stroke="#f5b400" stroke-width="3"/>`}).join('')}<circle cx="725" cy="30" r="18" fill="#ede0ff" stroke="#6a3fb0" stroke-width="2.5"/>${TL(725,35,'ATP',13,'#4a2585')}</g>`;}
+  if(st===4)s+=T(380,262,'تركيز H⁺ مرتفع هنا',14,'#c2185b')+T(380,40,'تركيز H⁺ منخفض في الحشوة',14,'#c2185b');
+  $('#etSvg').innerHTML=RM?s.replace(/<animateMotion[^>]*\/>/g,''):s;
+  $('#etInfo').innerHTML=(st?`<b>${S[st][0]}.</b> `:'')+S[st][1];
+  $('#etTally').innerHTML=`<span>O₂: ${st>=1?'يُطلَق':'—'}</span><span>H⁺ في فراغ الثايلاكويد: ${AR(nH)}</span><span style="color:var(--nad)">NADPH: ${st>=3?'تكوّن':'—'}</span><span style="color:var(--atp)">ATP: ${st>=5?'تكوّن':'—'}</span>`;
+  press('#etSteps .chip','k',st);$('#etNext').disabled=st===5};
+ $$('#etSteps .chip').forEach(c=>c.onclick=()=>{st=+c.dataset.k;draw()});
+ $('#etNext').onclick=()=>{if(st<5)st++;draw()};$('#etReset').onclick=()=>{st=0;draw()};draw();
+}
+
+/* Calvin cycle */
+{
+ const N=[[220,50,'6 RuBP + 6 CO₂'],[380,200,'12 (3-PGA)'],[220,350,'12 G3P'],[60,200,'6 Ru5P ← 10 G3P']];
+ const S=[['البداية','الحلقة جاهزة: 6 جزيئات من رايبولوز 1،5-ثنائي الفوسفات <b>(RuBP)</b>، وهو سكر خماسي الكربون. اضغطي «الخطوة التالية».',0,0],
+  ['الخطوة 1: تثبيت الكربون','تتحد <b>6 جزيئات CO₂</b> من الجو مع <b>6 جزيئات RuBP</b>، فينتج <b>12 جزيئًا</b> من مركب ثلاثي الكربون (3-PGA). الكربون: 6 + 30 = 36 = 12 × 3.',0,0],
+  ['الخطوة 2: نقل الطاقة','تنتقل الطاقة الكيميائية المخزنة في <b>12 ATP</b> و<b>12 NADPH</b> إلى جزيئات 3-PGA لتكوين <b>12 جزيء G3P</b> عالي الطاقة. يوفّر ATP مجموعة الفوسفات، ويوفّر NADPH أيونات الهيدروجين والإلكترونات.',12,12],
+  ['الخطوة 3: خروج G3P','يخرج <b>جزيئا G3P</b> (6 ذرات كربون) من الحلقة؛ ليُستخدما في إنتاج <b>الجلوكوز</b> ومركبات عضوية أخرى.',12,12],
+  ['الخطوة 4: تجديد RuBP','تتحوّل <b>10 جزيئات G3P</b> المتبقية (30 ذرة كربون) إلى <b>6 جزيئات</b> خماسية الكربون، ثم إلى <b>6 RuBP</b> باستخدام <b>6 ATP</b>، فتتحد مع CO₂ جديد لإعادة الحلقة.',18,12]];
+ let st=0;
+ $('#cvSteps').innerHTML=S.map((x,i)=>`<button class="chip" data-k="${i}">${i?AR(i):'▶'}</button>`).join('');
+ const balls=(x,y,n,c)=>{let s='';const w=n*15;for(let i=0;i<n;i++)s+=`<circle cx="${x-w/2+7+i*15}" cy="${y}" r="7" fill="${c}" stroke="#222" stroke-width="1"/><text x="${x-w/2+7+i*15}" y="${y+4}" font-size="9" text-anchor="middle" fill="#fff" font-family="Readex Pro">C</text>`;return s};
+ const draw=()=>{
+  let s=`<defs>${mk('ca','#8e2a3a')}</defs>`;
+  const arcs=['M260 58 Q370 80 385 170','M385 235 Q370 330 265 345','M175 345 Q70 330 58 235','M58 165 Q70 75 175 55'];
+  arcs.forEach((d,i)=>{const act=st===((i+1)%4||4)||(st===1&&i===0)?0:0;const on=(st===i+2)||(st===1&&i===3);s+=`<path d="${d}" fill="none" stroke="${on?'#8e2a3a':'#cbb'}" stroke-width="${on?9:6}" marker-end="url(#ca)"/>`});
+  s+=T(220,205,'حلقة كالفن',20)+T(220,228,'في الحشوة',13,'currentColor',400);
+  const HL=[0,1,2,2,3][st];N.forEach(([x,y,l],i)=>{const on=i===HL;s+=`<rect class="bx" x="${x-72}" y="${y-24}" width="144" height="48" rx="14" style="${on?'stroke:#ffb300;stroke-width:4':''}"/>`+TL(x,y+6,l,13)});
+  s+=balls(220,90,5,'#2e7d32')+balls(380,240,3,'#1976d2')+balls(220,310,3,'#b86e00')+balls(60,240,5,'#2e7d32');
+  if(st>=1)s+=`<g>${TL(220,14,'+ 6 CO₂',14,'#2e7d32')}</g>`+`<rect x="290" y="70" width="70" height="22" rx="11" fill="#ffd23a"/>`+T(325,86,'روبيسكو',12,'#5a2c00');
+  if(st>=2)s+=TL(380,272,'12 ATP · 12 NADPH',12,'#6a3fb0');
+  if(st>=3)s+=`<path d="M150 355 L80 385" stroke="#b86e00" stroke-width="5" marker-end="url(#ca)"/>`+TL(60,375,'2 G3P',13,'#b86e00')+T(60,394,'→ جلوكوز',12,'#b86e00');
+  if(st>=4)s+=TL(20,120,'6 ATP',12,'#6a3fb0');
+  $('#cvSvg').innerHTML=s;
+  $('#cvInfo').innerHTML=`<b>${S[st][0]}:</b> ${S[st][1]}`;
+  $('#cvTally').innerHTML=`<span style="color:var(--atp)">ATP المستهلك: ${AR(S[st][2])}</span><span style="color:var(--nad)">NADPH المستهلك: ${AR(S[st][3])}</span><span>G3P الخارج: ${AR(st>=3?2:0)}</span>`;
+  press('#cvSteps .chip','k',st);$('#cvNext').disabled=st===4};
+ $$('#cvSteps .chip').forEach(c=>c.onclick=()=>{st=+c.dataset.k;draw()});
+ $('#cvNext').onclick=()=>{if(st<4)st++;draw()};$('#cvReset').onclick=()=>{st=0;draw()};draw();
+}
+
+/* sorter */
+{
+ const OPT=['تفاعلات ضوئية','حلقة كالفن'];
+ const ST=[['تحدث في أغشية الثايلاكويد',0],['تحدث في الحشوة (اللُّحمة)',1],['يتحلّل فيها جزيء الماء',0],['يُطلَق فيها الأكسجين',0],['يُثبَّت فيها ثاني أكسيد الكربون',1],['تُنتج ATP و NADPH',0],['تستهلك ATP و NADPH',1],['يعمل فيها إنزيم روبيسكو',1],['يخرج منها G3P لبناء الجلوكوز',1],['تعتمد مباشرة على امتصاص الضوء',0]];
+ let r=0,d=0;
+ $('#phSort').innerHTML=ST.map((s,i)=>`<div class="card sort" data-i="${i}"><span>${s[0]}</span><div class="opts">${OPT.map((o,j)=>`<button class="chip" data-j="${j}">${o}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
+ $$('#phSort .sort').forEach(row=>{const a=ST[row.dataset.i][1];row.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(row.dataset.done)return;row.dataset.done=1;d++;const ok=+b.dataset.j===a;if(ok)r++;
+  b.classList.add(ok?'right':'wrong');if(!ok)row.querySelector(`[data-j="${a}"]`).classList.add('right');row.classList.add(ok?'ok':'bad');const fb=row.querySelector('.fb');fb.hidden=false;fb.textContent=ok?'صحيح.':`الإجابة: ${OPT[a]}.`;
+  if(d===ST.length)$('#phScore').textContent=`صنّفتِ صحيحًا ${AR(r)} من ${AR(ST.length)}.`})});
+}
+
+/* alternative pathways */
+{
+ const PL={c3:['نبات بلا تكيّف','نبات في بيئة حارة جافة'],c4:['نباتات C₄','قصب السكر والذرة'],cam:['نباتات CAM','الصبار والأناناس']};
+ const D={c3:{day:[1,90,'الثغور مفتوحة نهارًا ليدخل CO₂، فيفقد النبات كمية كبيرة من الماء في الحر، فيقل البناء الضوئي. وإن أغلق ثغوره ليحفظ الماء قلّ CO₂ الداخل.','CO₂ يدخل ويُثبَّت مباشرة في حلقة كالفن.'],night:[0,10,'لا ضوء، فلا تحدث التفاعلات الضوئية، وتتباطأ حلقة كالفن لنفاد ATP و NADPH.','لا تثبيت يُذكر.']},
+  c4:{day:[0,30,'تعمل نباتات C₄ عمومًا على <b>إغلاق ثغورها في الأيام الحارة</b>، وتثبّت CO₂ في <b>مركبات رباعية الكربون</b> بدلًا من ثلاثية، ثم تنتقل هذه المركبات إلى خلايا خاصة يدخل فيها CO₂ حلقة كالفن.','يكفي CO₂ مع تقليل الماء المفقود؛ ولها أيضًا تكيّفات في ترتيب خلايا الأوراق.'],night:[0,10,'لا ضوء، فتتباطأ حلقة كالفن لنفاد ATP و NADPH.','لا تثبيت يُذكر.']},
+  cam:{night:[1,15,'تفتح نباتات CAM ثغورها <b>ليلًا فقط</b> حين يميل الجو إلى البرودة والرطوبة، فيدخل CO₂ <b>ويُثبَّت في مركبات عضوية</b> تُخزَّن حتى الصباح.','الماء المفقود قليل لبرودة الليل.'],day:[0,5,'الثغور <b>مغلقة نهارًا</b>؛ فيتحرّر CO₂ من المركبات العضوية المخزنة ويدخل <b>حلقة كالفن</b> بالطاقة الضوئية.','تحصل على CO₂ كافٍ وتقلّل فقد الماء إلى أدنى حد.']}};
+ let p='cam',t='night';
+ $('#altPlant').innerHTML=Object.entries(PL).map(([k,v])=>`<button class="chip" data-k="${k}">${v[0]} <span class="mut" style="font-size:13px">(${v[1]})</span></button>`).join('');
+ $('#altTime').innerHTML=`<button class="chip" data-k="day">النهار</button><button class="chip" data-k="night">الليل</button>`;
+ const draw=()=>{const [open,water,txt,ex]=D[p][t];const night=t==='night';
+  let s=`<defs>${mk('aa','#5d7a8c')}</defs><rect width="420" height="260" rx="16" fill="${night?'#1b2340':'#fff3c4'}" opacity="${night?.8:.6}"/>`;
+  s+=night?`<circle cx="370" cy="40" r="20" fill="#fff6c8"/><circle cx="378" cy="34" r="18" fill="#1b2340" opacity=".9"/>`:sun(370,42,18);
+  s+=`<rect x="20" y="130" width="380" height="70" rx="10" fill="#81c784" stroke="#2e7d32" stroke-width="3"/>`;
+  const gap=open?16:2;
+  s+=`<ellipse cx="${210-gap-14}" cy="165" rx="18" ry="30" fill="#43a047" stroke="#1b5e20" stroke-width="3"/><ellipse cx="${210+gap+14}" cy="165" rx="18" ry="30" fill="#43a047" stroke="#1b5e20" stroke-width="3"/>`;
+  s+=T(210,225,open?'ثغر مفتوح':'ثغر مغلق',15,night?'#fff':'currentColor');
+  if(open){s+=`<path d="M150 70 L200 128" stroke="#5d7a8c" stroke-width="4" marker-end="url(#aa)"/>`+TL(130,62,'CO₂',16,night?'#fff':'currentColor');
+   if(water>20)s+=`<path d="M220 128 L270 70" stroke="#1f63b8" stroke-width="4" marker-end="url(#aa)"/>`+TL(292,62,'H₂O',16,'#1f63b8')+[0,1,2].map(i=>`<path d="M${280+i*18} ${85+i*10} q6 10 0 16 q-6 -6 0 -16z" fill="#64b5f6"/>`).join('')}
+  else s+=T(210,105,'CO₂ لا يدخل الآن',14,night?'#fff':'currentColor');
+  $('#altSvg').innerHTML=s;
+  $('#altInfo').innerHTML=`<b>${PL[p][0]} · ${night?'الليل':'النهار'}:</b> ${txt}<br><span class="mut">${ex}</span>`;
+  $('#altWater').style.width=water+'%';press('#altPlant .chip','k',p);press('#altTime .chip','k',t)};
+ $$('#altPlant .chip').forEach(c=>c.onclick=()=>{p=c.dataset.k;draw()});$$('#altTime .chip').forEach(c=>c.onclick=()=>{t=c.dataset.k;draw()});draw();
+}
+
+/* quiz */
+{
+ const Q=[
+  ['ما مكان حدوث التفاعلات الضوئية؟',['أغشية الثايلاكويد','الحشوة','الغشاء الخارجي للبلاستيدة'],0,'فيها الأصباغ والنظامان الضوئيان.'],
+  ['ما الجزيئان اللذان تنتجهما التفاعلات الضوئية لتستخدمهما حلقة كالفن؟',['ATP و NADPH','الجلوكوز والأكسجين','CO₂ والماء'],0,'تخزّن فيهما الطاقة مؤقتًا.'],
+  ['من أين يأتي الأكسجين الناتج في البناء الضوئي؟',['من تحلّل جزيء الماء','من ثاني أكسيد الكربون','من الجلوكوز'],0,'يحدث ذلك عند النظام الضوئي II.'],
+  ['لماذا نرى الأوراق خضراء؟',['لأن الكلوروفيل يعكس الضوء الأخضر','لأن الكلوروفيل يمتص الضوء الأخضر بقوة','لأن الكاروتينات خضراء'],0,'ويمتص الكلوروفيل الأزرق والبنفسجي والأحمر أكثر.'],
+  ['لماذا تظهر الألوان الصفراء والبرتقالية في أوراق الخريف؟',['لتحلّل جزيئات الكلوروفيل فتظهر الأصباغ الأخرى','لتكوّن كاروتينات جديدة فجأة','لتوقف الماء عن الوصول إلى الورقة فقط'],0,'الكاروتينات موجودة أصلًا لكن الكلوروفيل يطغى عليها.'],
+  ['ماذا يحدث عندما تتدفق أيونات H⁺ عبر إنزيم بناء ATP؟',['يتكوّن ATP في الحشوة','يتحلّل الماء','يتكوّن NADPH'],0,'هذه هي الأسموزية الكيميائية.'],
+  ['ما المستقبل النهائي للإلكترونات في سلسلة نقل الإلكترون؟',['NADP⁺','الأكسجين','ATP'],0,'ينقلها إليه الفيرودوكسين فيتكوّن NADPH.'],
+  ['ما أهمية إنزيم روبيسكو؟',['يحوّل CO₂ غير العضوي إلى جزيئات عضوية','يبني ATP من ADP','يحلّل جزيء الماء'],0,'لذا يُعدّ من أهم الإنزيمات الحيوية.'],
+  ['كيف تقلّل نباتات CAM فقدان الماء؟',['تفتح ثغورها ليلًا فقط وتثبّت CO₂ في مركبات عضوية','تفتح ثغورها نهارًا فقط','لا تقوم بحلقة كالفن أبدًا'],0,'ومنها الصبار والأناناس.']];
+ const order=Q.map(q=>{const o=q[1].map((t,i)=>[t,i]);for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}return o});
+ let first=0,done=0;
+ $('#quizBox').innerHTML=Q.map((q,i)=>`<div class="card q" data-i="${i}"><p>${AR(i+1)}. ${q[0]}</p><div class="chips">${order[i].map(o=>`<button class="chip" data-j="${o[1]}">${o[0]}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
+ $$('#quizBox .q').forEach(card=>{const q=Q[card.dataset.i];let tries=0,solved=false;
+  card.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(solved||b.classList.contains('wrong'))return;tries++;const ok=+b.dataset.j===q[2];const fb=card.querySelector('.fb');fb.hidden=false;
+   if(ok){solved=true;b.classList.add('right');card.classList.remove('bad');card.classList.add('ok');if(tries===1)first++;done++;fb.innerHTML=`<b>${tries===1?'أحسنتِ.':'صحيح الآن.'}</b> ${q[3]}`;
+    if(done===Q.length){const pct=Math.round(first/Q.length*100);$('#quizEnd').hidden=false;$('#quizScore').textContent=`${AR(first)} / ${AR(Q.length)}`;$('#quizMsg').textContent=`أصبتِ من المحاولة الأولى في ${AR(first)} أسئلة (${AR(pct)}٪). ${pct>=80?'عمل رائع!':'راجعي الأقسام التي أخطأتِ فيها.'}`;
+     if(!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:pct,tasks:Q.length},'*')}catch(e){}}}}
+   else{b.classList.add('wrong');card.classList.add('bad');fb.innerHTML='<b>حاولي مرة أخرى.</b>'}})});
+}
+
+/* book questions */
+{
+ const B=[['١. لخّصي كيف تتكوّن الطاقة الكيميائية من الطاقة الضوئية في أثناء البناء الضوئي.','تمتص الأصباغ في أغشية الثايلاكويد الطاقة الضوئية فتحفّز الإلكترونات، فتنتقل عبر سلسلة نقل الإلكترون فيتكوّن NADPH، ويُضخ H⁺ إلى داخل الثايلاكويد فيتكوّن ATP بالأسموزية الكيميائية. ثم تُستخدم الطاقة في ATP و NADPH في حلقة كالفن لتخزينها في جزيئات عضوية كالجلوكوز.'],
+  ['٢. اربطي تركيب البلاستيدة الخضراء مع مراحل البناء الضوئي.','أغشية الثايلاكويد (المرتبة في غرانا) تحوي الأصباغ والنظامين الضوئيين ونواقل الإلكترون، وفيها تحدث التفاعلات الضوئية، ومساحة سطحها الكبيرة تتسع لنواقل كثيرة. والحشوة المحيطة بالغرانا تحوي إنزيمات حلقة كالفن، وفيها تحدث المرحلة الثانية.'],
+  ['٣. فسّري أهمية الماء في التفاعلات الضوئية.','يتحلّل الماء فيعوّض الإلكترونات التي فقدها النظام الضوئي II لتستمر سلسلة النقل، ويوفّر البروتونات H⁺ اللازمة لتكوين ATP بالأسموزية الكيميائية، ويخرج منه الأكسجين.'],
+  ['٤. لخّصي الخطوات في حلقة كالفن.','(1) تثبيت 6 CO₂ مع 6 RuBP لإنتاج 12 جزيئًا ثلاثي الكربون (3-PGA). (2) تحويلها إلى 12 G3P باستخدام 12 ATP و12 NADPH. (3) خروج جزيئي G3P لإنتاج الجلوكوز ومركبات أخرى. (4) تحويل 10 G3P إلى 6 RuBP باستخدام 6 ATP لإعادة الحلقة.'],
+  ['٥. ارسمي آلية نقل الإلكترون وفسّريها.','يُرسم غشاء الثايلاكويد وعليه بالترتيب: النظام الضوئي II ← نواقل الإلكترون ← النظام الضوئي I ← الفيرودوكسين ← NADP⁺، ثم إنزيم بناء ATP. التفسير: الضوء يحفّز الإلكترونات في النظام II ويتحلل الماء، تنتقل الإلكترونات عبر النواقل ويُضخ H⁺ إلى الداخل، يعيد النظام I تحفيزها فتصل إلى NADP⁺ فيتكوّن NADPH، ثم يعود H⁺ عبر إنزيم بناء ATP فيتكوّن ATP. (استعيني بالرسم التفاعلي أعلاه.)'],
+  ['٦. توقّعي كيف تؤثر العوامل البيئية مثل كثافة الأشعة الضوئية ومستويات CO₂ في معدلات البناء الضوئي.','زيادة كثافة الضوء تزيد غالبًا معدل التفاعلات الضوئية فيزيد إنتاج ATP و NADPH، حتى حد معيّن يثبت بعده المعدل. وزيادة CO₂ تزيد تثبيت الكربون في حلقة كالفن حتى حد معيّن. ونقص أي منهما يقلّل المعدل؛ فالعامل الأقل توافرًا يحدّ من العملية.'],
+  ['٧. الكتابة في علم الأحياء: ابحثي في آثار الاحتباس الحراري في عملية البناء الضوئي، واكتبي مقالة.','عناصر مقترحة للمقالة: ارتفاع CO₂ قد يزيد البناء الضوئي في بعض النباتات؛ وارتفاع الحرارة والجفاف يدفع النباتات إلى إغلاق ثغورها فيقل CO₂ الداخل ويقل البناء الضوئي؛ ومقارنة استجابة نباتات C₄ و CAM المتكيّفة مع الحر والجفاف؛ وخاتمة عن أثر ذلك في المحاصيل والسلاسل الغذائية. تُدعَّم المقالة بمصادر موثوقة.']];
+ $('#bookQ').innerHTML=B.map(b=>`<div class="card"><b>${b[0]}</b><details class="reveal"><summary>الإجابة</summary><p style="margin:0">${b[1]}</p></details></div>`).join('');
+}
+}
+</script>
+</body>
+</html>
