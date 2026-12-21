@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>التنفس الخلوي</title>
+<meta name="claude:search" content="درس أحياء تفاعلي مختصر باللغة العربية عن التنفس الخلوي: التحلل السكري وحلقة كربس وسلسلة نقل الإلكترون، والتخمر اللبني والكحولي، والعلاقة بين البناء الضوئي والتنفس. تتبّع الطالبة ذرات الكربون خطوة بخطوة، وتشغّل الأكسجين أو توقفه لترى المسار، ثم تصنّف عبارات عن نوعي التخمر. صفحة بلون الميتوكندريا العنابي وبرتقالي ATP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* IDEA: الجلوكوز يدخل الخلية وتخرج طاقة — عنابي للميتوكندريا، برتقالي لـ ATP، أزرق لـ NADH، كهرماني لـ FADH2 */
+:root{color-scheme:light dark;--bg:light-dark(#fbf4f1,#170f10);--card:light-dark(#fff,#221718);--ink:light-dark(#2a1517,#f2e4e2);--mut:light-dark(#6b5152,#bfa6a5);--line:light-dark(#ead6d2,#3d2a2b);--m:light-dark(#9c2f3f,#ff8f9c);--m2:light-dark(#5e1622,#ffd0d5);--ml:light-dark(#f8e3e1,#331c1f);--acc:light-dark(#c25e00,#ffb35a);--atp:light-dark(#c25e00,#ffb35a);--nad:light-dark(#1f63b8,#8cc0ff);--fad:light-dark(#8a6d00,#f0d060);--ok:light-dark(#1f7a3a,#6fd27a);--no:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:1.25;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(26px,4vw,34px);color:var(--m2)}h3{font-size:20px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1040px;margin:auto}.alt{background:light-dark(#f4e6e2,#1e1314)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.btn{font:600 16px "IBM Plex Sans Arabic",sans-serif;min-height:44px;padding:8px 18px;border-radius:12px;border:1.5px solid var(--m);background:var(--m);color:light-dark(#fff,#170f10);cursor:pointer}
+.btn.o{background:transparent;color:var(--m)}.btn:disabled{opacity:.45;cursor:default}
+button:focus-visible,[tabindex]:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.mut{color:var(--mut)}.tag{display:inline-block;font-size:14px;background:var(--ml);color:var(--m2);border-radius:99px;padding:2px 12px}.note{font-size:14px;color:var(--mut)}
+.fig svg{display:block;width:100%;height:auto;color:var(--ink)}.fig .bx{fill:var(--card);stroke:var(--line)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:start}
+.chips,.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.chips{margin:8px 0}
+.chip{min-height:44px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:15px "IBM Plex Sans Arabic";cursor:pointer}
+.chip[aria-pressed=true]{background:var(--m);border-color:var(--m);color:light-dark(#fff,#170f10)}
+.chip.right{background:var(--ok);border-color:var(--ok);color:light-dark(#fff,#170f10)}.chip.wrong{background:var(--no);border-color:var(--no);color:#fff}
+.info{background:var(--ml);border-radius:14px;padding:12px 14px;margin-top:10px;min-height:70px}
+.reveal{margin-top:10px}.reveal summary{cursor:pointer;color:var(--m);font-weight:600;min-height:44px;display:flex;align-items:center}
+.lab{display:grid;gap:16px;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center}
+@media(max-width:780px){.lab{grid-template-columns:1fr}}
+.tally{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.tally span{border-radius:99px;padding:2px 12px;font-size:15px;border:1px solid var(--line);background:var(--card)}
+.steps{display:flex;gap:6px;flex-wrap:wrap}.steps .chip{font-family:"Readex Pro";min-width:44px}
+bdi.l{direction:ltr;unicode-bidi:isolate}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(180deg,light-dark(#f5d3cf,#33181c),var(--bg));padding-bottom:0}
+.hero h1{font-size:clamp(32px,6vw,50px);color:var(--m2);line-height:1.1}
+.hero p{max-width:64ch;margin:0}
+nav.scroll{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.scroll a{flex:none;text-decoration:none;color:var(--m2);font-size:15px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
+@media(min-width:900px){nav.scroll{justify-content:center;flex-wrap:wrap}}
+</style>
+<header class="band hero">
+  <div class="wrap" style="display:grid;gap:8px">
+    <span class="tag">الأحياء · الدرس <bdi class="l">5-3</bdi></span>
+    <h1>التنفس الخلوي<br><span style="font-size:.5em;color:var(--mut)">Cellular Respiration</span></h1>
+    <p><b>الفكرة الرئيسة:</b> تحصل المخلوقات الحية على الطاقة بتحليل الجزيئات العضوية في أثناء عملية التنفس الخلوي. تتبّعي في هذا الدرس جزيء الجلوكوز حتى يتحوّل إلى طاقة في صورة ATP.</p>
+    <div class="fig"><svg id="heroSvg" viewBox="0 0 900 250" role="img" aria-label="جلوكوز وأكسجين يدخلان الميتوكندريا، وتخرج منها جزيئات ATP مع ثاني أكسيد الكربون والماء"></svg></div>
+  </div>
+</header>
+<nav class="scroll" aria-label="أقسام الدرس">
+  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#over">نظرة عامة</a><a href="#gly">التحلل السكري</a><a href="#krebs">حلقة كربس</a><a href="#etc">نقل الإلكترون</a><a href="#ferm">التخمر</a><a href="#link">مع البناء الضوئي</a>
+</nav>
+
+<style>
+.goals{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.goals a{display:block;text-decoration:none;color:inherit}.goals b{display:block;color:var(--acc);font-family:"Readex Pro";font-size:15px}
+</style>
+<section class="band" id="goals"><div class="wrap">
+  <h2>الأهداف</h2>
+  <p class="mut">بعد هذا الدرس ستكونين قادرة على أن:</p>
+  <div class="goals">
+    <a class="card" href="#over"><b>الهدف الأول</b>تلخّصي مراحل التنفس الخلوي.</a>
+    <a class="card" href="#etc"><b>الهدف الثاني</b>تحدّدي دور نواقل الإلكترونات في كل مرحلة من مراحل التنفس الخلوي.</a>
+    <a class="card" href="#ferm"><b>الهدف الثالث</b>تقارني بين التخمر الكحولي والتخمر اللبني.</a>
+  </div>
+</div></section>
+
+<style>
+.flips{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}
+.flip{perspective:900px;border:0;background:none;padding:0;min-height:170px;cursor:pointer;font:inherit;color:inherit;text-align:start}
+.flip .in{position:relative;display:block;height:100%;min-height:170px;transition:transform .5s;transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;padding:16px;display:flex;flex-direction:column;justify-content:center;gap:4px;border:1px solid var(--line)}
+.flip .f{background:var(--card)}.flip .f strong{font-family:"Readex Pro";font-size:19px;color:var(--m2)}.flip .f i{font-style:normal;color:var(--mut);font-size:14px;direction:ltr;text-align:end}
+.flip .b{background:var(--ml);transform:rotateY(180deg);font-size:15px;line-height:1.6}
+.flip.rev .f{background:light-dark(#fdeccf,#2e2410)}
+</style>
+<section class="band alt" id="vocab"><div class="wrap">
+  <h2>المفردات</h2>
+  <p class="mut">اضغطي على كل بطاقة لتقلبيها. البطاقات البرتقالية مراجعة وأصل كلمة واستعمال علمي.</p>
+  <div class="flips" id="flips"></div>
+</div></section>
+
+<style>
+.eq{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;direction:ltr;font:600 22px "Readex Pro";margin:8px 0}
+.eq .chip{font:600 20px "Readex Pro"}.eq span{color:var(--mut)}
+</style>
+<section class="band" id="over"><div class="wrap">
+  <h2>نظرة عامة على التنفس الخلوي</h2>
+  <p><b>الربط مع الحياة:</b> طيور خرشنة بحر قزوين <i>Sterna caspia</i> تتغذّى بالسمك لتتزوّد باستمرار بالطاقة اللازمة لهجرتها الشتوية الطويلة. وكذلك الإنسان وسائر المخلوقات الحية تحتاج إلى غذاء متنوّع يمدّها بالطاقة لبقائها ونموها.</p>
+  <div class="card">
+    <h3>المعادلة</h3>
+    <p class="mut" style="margin-top:0">اضغطي على أي جزيء لتعرفي دوره. لاحظي أن التنفس الخلوي يسير في عكس اتجاه البناء الضوئي.</p>
+    <div class="eq" id="eq"></div>
+    <div class="info" id="eqInfo" aria-live="polite">التنفس الخلوي: تجمع الخلية الإلكترونات من المركبات الكربونية مثل الجلوكوز، وتستخدم طاقتها في إنتاج ATP.</div>
+    <div class="row" style="margin-top:10px"><button class="btn o" id="flipEq">قارني بمعادلة البناء الضوئي</button></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>الشكل <bdi class="l">5-11</bdi>: أين تحدث كل مرحلة؟</h3>
+    <p class="mut" style="margin-top:0">اختاري مرحلة لتري مكانها في الخلية، وهل تتطلب الأكسجين.</p>
+    <div class="chips" id="stChips"></div>
+    <div class="fig"><svg id="cellSvg" viewBox="0 0 760 320" role="img" aria-label="خلية حيوانية: التحلل السكري في السيتوبلازم، وحلقة كربس في حشوة الميتوكندريا، وسلسلة نقل الإلكترون في غشائها الداخلي"></svg></div>
+    <div class="info" id="stInfo" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<style>
+.gl{display:grid;gap:16px;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:start}
+@media(max-width:780px){.gl{grid-template-columns:1fr}}
+</style>
+<section class="band alt" id="gly"><div class="wrap">
+  <h2>المرحلة الأولى: التحلل السكري Glycolysis</h2>
+  <p>عملية <b>لاهوائية</b> لا تتطلب الأكسجين، يتحلّل فيها الجلوكوز في <b>السيتوبلازم</b>، فيتكوّن جزيئا ATP (صافيًا) وجزيئا NADH لكل جزيء جلوكوز.</p>
+  <div class="card">
+    <h3>الشكل <bdi class="l">5-12</bdi>: تتبّعي ذرات الكربون</h3>
+    <div class="steps" id="glSteps"></div>
+    <div class="gl" style="margin-top:8px">
+      <div class="fig"><svg id="glSvg" viewBox="0 0 440 330" role="img" aria-label="جزيء جلوكوز سداسي الكربون يتحلّل إلى جزيئين ثلاثيي الكربون ثم إلى بيروفيت"></svg></div>
+      <div>
+        <div class="info" id="glInfo" aria-live="polite" style="margin-top:0"></div>
+        <div class="tally" id="glTally"></div>
+        <div class="row" style="margin-top:10px"><button class="btn" id="glNext">الخطوة التالية</button><button class="btn o" id="glReset">من جديد</button></div>
+      </div>
+    </div>
+  </div>
+  <details class="reveal card"><summary>ماذا قرأتِ؟ فسّري لماذا يكون الناتج النهائي من الطاقة جزيئي ATP فقط وليس أربعة.</summary><p style="margin:0">لأن الخلية تستهلك جزيئي ATP في بداية التحلل السكري لترتبط مجموعتا فوسفات بالجلوكوز، ثم تنتج أربعة جزيئات ATP في الخطوة الأخيرة؛ فيكون الصافي <b>4 − 2 = 2</b>.</p></details>
+</div></section>
+
+<section class="band" id="krebs"><div class="wrap">
+  <h2>المرحلة الثانية: حلقة كربس Krebs Cycle</h2>
+  <p>يبقى معظم طاقة الجلوكوز مخزّنًا في جزيئي البيروفيت. ينتقل البيروفيت <b>في وجود الأكسجين</b> إلى حشوة الميتوكندريا، فيتحوّل في النهاية إلى CO<sub>2</sub>. وتسمى الحلقة أيضًا دورة <bdi class="l">TCA</bdi> (حمض الكربوكسيل الثلاثي) أو حلقة حمض الستريك.</p>
+  <div class="card">
+    <h3>الشكل <bdi class="l">5-13</bdi>: أديري الحلقة</h3>
+    <div class="steps" id="kbSteps"></div>
+    <div class="lab" style="margin-top:8px">
+      <div class="fig"><svg id="kbSvg" viewBox="0 0 460 420" role="img" aria-label="البيروفيت يتحوّل إلى أستيل مرافق الإنزيم أ، ثم يدخل حلقة كربس مع مركب رباعي الكربون"></svg></div>
+      <div>
+        <div class="info" id="kbInfo" aria-live="polite" style="margin-top:0"></div>
+        <div class="tally" id="kbTally"></div>
+        <div class="row" style="margin-top:10px"><button class="btn" id="kbNext">الخطوة التالية</button><button class="btn o" id="kbReset">من جديد</button></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.job{border-inline-start:6px solid var(--acc)}
+</style>
+<section class="band alt" id="etc"><div class="wrap">
+  <h2>المرحلة الثالثة: سلسلة نقل الإلكترون Electron Transport</h2>
+  <p>الخطوة النهائية من تحلل الجلوكوز، وفيها يُنتج <b>معظم ATP</b>. تستخدم الإلكترونات العالية الطاقة وأيونات الهيدروجين من <b>NADH</b> و<b>FADH<sub>2</sub></b> لتحويل ADP إلى ATP، على <b>الغشاء الداخلي للميتوكندريا</b>.</p>
+  <div class="card">
+    <h3>الشكل <bdi class="l">5-14</bdi>: تتبّعي الإلكترون</h3>
+    <div class="steps" id="etSteps"></div>
+    <div class="fig" style="margin-top:8px"><svg id="etSvg" viewBox="0 0 760 340" role="img" aria-label="الغشاء الداخلي للميتوكندريا: بروتينات نقل الإلكترون وإنزيم بناء ATP، والحيز بين الغشاءين في الأعلى والحشوة في الأسفل"></svg></div>
+    <div class="tally" id="etTally"></div>
+    <div class="info" id="etInfo" aria-live="polite"></div>
+    <div class="row" style="margin-top:10px"><button class="btn" id="etNext">الخطوة التالية</button><button class="btn o" id="etReset">من جديد</button></div>
+  </div>
+  <div class="two" style="margin-top:16px">
+    <details class="card reveal" style="margin:0"><summary>قارني بين سلسلة نقل الإلكترون في التنفس الخلوي وفي البناء الضوئي.</summary>
+      <p style="margin:0"><b>تتشابهان</b> في أن الإلكترونات تنتقل عبر بروتينات في غشاء، فتُضخّ أيونات H<sup>+</sup> عبره، ثم تعود عبر إنزيم بناء ATP فيتكوّن ATP (الأسموزية الكيميائية). <b>وتختلفان</b> في المكان: الغشاء الداخلي للميتوكندريا مقابل غشاء الثايلاكويد؛ ومصدر الإلكترونات: NADH و FADH<sub>2</sub> مقابل الماء المتحلّل بالضوء؛ والمستقبل النهائي: الأكسجين (فيتكوّن الماء) مقابل NADP<sup>+</sup> (فيتكوّن NADPH).</p>
+    </details>
+    <div class="card job">
+      <b style="color:var(--acc)">مهن مرتبطة مع الأحياء: عالم الطاقة الحيوية</b>
+      <p style="margin:4px 0 0">باحث <bdi class="l">Bioenergeticist</bdi> يدرس انتقال الطاقة في الخلايا، وبعضهم يدرس الميتوكندريا وعلاقتها بالشيخوخة والمرض.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.sorts{display:grid;gap:10px}
+.sort{display:grid;gap:8px;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+@media(max-width:680px){.sort{grid-template-columns:1fr}}
+.sort .opts{display:flex;gap:6px;flex-wrap:wrap}.sort.ok{border-color:var(--ok)}.sort.bad{border-color:var(--no)}.sort .fb{grid-column:1/-1;font-size:15px;margin:0}
+.status{font-weight:600}
+</style>
+<section class="band alt" id="ferm"><div class="wrap">
+  <h2>التنفس اللاهوائي والتخمر</h2>
+  <p>تعمل بعض الخلايا فترة قصيرة عندما يقل الأكسجين، وبعض بدائيات النوى تنمو وتتكاثر دون وجوده. لكن للخلية كمية محدودة من NAD<sup>+</sup>، فإذا استُهلك كله توقّف التحلل السكري. لذلك يتبعه <b>التخمر</b> في السيتوبلازم: يعيد تزويد الخلية بـ NAD<sup>+</sup>، ولا ينتج إلا كمية قليلة من ATP.</p>
+  <div class="card">
+    <h3>الشكل <bdi class="l">5-15</bdi>: شغّلي الأكسجين أو أوقفيه</h3>
+    <div class="chips" id="orgChips"></div>
+    <div class="chips" id="o2Chips"></div>
+    <div class="lab">
+      <div class="fig"><svg id="fmSvg" viewBox="0 0 440 340" role="img" aria-label="مسار الجلوكوز في الخلية حسب توافر الأكسجين"></svg></div>
+      <div><div class="info" id="fmInfo" aria-live="polite" style="margin-top:0"></div><div class="tally" id="fmTally"></div></div>
+    </div>
+  </div>
+  <h3 style="margin-top:22px">نشاط: تخمر لبني أم كحولي أم كلاهما؟</h3>
+  <p class="mut" style="margin-top:0">لكل عبارة محاولة واحدة، وتُحسب نتيجتك من هذا النشاط.</p>
+  <div class="sorts" id="fmSort"></div>
+  <p class="status" id="fmScore" aria-live="polite"></p>
+</div></section>
+
+<section class="band" id="link"><div class="wrap">
+  <h2>عمليتا البناء الضوئي والتنفس الخلوي</h2>
+  <p>عمليتان مهمتان تستخدمهما الخلايا في الحصول على الطاقة، وهما من المسارات الأيضية التي تُنتج الكربوهيدرات وتحلّلها. اضغطي على أي مادة لتتبّعي دورتها (الشكل <bdi class="l">5-16</bdi>).</p>
+  <div class="card">
+    <div class="chips" id="lkChips"></div>
+    <div class="fig"><svg id="lkSvg" viewBox="0 0 720 320" role="img" aria-label="البلاستيدة الخضراء والميتوكندريا تتبادلان الأكسجين والجلوكوز وثاني أكسيد الكربون والماء"></svg></div>
+    <div class="info" id="lkInfo" aria-live="polite">النواتج في إحدى العمليتين هي المواد المتفاعلة في الأخرى.</div>
+  </div>
+</div></section>
+
+<footer class="band" style="padding-top:0"><div class="wrap note">مصدر المحتوى: كتاب الأحياء، الدرس <bdi class="l">5-3</bdi> «التنفس الخلوي» (الصفحات 135–141). الرسوم تخطيطية وليست بمقياس حقيقي.</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const noAnim=s=>RM?s.replace(/<animate[^>]*\/>|<animateMotion[^>]*\/>|<animateTransform[^>]*\/>/g,''):s;
+const T=(x,y,t,fs=14,fill='currentColor',w=600)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="${fs}" font-weight="${w}" fill="${fill}">${t}</text>`;
+const TL=(x,y,t,fs=14,fill='currentColor')=>`<text x="${x}" y="${y}" text-anchor="middle" direction="ltr" font-family="Readex Pro" font-size="${fs}" font-weight="600" fill="${fill}">${t}</text>`;
+const mk=(id,c)=>`<marker id="${id}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="${c}"/></marker>`;
+const press=(sel,attr,val)=>$$(sel).forEach(c=>c.setAttribute('aria-pressed',c.dataset[attr]===String(val)));
+const atp=(cx,cy,r=20,lbl='ATP')=>`<g>${[...Array(10)].map((_,k)=>{const a=k*Math.PI/5;return `<path d="M${cx+Math.cos(a)*(r+2)} ${cy+Math.sin(a)*(r+2)} L${cx+Math.cos(a)*(r+9)} ${cy+Math.sin(a)*(r+9)}" stroke="#f5a000" stroke-width="3.5" stroke-linecap="round"/>`}).join('')}<circle cx="${cx}" cy="${cy}" r="${r}" fill="#ffd166" stroke="#c25e00" stroke-width="2.5"/>${TL(cx,cy+5,lbl,r>16?13:11,'#6a2e00')}</g>`;
+const balls=(x,y,n,c,r=8)=>{let s='';const g=r*2+3,w=n*g;for(let i=0;i<n;i++){const cx=x-w/2+r+i*g;s+=`<circle cx="${cx}" cy="${y}" r="${r}" fill="${c}" stroke="#222" stroke-width="1"/><text x="${cx}" y="${y+4}" font-size="${r+2}" text-anchor="middle" fill="#fff" font-family="Readex Pro">C</text>`}return s};
+const pill=(x,y,t,bg,fg,w=78)=>`<rect x="${x-w/2}" y="${y-13}" width="${w}" height="26" rx="8" fill="${bg}" stroke="${fg}" stroke-width="1.5"/>`+TL(x,y+5,t,13,fg);
+const mito=(cx,cy,rx,ry)=>{let s=`<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="#e07a6e" stroke="#7a1f2c" stroke-width="4"/><ellipse cx="${cx}" cy="${cy}" rx="${rx-10}" ry="${ry-10}" fill="#f2b0a2" stroke="#a33a3f" stroke-width="2"/>`;let d=`M${cx-rx+16} ${cy}`;const n=7,step=(2*rx-32)/n;for(let i=0;i<n;i++){const x=cx-rx+16+i*step,up=i%2?1:-1;d+=` Q${x+step/2} ${cy+up*(ry-14)*1.7} ${x+step} ${cy}`}s+=`<path d="${d}" fill="none" stroke="#a33a3f" stroke-width="5" stroke-linejoin="round"/>`;return s};
+
+/* hero */
+{
+ let s=`<defs>${mk('ha','#9c2f3f')}</defs>`;
+ s+=`<g transform="translate(90 110)"><polygon points="0,-40 35,-20 35,20 0,40 -35,20 -35,-20" fill="#ffe08a" stroke="#c25e00" stroke-width="3"/>${TL(0,6,'C₆H₁₂O₆',14,'#5a2c00')}</g>`+T(90,175,'جلوكوز',16);
+ s+=`<g><circle cx="190" cy="40" r="22" fill="#d7ecff" stroke="#1f63b8" stroke-width="2.5"/>${TL(190,46,'6O₂',14,'#0d3a75')}</g>`;
+ s+=`<path d="M135 110 H260" stroke="#9c2f3f" stroke-width="5" stroke-dasharray="12 9" marker-end="url(#ha)"><animate attributeName="stroke-dashoffset" from="42" to="0" dur="1.2s" repeatCount="indefinite"/></path><path d="M208 55 L270 90" stroke="#1f63b8" stroke-width="4" marker-end="url(#ha)"/>`;
+ s+=mito(450,125,180,85)+T(450,232,'الميتوكندريا: مصنع الطاقة في الخلية',15);
+ s+=`<path d="M640 125 H690" stroke="#c25e00" stroke-width="5" marker-end="url(#ha)"/>`;
+ [[740,60],[810,110],[740,160],[820,190],[835,40]].forEach(([x,y],i)=>s+=`<g>${atp(x,y,i===1?26:20)}${RM?'':`<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="${1.6+i*.3}s" repeatCount="indefinite"/>`}</g>`);
+ s+=TL(560,30,'6CO₂ + 6H₂O',15)+`<path d="M560 40 L560 52" stroke="currentColor" stroke-width="0"/>`;
+ $('#heroSvg').innerHTML=noAnim(s);
+}
+
+/* vocab */
+const VOC=[['عملية لاهوائية','anaerobic process','عملية لا تتطلب وجود الأكسجين، مثل التحلل السكري.'],
+ ['التنفس الهوائي','aerobic respiration','المرحلة الثانية من التنفس الخلوي، تشمل حلقة كربس ونقل الإلكترون.'],
+ ['عملية هوائية','aerobic process','عملية تتطلب وجود الأكسجين.'],
+ ['التحلل السكري','glycolysis','تحلّل الجلوكوز في السيتوبلازم إلى جزيئي بيروفيت، مع إنتاج جزيئي ATP وجزيئي NADH صافيًا.'],
+ ['حلقة كربس','Krebs cycle','سلسلة تفاعلات في حشوة الميتوكندريا يتحلّل فيها البيروفيت إلى CO₂، وتسمى أيضًا دورة TCA أو حلقة حمض الستريك.'],
+ ['التخمر','fermentation','مسار لاهوائي يتبع التحلل السكري في السيتوبلازم، ويعيد تزويد الخلية بـ NAD⁺. نوعاه: اللبني والكحولي.'],
+ ['البكتيريا الخضراء المزرقة (مراجعة)','cyanobacteria','نوع من البكتيريا ذاتية التغذي، تقوم بعملية البناء الضوئي.',1],
+ ['أصل كلمة التحلل السكري','Glyco + lysis','من اليونانية: Glykys وتعني «حلو»، و lysis وتعني «تحلّل أو تحطّم».',1],
+ ['التركيز (استعمال علمي)','concentration','علميًّا: الكمية النسبية من المادة المذابة في مادة أخرى، مثل تركيز H⁺ على جانبي الغشاء. وفي الاستعمال الشائع: الاهتمام والانتباه.',1]];
+$('#flips').innerHTML=VOC.map(v=>`<button class="flip${v[3]?' rev':''}" aria-pressed="false"><span class="in"><span class="f"><strong>${v[0]}</strong><i>${v[1]}</i><span class="mut" style="font-size:13px">اضغطي للقلب</span></span><span class="b">${v[2]}</span></span></button>`).join('');
+$$('.flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+
+/* equation */
+{
+ const R=[['C₆H₁₂O₆','glu','<b>الجلوكوز (متفاعل):</b> مركب كربوني تجمع الخلية الإلكترونات منه. في البناء الضوئي هو <b>ناتج</b>.'],'+',
+  ['6O₂','o2','<b>الأكسجين (متفاعل):</b> يلزم لحلقة كربس ونقل الإلكترون، وهو المستقبل النهائي للإلكترونات. في البناء الضوئي هو <b>ناتج</b>.'],'→',
+  ['6CO₂','co2','<b>ثاني أكسيد الكربون (ناتج):</b> يتحرّر عند تحوّل البيروفيت وفي حلقة كربس. في البناء الضوئي هو <b>متفاعل</b>.'],'+',
+  ['6H₂O','h2o','<b>الماء (ناتج):</b> يتكوّن حين يستقبل الأكسجين الإلكترونات وأيونات H⁺ في نهاية سلسلة النقل. في البناء الضوئي هو <b>متفاعل</b>.'],'+',
+  ['طاقة','en','<b>الطاقة (ناتج):</b> تُخزَّن في جزيئات ATP التي تزوّد الخلايا بالطاقة لتؤدي وظائفها.']];
+ const P='6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂';let ph=false;
+ const draw=()=>{$('#eq').innerHTML=ph?`<span style="color:var(--ink)">${P}</span>`:R.map(e=>typeof e==='string'?`<span>${e}</span>`:`<button class="chip" data-k="${e[1]}" aria-pressed="false">${e[0]}</button>`).join('');
+  $$('#eq .chip').forEach(c=>c.onclick=()=>{press('#eq .chip','k',c.dataset.k);$('#eqInfo').innerHTML=R.find(e=>e[1]===c.dataset.k)[2]});
+  $('#flipEq').textContent=ph?'عودي إلى معادلة التنفس الخلوي':'قارني بمعادلة البناء الضوئي';
+  if(ph)$('#eqInfo').innerHTML='<b>البناء الضوئي</b> (بطاقة الضوء): نواتج التنفس الخلوي هي متفاعلاته، ومتفاعلات التنفس الخلوي هي نواتجه؛ فالعمليتان تسيران في اتجاهين متعاكسين.'};
+ $('#flipEq').onclick=()=>{ph=!ph;draw();if(!ph)$('#eqInfo').innerHTML='اضغطي على أي جزيء.'};draw();
+}
+
+/* stages map */
+{
+ const S={gly:['التحلل السكري','<b>المكان:</b> السيتوبلازم. <b>عملية لاهوائية</b> لا تتطلب الأكسجين. يتحلّل فيها الجلوكوز إلى جزيئي بيروفيت.'],
+  kb:['حلقة كربس','<b>المكان:</b> حشوة الميتوكندريا (يسبقها تفاعل التحوّل). <b>عملية هوائية</b> تتطلب الأكسجين. يتحلّل فيها البيروفيت إلى CO₂ وتُحمَّل الإلكترونات على NADH و FADH₂.'],
+  et:['نقل الإلكترون','<b>المكان:</b> الغشاء الداخلي للميتوكندريا. <b>عملية هوائية</b>. يُنتَج فيها معظم ATP، والأكسجين هو المستقبل النهائي للإلكترونات.']};
+ let k='gly';
+ $('#stChips').innerHTML=Object.entries(S).map(([key,v],i)=>`<button class="chip" data-k="${key}">${AR(i+1)}. ${v[0]}</button>`).join('');
+ const draw=()=>{
+  let s=`<defs>${mk('ca','#9c2f3f')}</defs>`;
+  s+=`<path d="M30 160 C20 40 220 20 330 60 C420 90 440 260 320 295 C180 330 40 290 30 160Z" fill="${k==='gly'?'#ffe9b8':'#fbe2dc'}" stroke="#9c2f3f" stroke-width="3"/>`;
+  s+=`<circle cx="150" cy="170" r="48" fill="#c9a2d6" stroke="#6b3f80" stroke-width="2.5"/>`+T(150,175,'النواة',13,'#3a1f45');
+  s+=`<g transform="translate(300 220) rotate(-20)"><ellipse rx="56" ry="26" fill="#e07a6e" stroke="#7a1f2c" stroke-width="3"/><path d="M-40 0 q10 -18 20 0 t20 0 t20 0 t20 0" fill="none" stroke="#a33a3f" stroke-width="3"/></g>`;
+  s+=`<rect x="250" y="175" width="105" height="85" rx="10" fill="none" stroke="#9c2f3f" stroke-width="2" stroke-dasharray="5 4"/><path d="M355 215 L420 190" stroke="#9c2f3f" stroke-width="2" stroke-dasharray="5 4"/>`;
+  s+=T(170,280,'السيتوبلازم',14)+T(230,24,'خلية حيوانية',15);
+  if(k==='gly')s+=`<g>${balls(110,95,6,'#c25e00',7)}</g>`+TL(110,78,'glucose → 2 pyruvate',12,'#7a3c00');
+  // mitochondrion big
+  s+=mito(585,165,160,110).replace('#f2b0a2',k==='kb'?'#ffe9b8':'#f2b0a2');
+  if(k==='et')s+=`<ellipse cx="585" cy="165" rx="150" ry="100" fill="none" stroke="#ffb300" stroke-width="7" stroke-opacity=".85"/>`;
+  s+=T(585,40,'الميتوكندريا',15);
+  s+=T(585,170,k==='kb'?'الحشوة: حلقة كربس':'',15,'#5e1622');
+  s+=`<path d="M200 100 C300 60 380 80 440 120" stroke="#9c2f3f" stroke-width="3" fill="none" marker-end="url(#ca)"/>`+T(330,72,'بيروفيت',13);
+  s+=`<rect x="${k==='gly'?18:640}" y="286" width="${k==='gly'?110:120}" height="26" rx="13" fill="${k==='gly'?'#1f63b8':'#9c2f3f'}"/>`+T(k==='gly'?73:700,304,k==='gly'?'لا يلزم O₂':'يلزم الأكسجين',13,'#fff');
+  $('#cellSvg').innerHTML=s;press('#stChips .chip','k',k);$('#stInfo').innerHTML=`<b>${S[k][0]}:</b> ${S[k][1]}`};
+ $$('#stChips .chip').forEach(c=>c.onclick=()=>{k=c.dataset.k;draw()});draw();
+}
+
+/* glycolysis */
+{
+ const S=[['البداية','جزيء جلوكوز سداسي الكربون في السيتوبلازم. اضغطي «الخطوة التالية».',0,0,0],
+  ['أولًا','ترتبط <b>مجموعتا فوسفات</b> بالجلوكوز بعد انفصالهما عن <b>جزيئي ATP</b>؛ فالتفاعلات التي تنتج طاقة تحتاج إلى طاقة بسيطة لتبدأ. ثم يتحلّل الجزيء السداسي الكربون إلى <b>مركبين ثلاثيي الكربون</b> (G3P).',2,0,0],
+  ['ثانيًا','تُضاف مجموعة فوسفات، ثم تتحد الإلكترونات وأيونات H⁺ مع <b>NAD⁺</b> فيتكوّن <b>جزيئا NADH</b>. يشبه NAD⁺ جزيء NADP⁺ الناقل للإلكترونات في البناء الضوئي.',2,0,2],
+  ['ثالثًا','يتحوّل المركبان الثلاثيا الكربون إلى <b>جزيئي بيروفيت</b>، وتُنتج في الوقت نفسه <b>أربعة جزيئات ATP</b>. الصافي: 4 − 2 = <b>2 ATP</b>.',2,4,2]];
+ let st=0;
+ $('#glSteps').innerHTML=S.map((x,i)=>`<button class="chip" data-k="${i}">${i?x[0]:'▶'}</button>`).join('');
+ const draw=()=>{
+  let s=`<defs>${mk('ga','#9c2f3f')}${mk('gb','#1f63b8')}</defs>`;
+  s+=T(220,22,'سكر الجلوكوز',14)+balls(220,44,6,'#c25e00');
+  if(st>=1){s+=atp(55,50,17)+atp(385,50,17)+`<path d="M75 62 Q120 90 165 60" stroke="#c25e00" stroke-width="3" fill="none" marker-end="url(#ga)"/><path d="M365 62 Q320 90 275 60" stroke="#c25e00" stroke-width="3" fill="none" marker-end="url(#ga)"/>`+pill(55,100,'ADP','#e7f5e7','#2e7d32',56)+pill(385,100,'ADP','#e7f5e7','#2e7d32',56);
+   s+=`<path d="M220 60 V95 M220 95 L150 130 M220 95 L290 130" stroke="#9c2f3f" stroke-width="4" fill="none"/>`+balls(140,150,3,'#9c2f3f')+balls(300,150,3,'#9c2f3f')+TL(140,178,'G3P',13)+TL(300,178,'G3P',13)}
+  if(st>=2)[[60,'l'],[380,'r']].forEach(([x])=>{s+=pill(x,205,'NAD⁺','#e3eeff','#1f63b8',60)+`<path d="M${x} 220 V240" stroke="#1f63b8" stroke-width="3" marker-end="url(#gb)"/>`+pill(x,258,'NADH','#1f63b8','#fff',60)});
+  if(st>=2)s+=`<path d="M140 185 V280 M300 185 V280" stroke="#9c2f3f" stroke-width="4" marker-end="url(#ga)"/>`;
+  if(st>=3){s+=balls(140,302,3,'#5e1622')+balls(300,302,3,'#5e1622')+T(140,326,'بيروفيت',13)+T(300,326,'بيروفيت',13);
+   s+=atp(205,220,15,'2')+atp(235,252,15,'2')}
+  $('#glSvg').innerHTML=s;
+  $('#glInfo').innerHTML=(st?`<b>${S[st][0]}:</b> `:'')+S[st][1];
+  const [,, u,p,n]=S[st];
+  $('#glTally').innerHTML=`<span style="color:var(--atp)">ATP مستهلك: ${AR(u)}</span><span style="color:var(--atp)">ATP منتج: ${AR(p)}</span><span style="color:var(--atp)"><b>الصافي: ${AR(p-u)}</b></span><span style="color:var(--nad)">NADH: ${AR(n)}</span>`;
+  press('#glSteps .chip','k',st);$('#glNext').disabled=st===3};
+ $$('#glSteps .chip').forEach(c=>c.onclick=()=>{st=+c.dataset.k;draw()});
+ $('#glNext').onclick=()=>{if(st<3)st++;draw()};$('#glReset').onclick=()=>{st=0;draw()};draw();
+}
+
+/* Krebs */
+{
+ const S=[['البداية','جزيء <b>بيروفيت</b> ثلاثي الكربون (ناتج التحلل السكري) ينتقل إلى حشوة الميتوكندريا. اضغطي «الخطوة التالية».',[0,0,0,0]],
+  ['تفاعل التحوّل','قبل الحلقة يتفاعل البيروفيت مع <b>مرافق الإنزيم-أ (CoA)</b>، فيتحرّر <b>CO₂</b> وينتج مركب ثنائي الكربون هو <b>أستيل CoA</b>، ويتحوّل NAD⁺ إلى <b>NADH</b>.',[1,0,1,0]],
+  ['1. حمض الستريك','تبدأ الحلقة بارتباط <b>أستيل CoA</b> (كربونان) مع مركب <b>رباعي الكربون</b>، فيتكوّن مركب سداسي الكربون يسمى <b>حمض الستريك</b>، ويعود CoA ليرتبط ببيروفيت جديد.',[1,0,1,0]],
+  ['2. تحلّل حمض الستريك','يتحلّل حمض الستريك في سلسلة تفاعلات، فينتج <b>جزيئي CO₂</b> و<b>جزيء ATP</b> و<b>ثلاثة NADH</b> و<b>جزيء FADH₂</b>. FAD ناقل إلكترونات آخر يشبه NAD⁺.',[3,1,4,1]],
+  ['3. تجديد المركب الرباعي','يُعاد تكوين المركب <b>رباعي الكربون</b> لتستمر الحلقة مع أستيل CoA جديد. لاحظي: دخلت 3 ذرات كربون مع البيروفيت وخرجت 3 في صورة CO₂.',[3,1,4,1]],
+  ['دورتان لكل جلوكوز','ينتج جزيئا بيروفيت من كل جلوكوز، فتدور الحلقة <b>مرتين</b>. النواتج النهائية: <b>6 CO₂</b> و<b>2 ATP</b> و<b>8 NADH</b> و<b>2 FADH₂</b>. تنتقل NADH و FADH₂ إلى المرحلة التالية.',[6,2,8,2]]];
+ let st=0;
+ $('#kbSteps').innerHTML=S.map((x,i)=>`<button class="chip" data-k="${i}">${i?AR(i):'▶'}</button>`).join('');
+ const N=[[230,140,'أستيل CoA',2],[360,250,'حمض الستريك',6],[230,360,'مركب خماسي',5],[100,250,'مركب رباعي',4]];
+ const draw=()=>{
+  let s=`<defs>${mk('ka','#9c2f3f')}</defs>`;
+  s+=`<circle cx="230" cy="250" r="110" fill="none" stroke="${st>=2?'#9c2f3f':'#e3c7c4'}" stroke-width="8" stroke-dasharray="${st>=2&&st<5?'none':'10 8'}"/>`;
+  if(st>=2&&!RM)s+=`<circle r="9" fill="#ffd166" stroke="#c25e00" stroke-width="2"><animateMotion dur="5s" repeatCount="indefinite" path="M230 140 A110 110 0 1 1 229.9 140"/></circle>`;
+  s+=T(230,248,'حلقة كربس',17)+T(230,270,st>=5?'(دورتان)':'',13,'currentColor',400);
+  s+=TL(230,18,'pyruvate',12)+T(230,36,'بيروفيت',13)+balls(230,56,3,'#5e1622',7);
+  if(st>=1){s+=`<path d="M230 68 V122" stroke="#9c2f3f" stroke-width="4" marker-end="url(#ka)"/>`+pill(120,82,'CO₂','#eee','#555',52)+`<path d="M222 82 H150" stroke="#777" stroke-width="2.5" marker-end="url(#ka)"/>`+pill(340,82,'NADH','#1f63b8','#fff',62)+`<path d="M238 82 H305" stroke="#1f63b8" stroke-width="2.5" marker-end="url(#ka)"/>`}
+  N.forEach(([x,y,l,c],i)=>{const show=i===0?st>=1:st>=2;if(!show)return;const hl=(i===0&&st===1)||(i===1&&st===2)||(i===2&&st===3)||(i===3&&st===4);
+   s+=`<rect class="bx" x="${x-58}" y="${y-30}" width="116" height="58" rx="14" style="${hl?'stroke:#ffb300;stroke-width:4':''}"/>`+T(x,y-10,l,13)+balls(x,y+12,c,i===0?'#9c2f3f':'#c25e00',6)});
+  if(st>=3){s+=pill(420,320,'CO₂','#eee','#555',52)+pill(420,350,'CO₂','#eee','#555',52)+pill(300,400,'3 NADH','#1f63b8','#fff',70)+pill(130,400,'FADH₂','#f3df8a','#6a5200',64)+atp(30,330,17)}
+  $('#kbSvg').innerHTML=s;
+  $('#kbInfo').innerHTML=`<b>${S[st][0]}:</b> ${S[st][1]}`;
+  const [c,a,n,f]=S[st][2];
+  $('#kbTally').innerHTML=`<span>CO₂: ${AR(c)}</span><span style="color:var(--atp)">ATP: ${AR(a)}</span><span style="color:var(--nad)">NADH: ${AR(n)}</span><span style="color:var(--fad)">FADH₂: ${AR(f)}</span><span class="mut">${st>=5?'لكل جلوكوز':'لكل بيروفيت'}</span>`;
+  press('#kbSteps .chip','k',st);$('#kbNext').disabled=st===5};
+ $$('#kbSteps .chip').forEach(c=>c.onclick=()=>{st=+c.dataset.k;draw()});
+ $('#kbNext').onclick=()=>{if(st<5)st++;draw()};$('#kbReset').onclick=()=>{st=0;draw()};draw();
+}
+
+/* ETC */
+{
+ const S=[['البداية','الغشاء الداخلي للميتوكندريا: الحيز بين الغشاءين في الأعلى، والحشوة في الأسفل. اضغطي «الخطوة التالية».'],
+  ['أولًا','تنتقل الإلكترونات على طول غشاء الميتوكندريا من بروتين إلى آخر. وعندما تتحرّر من <b>NADH</b> و <b>FADH₂</b> يتحوّلان إلى <b>NAD⁺</b> و <b>FAD</b>، وتتحرّر أيونات <b>H⁺</b> في الحشوة.'],
+  ['ثانيًا','تُضَخّ أيونات <b>H⁺</b> من الحشوة عبر الغشاء الداخلي إلى <b>الحيز بين الغشاءين</b>، فيرتفع تركيزها هناك.'],
+  ['ثالثًا','بسبب فرق التركيز تنتشر أيونات H⁺ عائدةً إلى الحشوة عبر <b>إنزيم بناء ATP</b>، فيتكوّن <b>ATP</b> (الأسموزية الكيميائية). ويستقبل <b>الأكسجين</b> الإلكترونات و H⁺ في النهاية فيتكوّن <b>الماء</b>؛ فهو <b>المستقبل النهائي للإلكترون</b>.']];
+ let st=0;
+ $('#etSteps').innerHTML=S.map((x,i)=>`<button class="chip" data-k="${i}">${i?x[0]:'▶'}</button>`).join('');
+ const hp=(x,y)=>`<g><circle cx="${x}" cy="${y}" r="9" fill="#c2185b"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="10" font-family="Readex Pro" fill="#fff" direction="ltr">H+</text></g>`;
+ const TOP=[[110,40],[200,60],[290,35],[380,62],[470,40],[150,80],[330,82],[420,30],[250,88],[520,70],[60,72],[560,38]];
+ const draw=()=>{
+  let s=`<defs>${mk('ea','#7a1f2c')}${mk('eb','#c2185b')}</defs>`;
+  s+=T(90,24,'الحيز بين الغشاءين',14)+T(80,332,'حشوة الميتوكندريا',14);
+  s+=`<rect x="0" y="140" width="760" height="60" fill="#e9c98f" opacity=".45"/>`;
+  for(let x=8;x<760;x+=16)s+=`<circle cx="${x}" cy="143" r="6" fill="#d98a7a"/><circle cx="${x}" cy="197" r="6" fill="#d98a7a"/>`;
+  const P=[[130,64],[250,56],[370,64],[480,50]];
+  P.forEach(([x,w],i)=>s+=`<rect x="${x-w/2}" y="122" width="${w}" height="96" rx="20" fill="${['#c98bd6','#8d8fd6','#c98bd6','#8d8fd6'][i]}" stroke="${st===1?'#ffb300':'#333'}" stroke-width="${st===1?4:1.5}"/>`);
+  s+=T(305,116,'بروتينات نقل الإلكترون',13);
+  s+=`<rect x="630" y="110" width="70" height="120" rx="24" fill="#f6c58a" stroke="${st===3?'#ffb300':'#333'}" stroke-width="${st===3?5:1.5}"/><rect x="652" y="140" width="26" height="60" fill="#e8a65a"/>`+T(665,250,'إنزيم بناء ATP',13);
+  if(st>=1){s+=pill(70,250,'NADH','#1f63b8','#fff',62)+pill(70,290,'FADH₂','#f3df8a','#6a5200',64)+`<path d="M100 245 Q115 225 120 220" stroke="#1f63b8" stroke-width="2.5" fill="none" marker-end="url(#ea)"/>`+TL(170,262,'→ NAD⁺ , FAD',12);
+   const path='M120 175 C170 150 200 190 250 172 S330 150 370 172 S440 190 480 172 C540 160 560 220 560 262';
+   s+=`<path d="${path}" fill="none" stroke="#222" stroke-width="3" stroke-dasharray="6 5" opacity=".7"/>`;
+   s+=`<circle r="8" fill="#ffeb3b" stroke="#222" stroke-width="2" cx="120" cy="175">${RM?'':`<animateMotion dur="2.4s" repeatCount="indefinite" path="M0 0 C50 -25 80 15 130 -3 S210 -25 250 -3 S320 15 360 -3 C420 -15 440 45 440 87"/>`}</circle>`+TL(140,160,'e⁻',13)}
+  const nH=[0,0,8,12][st];
+  TOP.slice(0,nH).forEach(([x,y])=>s+=hp(x,y));
+  if(st===1)[[200,300],[330,290],[450,305]].forEach(([x,y])=>s+=hp(x,y));
+  if(st===2)[[250,215],[370,215]].forEach(([x])=>s+=`<path d="M${x} 232 V100" stroke="#c2185b" stroke-width="3" marker-end="url(#eb)"/>`);
+  if(st===3){s+=`<path d="M665 70 V300" stroke="#c2185b" stroke-width="4" marker-end="url(#eb)"/><g>${hp(665,90)}${RM?'':`<animateTransform attributeName="transform" type="translate" from="0 0" to="0 190" dur="1.6s" repeatCount="indefinite"/>`}</g>`;
+   s+=TL(600,300,'ADP + P',13)+atp(720,300,20);
+   s+=`<circle cx="560" cy="285" r="18" fill="#d7ecff" stroke="#1f63b8" stroke-width="2"/>`+TL(560,290,'½O₂',12,'#0d3a75')+TL(500,322,'2H⁺ + 2e⁻',12,'#c2185b')+TL(560,330,'→ H₂O',13,'#1f63b8')}
+  if(st===2)s+=T(380,18,'تركيز H⁺ مرتفع هنا',14,'#c2185b');
+  $('#etSvg').innerHTML=s;
+  $('#etInfo').innerHTML=(st?`<b>${S[st][0]}:</b> `:'')+S[st][1];
+  $('#etTally').innerHTML=`<span>H⁺ في الحيز بين الغشاءين: ${AR(nH)}</span><span style="color:var(--atp)">ATP: ${st===3?'يتكوّن':'—'}</span><span style="color:var(--nad)">H₂O: ${st===3?'يتكوّن':'—'}</span>`;
+  press('#etSteps .chip','k',st);$('#etNext').disabled=st===3};
+ $$('#etSteps .chip').forEach(c=>c.onclick=()=>{st=+c.dataset.k;draw()});
+ $('#etNext').onclick=()=>{if(st<3)st++;draw()};$('#etReset').onclick=()=>{st=0;draw()};draw();
+}
+
+/* fermentation */
+{
+ const O={mus:['خلية عضلية هيكلية','lac'],bac:['بكتيريا اللبن','lac'],yst:['الخميرة','alc']};
+ let org='mus',o2=false;
+ $('#orgChips').innerHTML=Object.entries(O).map(([k,v])=>`<button class="chip" data-k="${k}">${v[0]}</button>`).join('');
+ $('#o2Chips').innerHTML=`<button class="chip" data-k="1">الأكسجين متوافر</button><button class="chip" data-k="0">الأكسجين غير كافٍ</button>`;
+ const draw=()=>{
+  const kind=O[org][1],aer=o2&&org!=='bac';
+  let s=`<defs>${mk('fa','#9c2f3f')}${mk('fb','#1f63b8')}</defs>`;
+  s+=T(110,24,'جلوكوز',14)+balls(110,44,6,'#c25e00',7);
+  s+=`<path d="M110 58 V230" stroke="#9c2f3f" stroke-width="10" marker-end="url(#fa)"/>`;
+  s+=`<text x="110" y="140" text-anchor="middle" font-family="Readex Pro" font-size="12" fill="#fff" writing-mode="tb" letter-spacing="2">GLYCOLYSIS</text>`;
+  s+=pill(40,110,'2 ADP','#e7f5e7','#2e7d32',58)+atp(40,165,18)+`<path d="M40 124 V145" stroke="#2e7d32" stroke-width="2.5" marker-end="url(#fa)"/>`;
+  s+=pill(200,105,'NAD⁺','#e3eeff','#1f63b8',58)+pill(200,165,'NADH','#1f63b8','#fff',58)+`<path d="M175 118 Q160 140 175 155" stroke="#1f63b8" stroke-width="2.5" fill="none" marker-end="url(#fb)"/>`;
+  s+=T(110,268,'2 بيروفيت',14)+balls(80,248,3,'#5e1622',6)+balls(140,248,3,'#5e1622',6).replace(/^/,'');
+  if(aer){s+=`<path d="M160 260 H260" stroke="#9c2f3f" stroke-width="5" marker-end="url(#fa)"/>`+`<g transform="translate(340 260) scale(.45)">${mito(0,0,160,95)}</g>`+T(340,320,'حلقة كربس ونقل الإلكترون',13)+atp(340,195,24,'36')+`<circle cx="210" cy="225" r="16" fill="#d7ecff" stroke="#1f63b8" stroke-width="2"/>`+TL(210,230,'O₂',12,'#0d3a75')}
+  else if(kind==='lac'){s+=`<path d="M160 255 Q320 250 330 90" stroke="#9c2f3f" stroke-width="5" fill="none" marker-end="url(#fa)"/>`+T(340,50,'2 حمض اللاكتيك',15)+balls(340,72,3,'#b3261e',7)+`<path d="M220 165 Q290 170 300 120" stroke="#1f63b8" stroke-width="2.5" fill="none" stroke-dasharray="5 4"/>`+T(290,200,'يعود NAD⁺',12,'#1f63b8')}
+  else{s+=`<path d="M160 255 H300" stroke="#9c2f3f" stroke-width="5" marker-end="url(#fa)"/>`+T(355,250,'2 أسيتالدهيد',13)+balls(355,270,2,'#7a5a00',7)+`<path d="M355 235 V110" stroke="#9c2f3f" stroke-width="5" marker-end="url(#fa)"/>`+T(355,62,'2 إيثانول',15)+balls(355,84,2,'#7a5a00',7)+`<path d="M230 255 V310" stroke="#777" stroke-width="3" marker-end="url(#fa)"/>`+TL(230,330,'2CO₂',14)+T(290,175,'NAD⁺ يعود',12,'#1f63b8')}
+  $('#fmSvg').innerHTML=s;
+  let txt;
+  if(org==='bac')txt=o2?'تقوم <b>بكتيريا اللبن</b> بالتخمر اللبني ويُنتَج حمض اللاكتيك، وبه تُصنع أطعمة مثل <b>الجبن واللبن الرائب (الزبادي) والقشدة الحامضة</b>.':'<b>بكتيريا اللبن</b> تُنتج حمض اللاكتيك بالتخمر، وبه تُصنع أطعمة مثل <b>الجبن واللبن الرائب والقشدة الحامضة</b>.';
+  else if(aer)txt='بوجود الأكسجين ينتقل البيروفيت إلى الميتوكندريا، فيتم <b>التنفس الهوائي</b> (حلقة كربس ونقل الإلكترون) ويُنتج نحو <b>36 ATP</b> لكل جلوكوز في الخلايا حقيقية النواة.';
+  else if(kind==='lac')txt='<b>التخمر اللبني:</b> تحوّل الإنزيمات البيروفيت إلى <b>حمض اللاكتيك</b> بنقل الإلكترونات العالية الطاقة وH⁺ من NADH، فيعود NAD⁺ ليستمر التحلل السكري. يحدث في العضلات الهيكلية عند نقص الأكسجين في أثناء التمارين المجهدة، ويسبب تراكم حمض اللاكتيك إجهاد الخلايا العضلية والشعور بالألم.';
+  else txt='<b>التخمر الكحولي:</b> يتحوّل البيروفيت إلى <b>كحول إيثيلي</b> و<b>ثاني أكسيد الكربون</b>، وتوفّر NADH الإلكترونات فتتحوّل إلى NAD⁺. تقوم به <b>الخميرة</b> وبعض أنواع البكتيريا.';
+  $('#fmInfo').innerHTML=`<b>${O[org][0]}:</b> ${txt}`;
+  $('#fmTally').innerHTML=`<span style="color:var(--atp)">ATP لكل جلوكوز: ${aer?'نحو ٣٦':'٢ فقط'}</span><span>${aer?'تنفس هوائي':'تنفس لاهوائي'}</span>`;
+  press('#orgChips .chip','k',org);press('#o2Chips .chip','k',o2?1:0);
+  $$('#o2Chips .chip').forEach(c=>c.disabled=org==='bac');
+ };
+ $$('#orgChips .chip').forEach(c=>c.onclick=()=>{org=c.dataset.k;draw()});$$('#o2Chips .chip').forEach(c=>c.onclick=()=>{o2=c.dataset.k==='1';draw()});draw();
+ const OPT=['لبني','كحولي','كلاهما'];
+ const ST=[['ينتج حمض اللاكتيك',0],['ينتج الكحول الإيثيلي',1],['ينطلق فيه ثاني أكسيد الكربون',1],['يحدث في العضلات الهيكلية عند نقص الأكسجين',0],['تقوم به الخميرة',1],['يُستخدم في صناعة الجبن واللبن الرائب',0],['يعيد تكوين NAD⁺ ليستمر التحلل السكري',2],['يحدث في السيتوبلازم ولا يحتاج إلى الأكسجين',2],['يتبع التحلل السكري ويكون ناتجه من ATP قليلًا',2]];
+ let r=0,d=0;
+ $('#fmSort').innerHTML=ST.map((s,i)=>`<div class="card sort" data-i="${i}"><span>${s[0]}</span><div class="opts">${OPT.map((o,j)=>`<button class="chip" data-j="${j}">${o}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
+ $$('#fmSort .sort').forEach(row=>{const a=ST[row.dataset.i][1];row.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(row.dataset.done)return;row.dataset.done=1;d++;const ok=+b.dataset.j===a;if(ok)r++;
+  b.classList.add(ok?'right':'wrong');if(!ok)row.querySelector(`[data-j="${a}"]`).classList.add('right');row.classList.add(ok?'ok':'bad');const fb=row.querySelector('.fb');fb.hidden=false;fb.textContent=ok?'صحيح.':`الإجابة: ${OPT[a]}.`;
+  if(d===ST.length){$('#fmScore').textContent=`صنّفتِ صحيحًا ${AR(r)} من ${AR(ST.length)}.`;if(!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:Math.round(r/ST.length*100),tasks:ST.length},'*')}catch(e){}}}})});
+}
+
+/* photosynthesis link */
+{
+ const M={o2:['O₂','الأكسجين','ناتج من البناء الضوئي (تحلّل الماء)، ومتفاعل في التنفس الخلوي (المستقبل النهائي للإلكترون).',1,110],
+  glu:['جلوكوز','الجلوكوز','ناتج من حلقة كالفن في البلاستيدة الخضراء، ويتحلّل بالتحلل السكري ثم في الميتوكندريا.',1,250],
+  co2:['CO₂','ثاني أكسيد الكربون','ناتج من حلقة كربس في الميتوكندريا، ويُثبَّت في حلقة كالفن في البلاستيدة الخضراء.',0,180],
+  h2o:['H₂O','الماء','ناتج من سلسلة نقل الإلكترون في الميتوكندريا، ويتحلّل في التفاعلات الضوئية في البلاستيدة الخضراء.',0,40]};
+ let k=null;
+ $('#lkChips').innerHTML=Object.entries(M).map(([key,v])=>`<button class="chip" data-k="${key}">${v[1]}</button>`).join('');
+ const draw=()=>{
+  let s=`<defs>${mk('la','#2e7d32')}${mk('lb','#9c2f3f')}</defs>`;
+  s+=`<rect x="20" y="30" width="230" height="240" rx="60" fill="#a5d6a7" stroke="#2e7d32" stroke-width="4"/>`+T(135,70,'البلاستيدة الخضراء',16,'#1b4d1e')+T(135,96,'البناء الضوئي',13,'#1b4d1e',400);
+  s+=`<rect x="470" y="30" width="230" height="240" rx="60" fill="#e07a6e" stroke="#7a1f2c" stroke-width="4"/>`+T(585,70,'الميتوكندريا',16,'#4a0f18')+T(585,96,'التنفس الخلوي',13,'#4a0f18',400);
+  s+=atp(585,200,22)+atp(135,200,18);
+  Object.entries(M).forEach(([key,v])=>{const y=v[4]+20,on=k===key,toMito=v[3];
+   s+=`<path d="${toMito?`M255 ${y} H462`:`M465 ${y} H258`}" stroke="${on?'#ffb300':toMito?'#2e7d32':'#9c2f3f'}" stroke-width="${on?7:4}" marker-end="url(#${toMito?'la':'lb'})"/>`;
+   s+=`<rect x="320" y="${y-16}" width="80" height="30" rx="15" fill="var(--card)" stroke="${on?'#ffb300':'#999'}" stroke-width="${on?3:1.5}"/>`+(key==='glu'?T(360,y+5,v[0],13):TL(360,y+5,v[0],14))});
+  s+=T(360,312,'الأسهم الخضراء من البلاستيدة، والعنابية من الميتوكندريا',12,'currentColor',400);
+  $('#lkSvg').innerHTML=s;press('#lkChips .chip','k',k);if(k)$('#lkInfo').innerHTML=`<b>${M[k][1]}:</b> ${M[k][2]}`};
+ $$('#lkChips .chip').forEach(c=>c.onclick=()=>{k=c.dataset.k;draw()});draw();
+}
+
+}
+</script>
+</body>
+</html>
