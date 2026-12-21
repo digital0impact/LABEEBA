@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>العناصر الانتقالية</title>
+<meta name="claude:search" content="درس علوم تفاعلي باللغة العربية عن العناصر الانتقالية: فلزات المجموعات 3–12، وثلاثية الحديد (الحديد والكوبالت والنيكل)، واستخدامات التنجستون والزئبق والكروم ومجموعة البلاتين، والعامل المحفز، واللانثانيدات والأكتنيدات والعناصر المصنعة، وطب الأسنان ومواده. تستكشف الطالبة جدولًا دوريًّا تفاعليًّا، وتختبر الفلزات بمغناطيس، وترفع الحرارة لترى انصهارها، وتقارن تفاعلًا بعامل محفز وبدونه، وتصنّف العبارات، ثم تضغط «أنهيت الدرس». صفحة بألوان الفولاذ الأزرق والنحاس.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* IDEA: فولاذ أزرق ونحاس — مصنع فلزات */
+:root{color-scheme:light dark;--bg:light-dark(#f2f5f8,#0f141a);--card:light-dark(#fff,#18212b);--ink:light-dark(#16222e,#e6edf3);--mut:light-dark(#536475,#9fb0c0);--line:light-dark(#d6e0e8,#2c3a48);--g:light-dark(#1f5f8b,#7cc0ee);--g2:light-dark(#123c5a,#cfe8fa);--gl:light-dark(#e2eef7,#1c2c3a);--acc:light-dark(#b85a1e,#ffa766);--ok:light-dark(#1f7a3a,#6fd27a);--no:light-dark(#b3261e,#ff8a80);--tr:light-dark(#9fd3f2,#2c6d96);--ln:light-dark(#f7d35a,#8a6d10);--ac:light-dark(#f4a27a,#8a4320);--rep:light-dark(#e3e8ec,#28323c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:1.25;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(26px,4vw,34px);color:var(--g2)}h3{font-size:20px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1080px;margin:auto}.alt{background:light-dark(#e6edf3,#131b23)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.btn{font:600 16px "IBM Plex Sans Arabic",sans-serif;min-height:44px;padding:8px 18px;border-radius:12px;border:1.5px solid var(--g);background:var(--g);color:light-dark(#fff,#0f141a);cursor:pointer}
+.btn.o{background:transparent;color:var(--g)}button:focus-visible,[tabindex]:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.mut{color:var(--mut)}.tag{display:inline-block;font-size:14px;background:var(--gl);color:var(--g2);border-radius:99px;padding:2px 12px}.note{font-size:14px;color:var(--mut)}
+.fig svg{display:block;width:100%;height:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:start}
+.chips,.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.chips{margin:8px 0}
+.chip{min-height:44px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:15px "IBM Plex Sans Arabic";cursor:pointer}
+.chip[aria-pressed=true]{background:var(--g);border-color:var(--g);color:light-dark(#fff,#0f141a)}
+.chip.right{background:var(--ok);border-color:var(--ok);color:light-dark(#fff,#0f141a)}.chip.wrong{background:var(--no);border-color:var(--no);color:#fff}
+.info{background:var(--gl);border-radius:14px;padding:12px 14px;margin-top:10px;min-height:70px}
+.reveal{margin-top:10px}.reveal summary{cursor:pointer;color:var(--g);font-weight:600;min-height:44px;display:flex;align-items:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(180deg,light-dark(#cfe0ee,#1a2836),var(--bg));padding-bottom:0}
+.hero h1{font-size:clamp(32px,6vw,50px);color:var(--g2);line-height:1.08}
+.hero p{max-width:64ch;margin:0}
+nav.scroll{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
+@media(min-width:900px){nav.scroll{justify-content:center;flex-wrap:wrap}}
+</style>
+<header class="band hero">
+  <div class="wrap" style="display:grid;gap:8px">
+    <span class="tag" style="justify-self:start">العلوم · الدرس 3</span>
+    <h1>العناصر الانتقالية</h1>
+    <p>تُسمّى المجموعات 3–12 في الجدول الدوري <b>العناصر الانتقالية</b>، وجميعها فلزات. تجدينها حولك في كل مكان: في الفولاذ الذي تُبنى منه ناطحات السحاب والجسور، وفي فتيل المصباح، وفي الهيموجلوبين الذي ينقل الأكسجين في دمك.</p>
+    <div class="fig"><svg id="heroSvg" viewBox="0 0 900 240" role="img" aria-label="ناطحات سحاب وجسر من الفولاذ، وفوقها بطاقات الحديد والكوبالت والنيكل"></svg></div>
+  </div>
+</header>
+<nav class="scroll" aria-label="أقسام الدرس">
+  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#metals">الفلزات</a><a href="#triad">ثلاثية الحديد</a><a href="#uses">الاستخدامات</a><a href="#cat">العامل المحفز</a><a href="#inner">الداخلية</a><a href="#act">الأكتنيدات</a><a href="#dent">طب الأسنان</a><a href="#sortS">نشاط</a>
+</nav>
+
+<style>
+.goals{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.goals a{display:block;text-decoration:none;color:inherit}.goals b{display:block;color:var(--acc);font-family:"Readex Pro";font-size:15px}
+</style>
+<section class="band" id="goals"><div class="wrap">
+  <h2>الأهداف</h2>
+  <p class="mut">بعد هذا الدرس ستكونين قادرة على أن:</p>
+  <div class="goals">
+    <a class="card" href="#metals"><b>الهدف الأول</b>تحدّدي خصائص بعض العناصر الانتقالية.</a>
+    <a class="card" href="#inner"><b>الهدف الثاني</b>تميّزي بين اللانثانيدات والأكتنيدات.</a>
+    <div class="card"><b style="color:var(--g)">الأهمية</b>تُستخدم العناصر الانتقالية في الكثير من الأشياء، ومنها الكهرباء في منزلك، والحديد للبناء.</div>
+  </div>
+</div></section>
+
+<style>
+.flips{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}
+.flip{perspective:900px;border:0;background:none;padding:0;min-height:160px;cursor:pointer;font:inherit;color:inherit;text-align:start}
+.flip .in{position:relative;display:block;height:100%;min-height:160px;transition:transform .5s;transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;padding:16px;display:flex;flex-direction:column;justify-content:center;gap:4px;border:1px solid var(--line)}
+.flip .f{background:var(--card)}.flip .f strong{font-family:"Readex Pro";font-size:20px;color:var(--g2)}.flip .f i{font-style:normal;color:var(--mut);font-size:14px;direction:ltr;text-align:end}
+.flip .b{background:var(--gl);transform:rotateY(180deg);font-size:15px;line-height:1.6}
+.flip.rev .f{background:light-dark(#fdf3d6,#2e2710)}
+</style>
+<section class="band alt" id="vocab"><div class="wrap">
+  <h2>المفردات</h2>
+  <p class="mut">اضغطي على كل بطاقة لتقلبيها. البطاقة الصفراء مراجعة لمفردة سابقة.</p>
+  <div class="flips" id="flips"></div>
+</div></section>
+
+<style>
+.pt-wrap{overflow-x:auto;padding-bottom:6px}
+.pt{display:grid;grid-template-columns:repeat(18,minmax(34px,1fr));gap:3px;min-width:640px;direction:ltr}
+.pt button,.pt .gap{aspect-ratio:1;border-radius:6px;border:1px solid transparent;font:600 13px "Readex Pro",sans-serif;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;cursor:pointer;color:var(--ink)}
+.pt button small{font:10px "IBM Plex Sans Arabic";opacity:.75}
+.pt .rep{background:var(--rep)}.pt .tr{background:var(--tr)}.pt .ln{background:var(--ln)}.pt .ac{background:var(--ac)}
+.pt .gap{background:none;cursor:default}.pt .sp{grid-column:span 18;height:8px}
+.pt button.sel{outline:3px solid var(--acc);outline-offset:1px;z-index:1}
+.pt.fade button:not(.tr){opacity:.35}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;margin:8px 0}.legend i{display:inline-block;width:16px;height:16px;border-radius:4px;vertical-align:-3px;margin-inline-end:5px}
+</style>
+<section class="band" id="metals"><div class="wrap">
+  <h2>الفلزات</h2>
+  <div class="two">
+    <div>
+      <p style="margin-top:0">تُسمّى المجموعات <b>3–12</b> العناصر الانتقالية، وجميعها <b>فلزات</b>. وإذا تتبّعنا هذه الفلزات في الجدول الدوري من اليسار إلى اليمين نجد أن خصائصها <b>لا يحكمها نمط تغيّر واضح</b>، مقارنة بالتغيّر الذي يحدث للعناصر الممثلة.</p>
+      <p>وتكون معظم العناصر الانتقالية <b>متحدة</b> مع عناصر أخرى على هيئة خامات، وقد يكون بعضها <b>حرًّا</b> مثل الذهب والفضة.</p>
+    </div>
+    <div class="card">
+      <h3>وضّحي (الشكل 13)</h3>
+      <p style="margin-top:0">تحتوي البنايات والجسور على الفولاذ. لماذا يُستخدم الفولاذ في البناء؟</p>
+      <details class="reveal" style="margin:0"><summary>الإجابة</summary><p style="margin:0">لأن الفولاذ (مزيج الحديد مع الكربون وفلزات أخرى) <b>قوي ومتين</b> يتحمّل الأوزان الكبيرة، لذا تعتمد عليه الجسور وناطحات السحاب.</p></details>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>الجدول الدوري التفاعلي</h3>
+    <p class="mut" style="margin-top:0">اضغطي أي عنصر لتعرفي نوعه وما ذكره الدرس عنه.</p>
+    <div class="chips" id="ptMode"><button class="chip" data-m="all" aria-pressed="true">كل العناصر</button><button class="chip" data-m="tr" aria-pressed="false">أبرزي العناصر الانتقالية</button></div>
+    <div class="legend"><span><i style="background:var(--rep)"></i>عناصر ممثلة</span><span><i style="background:var(--tr)"></i>عناصر انتقالية (3–12)</span><span><i style="background:var(--ln)"></i>لانثانيدات</span><span><i style="background:var(--ac)"></i>أكتنيدات</span></div>
+    <div class="pt-wrap"><div class="pt" id="pt"></div></div>
+    <div class="info" id="ptInfo" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<style>
+.triad{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;direction:ltr;margin:6px 0 12px}
+.triad div{width:108px;border-radius:12px;background:var(--tr);text-align:center;padding:10px 6px;font-family:"Readex Pro"}
+.triad b{display:block;font-size:30px}.triad span{font-size:13px}
+.ayah{font-family:"Amiri","Traditional Arabic","IBM Plex Sans Arabic",serif;font-size:21px;line-height:2.1;text-align:center;margin:0}
+.uses{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.uses div{background:var(--gl);border-radius:12px;padding:10px 12px;font-size:15px}.uses b{display:block;color:var(--acc);font-family:"Readex Pro"}
+</style>
+<section class="band alt" id="triad"><div class="wrap">
+  <h2>ثلاثية الحديد</h2>
+  <div class="card">
+    <p class="mut" style="margin:0 0 6px">جاء ذكر الحديد في قوله تعالى:</p>
+    <p class="ayah">﴿لَقَدْ أَرْسَلْنَا رُسُلَنَا بِالْبَيِّنَاتِ وَأَنزَلْنَا مَعَهُمُ الْكِتَابَ وَالْمِيزَانَ لِيَقُومَ النَّاسُ بِالْقِسْطِ ۖ وَأَنزَلْنَا الْحَدِيدَ فِيهِ بَأْسٌ شَدِيدٌ وَمَنَافِعُ لِلنَّاسِ وَلِيَعْلَمَ اللَّهُ مَن يَنصُرُهُ وَرُسُلَهُ بِالْغَيْبِ ۚ إِنَّ اللَّهَ قَوِيٌّ عَزِيزٌ﴾ <span class="note">[الحديد: ٢٥]</span></p>
+  </div>
+  <div class="two" style="margin-top:16px">
+    <div>
+      <p style="margin-top:0">والحديد <b>أكثر العناصر ثباتًا</b>؛ وذلك لشدة تماسك مكونات النواة في ذرته، ويمتاز بخاصية <b>مغناطيسية أقوى</b>. فكمية الحديد الهائلة التي أوجدها الله جلّت قدرته في باطن الأرض تؤدي دورًا مهمًّا في <b>توليد المجال المغناطيسي للأرض</b>، وهذا المجال هو الذي يمنع كلًّا من الغلاف الغازي والمائي والحيوي للأرض من الانفلات.</p>
+      <p>نجد في <b>الدورة الرابعة</b> ثلاثة عناصر لها خصائص متشابهة، هي الحديد والكوبالت والنيكل. تُعرف هذه العناصر <b>بثلاثية الحديد</b>، ولها صفات مغناطيسية.</p>
+      <div class="triad"><div><span>Iron · 26</span><b>Fe</b><span>حديد</span></div><div><span>Cobalt · 27</span><b>Co</b><span>كوبالت</span></div><div><span>Nickel · 28</span><b>Ni</b><span>نيكل</span></div></div>
+      <div class="uses">
+        <div><b>المغناطيس الصناعي</b>يُصنع من مزيج من النيكل والكوبالت والألومنيوم.</div>
+        <div><b>البطاريات</b>يُستخدم النيكل في البطاريات مع الكادميوم.</div>
+        <div><b>الهيموجلوبين</b>الحديد ضروري للهيموجلوبين الذي ينقل الأكسجين في الدم.</div>
+        <div><b>الفولاذ</b>مزج الحديد مع الكربون وفلزات أخرى ينتج أنواعًا مختلفة من الفولاذ.</div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>جرّبي: أيّ الفلزات يجذبها المغناطيس؟</h3>
+      <p class="mut" style="margin-top:0">حرّكي المغناطيس فوق القطع السبع، ولاحظي ما يحدث.</p>
+      <div class="fig" style="background:var(--gl);border-radius:14px"><svg id="magSvg" viewBox="0 0 420 230" role="img" aria-label="مغناطيس فوق سبع قطع فلزية: حديد وكوبالت ونيكل ونحاس وفضة وذهب وخارصين"></svg></div>
+      <div class="row" style="margin-top:10px"><button class="btn" id="magBtn">قرّبي المغناطيس</button></div>
+      <p id="magTxt" aria-live="polite" style="margin:8px 0 0"></p>
+      <details class="reveal"><summary>ماذا قرأت؟ ما الفلزات التي تكوّن ثلاثية الحديد؟</summary><p style="margin:0">الحديد <b>Fe</b> والكوبالت <b>Co</b> والنيكل <b>Ni</b>، وهي في الدورة الرابعة، ولها خصائص متشابهة وصفات مغناطيسية.</p></details>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.mp{display:grid;gap:6px;margin-top:10px}
+.mp .r{display:grid;grid-template-columns:7.5em minmax(0,1fr) 5.5em;gap:8px;align-items:center;font-size:15px}
+.mp .bar{height:20px;border-radius:6px;background:var(--line);position:relative;overflow:hidden}
+.mp .bar i{position:absolute;inset-block:0;inset-inline-start:0;border-radius:6px;background:var(--g)}
+.mp .r.liq .bar i{background:var(--acc)}.mp .st{font-weight:600;font-size:14px}.mp .r.liq .st{color:var(--acc)}
+input[type=range]{width:100%;accent-color:var(--acc);height:44px}
+.temp{font:700 28px "Readex Pro";color:var(--acc)}
+.pg{display:flex;flex-wrap:wrap;gap:6px;direction:ltr;justify-content:flex-end}
+.pg span{background:light-dark(#e8e8ef,#2a2a36);border-radius:8px;padding:4px 10px;font:600 15px "Readex Pro"}
+.chroma{display:flex;gap:6px;margin:8px 0}.chroma i{flex:1;height:26px;border-radius:6px}
+</style>
+<section class="band" id="uses"><div class="wrap">
+  <h2>استخدامات العناصر الانتقالية</h2>
+  <div class="two">
+    <div>
+      <p style="margin-top:0">درجات انصهار معظم العناصر الانتقالية <b>أعلى</b> من درجات انصهار العناصر الممثلة؛ فالفتيل المستخدم في المصباح الكهربائي (الشكل 14) مصنوع من <b>التنجستون</b>؛ لأن له أعلى درجة انصهار <b>(3410 °س)</b> مقارنة بالفلزات الأخرى، فلا ينصهر عند مرور التيار الكهربائي فيه.</p>
+      <p>أما <b>الزئبق</b> فله درجة انصهار <b>(−39 °س)</b> أقل من أي فلز آخر، ويدخل في صناعة مقاييس الحرارة ومقاييس الضغط الجوي. وهو <b>الفلز الوحيد الذي يوجد في الحالة السائلة عند درجة حرارة الغرفة</b>، وهو سام كغيره من العناصر الثقيلة؛ لذلك يجب أخذ الحيطة والحذر عند التعامل معه.</p>
+    </div>
+    <div class="card">
+      <h3>ارفعي الحرارة</h3>
+      <p class="mut" style="margin-top:0">حرّكي المؤشر ولاحظي متى ينصهر كل فلز.</p>
+      <label for="tSl">درجة الحرارة: <span class="temp" id="tVal"></span></label>
+      <input type="range" id="tSl" min="-60" max="3500" step="10" value="25">
+      <div class="row"><button class="chip" data-t="25">حرارة الغرفة</button><button class="chip" data-t="-50">−50 °س</button><button class="chip" data-t="1600">1600 °س</button><button class="chip" data-t="3450">3450 °س</button></div>
+      <div class="mp" id="mp"></div>
+      <p class="note" style="margin:8px 0 0">قيمتا التنجستون والزئبق من الكتاب، والباقي قيم تقريبية من مصادر عامة.</p>
+    </div>
+  </div>
+  <div class="two" style="margin-top:16px">
+    <div class="card">
+      <h3>الكروم: اسم من اللون</h3>
+      <p style="margin-top:0">اشتُق اسم عنصر <b>الكروم</b> من الكلمة الإغريقية <b dir="ltr">chroma</b> والتي تعني <b>اللون</b>. ويوضّح الشكل 15 مادتين تحتويان على عنصر الكروم. ويتحد الكثير من العناصر الانتقالية بعضها مع بعض لتكوين مواد ذات <b>ألوان لامعة</b>.</p>
+      <div class="chroma" aria-hidden="true"><i style="background:#2e8b57"></i><i style="background:#f2c12e"></i><i style="background:#e06a1b"></i><i style="background:#c0392b"></i><i style="background:#1f5f8b"></i><i style="background:#7b3fa0"></i></div>
+      <p class="note" style="margin:0">ألوان توضيحية لأصباغ الرسامين.</p>
+    </div>
+    <div class="card">
+      <h3>مجموعة البلاتين</h3>
+      <p style="margin-top:0">الروثينيوم والروديوم والبلاديوم والأوزميوم والإريديوم والبلاتين لها صفات متشابهة؛ فهي <b>لا تتحد بسهولة</b> مع العناصر الأخرى، وتُستخدم في التفاعلات الكيميائية بوصفها <b>عوامل مساعدة</b>.</p>
+      <div class="pg"><span>Ru</span><span>Rh</span><span>Pd</span><span>Os</span><span>Ir</span><span>Pt</span></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.flasks{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin-top:10px}
+.flasks .card{text-align:center}.cnt{font:700 26px "Readex Pro";color:var(--acc)}
+</style>
+<section class="band alt" id="cat"><div class="wrap">
+  <h2>العامل المحفز (المساعد) Catalyst</h2>
+  <p style="margin-top:0"><b>العامل المحفز</b> مادة تعمل على <b>زيادة سرعة التفاعل دون أن تتغيّر</b>. ومن العناصر الانتقالية التي تعمل بوصفها عوامل مساعدة <b>النيكل والكوبالت والخارصين</b>. وتُستخدم العناصر الانتقالية عوامل مساعدة في إنتاج المواد الإلكترونية والاستهلاكية والبلاستيك والأدوية.</p>
+  <div class="card">
+    <h3>قارني: تفاعل بعامل محفز وبدونه</h3>
+    <p class="mut" style="margin-top:0">شغّلي التفاعلين معًا عشر ثوانٍ. الكرات الزرقاء والحمراء مواد متفاعلة، والبنفسجية ناتج، والخضراء ذرات العامل المحفز.</p>
+    <div class="flasks">
+      <div class="card"><b>بدون عامل محفز</b><div class="fig"><svg id="fA" viewBox="0 0 240 200" role="img" aria-label="وعاء تفاعل بدون عامل محفز"></svg></div>جزيئات الناتج: <span class="cnt" id="nA">٠</span></div>
+      <div class="card"><b>مع عامل محفز</b><div class="fig"><svg id="fB" viewBox="0 0 240 200" role="img" aria-label="وعاء تفاعل مع عامل محفز"></svg></div>جزيئات الناتج: <span class="cnt" id="nB">٠</span><br><span class="mut">ذرات العامل المحفز: <b id="cB">٥</b> في البداية · <b id="cE">٥</b> الآن</span></div>
+    </div>
+    <div class="row" style="margin-top:10px"><button class="btn" id="catBtn">شغّلي التفاعلين</button><span id="catT" class="mut"></span></div>
+    <p id="catTxt" aria-live="polite" style="margin:8px 0 0"></p>
+    <p class="note" style="margin:6px 0 0">محاكاة توضيحية؛ السرعات ليست قيمًا حقيقية.</p>
+  </div>
+</div></section>
+
+<style>
+.fb-grid{display:grid;grid-template-columns:repeat(14,minmax(38px,1fr));gap:3px;direction:ltr;min-width:600px}
+.fb-grid button{aspect-ratio:1;border-radius:6px;border:1px solid transparent;font:600 14px "Readex Pro";display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;cursor:pointer;color:var(--ink);padding:0}
+.fb-grid button small{font:10px "IBM Plex Sans Arabic";opacity:.75}
+.fb-grid .ln{background:var(--ln)}.fb-grid .ac{background:var(--ac)}
+.fb-grid .ac.syn{background:repeating-linear-gradient(135deg,var(--ac) 0 6px,light-dark(#fbd7c4,#5a2c16) 6px 12px)}
+.fb-grid button.sel{outline:3px solid var(--g);outline-offset:1px}
+.donut{display:grid;gap:14px;grid-template-columns:minmax(0,220px) minmax(0,1fr);align-items:center}
+@media(max-width:600px){.donut{grid-template-columns:1fr}}
+#dn path{cursor:pointer;transition:opacity .2s}#dn path.dim{opacity:.35}
+.screen{height:120px;border-radius:14px;background:#111;display:grid;grid-template-columns:repeat(12,1fr);gap:3px;padding:8px}
+.screen i{border-radius:3px;background:#2a1414;transition:background .4s,box-shadow .4s}.screen.on i{background:#e8352a;box-shadow:0 0 8px #ff5a4a}
+</style>
+<section class="band" id="inner"><div class="wrap">
+  <h2>العناصر الانتقالية الداخلية</h2>
+  <p style="margin-top:0">هناك سلسلتان من العناصر الانتقالية الداخلية؛ تمتد الأولى من <b>السيريوم إلى اللوتيتيوم</b>، وتُسمّى <b>اللانثانيدات</b> Lanthanides أو <b>العناصر الترابية النادرة</b>؛ وذلك لأن الاعتقاد السائد آنذاك أنها قليلة الوجود، وتوجد عادة متحدة مع الأكسجين في القشرة الأرضية. أما السلسلة الثانية فتمتد من <b>الثوريوم إلى اللورنسيوم</b>، وتُسمّى <b>الأكتنيدات</b> Actinides.</p>
+  <div class="card">
+    <h3>السلسلتان في أسفل الجدول الدوري</h3>
+    <p class="mut" style="margin-top:0">اضغطي أي عنصر. الأكتنيدات المخطّطة عناصر مصنّعة.</p>
+    <div class="legend"><span><i style="background:var(--ln)"></i>لانثانيدات (58–71)</span><span><i style="background:var(--ac)"></i>أكتنيدات طبيعية</span><span><i style="background:repeating-linear-gradient(135deg,var(--ac) 0 4px,light-dark(#fbd7c4,#5a2c16) 4px 8px)"></i>أكتنيدات مصنّعة</span></div>
+    <div class="pt-wrap"><div class="fb-grid" id="fb"></div></div>
+    <div class="info" id="fbInfo" aria-live="polite"></div>
+  </div>
+  <div class="two" style="margin-top:16px">
+    <div class="card">
+      <h3>اللانثانيدات</h3>
+      <p style="margin-top:0">فلزات <b>لينة يمكن قطعها بالسكين</b>، ولكنها متشابهة، حيث يصعب فصلها عندما توجد في خام واحد. ولقد اعتُقد قديمًا أنها نادرة الوجود، إلا أن القشرة الأرضية في الواقع تحوي من <b>السيريوم أكثر من الرصاص</b>.</p>
+      <h3 style="margin-top:12px">حجر الولاعة (الشكل 16)</h3>
+      <div class="donut">
+        <div class="fig"><svg id="dn" viewBox="-110 -110 220 220" role="img" aria-label="رسم دائري لمكونات سبيكة الميشميتال"></svg></div>
+        <p id="dnTxt" aria-live="polite" style="margin:0"></p>
+      </div>
+      <details class="reveal"><summary>ماذا قرأت؟ ما الاسم الآخر الذي تُعرف به اللانثانيدات؟</summary><p style="margin:0"><b>العناصر الترابية النادرة</b>؛ لأن الاعتقاد السائد آنذاك أنها قليلة الوجود.</p></details>
+    </div>
+    <div class="card">
+      <h3>الربط مع الفيزياء: الأضواء الساطعة</h3>
+      <p style="margin-top:0">يُستخدم كل من <b>أكسيد الإتريوم</b> <span dir="ltr">(Y₂O₃)</span> و<b>أكسيد اليوروبيوم</b> <span dir="ltr">(Eu₂O₃)</span> في شاشات التلفاز لإعطاء <b>اللون الأحمر</b> الطبيعي؛ وذلك عندما تُقذف هذه الشاشات بشعاع من الإلكترونات. كما تُستخدم مركبات أخرى لتكوين الألوان الإضافية اللازمة لإعطاء الصور مظهرها الطبيعي.</p>
+      <div class="screen" id="scr" aria-hidden="true"></div>
+      <div class="row" style="margin-top:10px"><button class="btn" id="scrBtn">أطلقي شعاع الإلكترونات</button></div>
+      <p id="scrTxt" class="mut" aria-live="polite" style="margin:6px 0 0"></p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.uses2{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin-top:12px}
+.uses2 .card b{display:block;font:700 22px "Readex Pro";color:var(--acc);direction:ltr;text-align:end}
+.hl{display:grid;gap:4px;margin-top:10px}.hl .r{display:grid;grid-template-columns:7em minmax(0,1fr);gap:8px;align-items:center;font-size:14px}
+.hl .bar{height:18px;border-radius:5px;background:var(--line);overflow:hidden}.hl .bar i{display:block;height:100%;background:var(--acc)}
+</style>
+<section class="band alt" id="act"><div class="wrap">
+  <h2>الأكتنيدات</h2>
+  <div class="two">
+    <div>
+      <p style="margin-top:0">جميع الأكتنيدات <b>عناصر مشعة</b>؛ أنويتها غير مستقرة، وتتحول إلى عناصر أخرى.</p>
+      <p><b>اليورانيوم والثوريوم والبروتاكتينيوم</b> هي العناصر الطبيعية الوحيدة من الأكتنيدات التي توجد في القشرة الأرضية؛ ويمتاز اليورانيوم بطول فترة عمر النصف له، حيث تبلغ <b>4.5 مليارات سنة</b>. أما بقية عناصر الأكتنيدات فتكوّن <b>عناصر مصنّعة</b> Synthetic elements في المختبرات والمفاعلات النووية (الشكل 17).</p>
+    </div>
+    <div class="card">
+      <h3>اليورانيوم: عمر النصف</h3>
+      <p class="mut" style="margin-top:0">عمر النصف: الزمن اللازم ليتحوّل نصف كمية العنصر المشع إلى عناصر أخرى. اضغطي لتمرّ فترة عمر نصف.</p>
+      <div class="hl" id="hl"></div>
+      <div class="row" style="margin-top:10px"><button class="btn" id="hlBtn">مرّت 4.5 مليارات سنة</button><button class="btn o" id="hlR">من البداية</button></div>
+      <p id="hlTxt" aria-live="polite" style="margin:6px 0 0"></p>
+    </div>
+  </div>
+  <h3 style="margin-top:18px">للعناصر المصنّعة استخدامات كثيرة</h3>
+  <div class="uses2">
+    <div class="card"><b>Pu</b>يُستخدم <b>البلوتونيوم</b> وقودًا في المفاعلات النووية.</div>
+    <div class="card"><b>Am</b>يُستخدم <b>الأميريسيوم</b> في بعض أجهزة الكشف عن الدخان في المباني.</div>
+    <div class="card"><b>Cf-252</b>يُستخدم <b>الكاليفورنيوم–252</b> في قتل الخلايا السرطانية.</div>
+  </div>
+  <details class="reveal card" style="margin-top:12px"><summary>ماذا قرأت؟ ما الصفة التي تشترك فيها جميع الأكتنيدات؟</summary><p style="margin:0">جميعها <b>عناصر مشعة</b>؛ أنويتها غير مستقرة وتتحوّل إلى عناصر أخرى.</p></details>
+</div></section>
+
+<style>
+.fill{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.fill .mix{display:flex;height:26px;border-radius:8px;overflow:hidden;margin:8px 0;font-size:12px;color:#fff;font-weight:600}
+.fill .mix span{display:flex;align-items:center;justify-content:center}
+textarea{width:100%;min-height:96px;font:16px "IBM Plex Sans Arabic";border-radius:12px;border:1px solid var(--line);padding:10px;background:var(--card);color:var(--ink)}
+</style>
+<section class="band" id="dent"><div class="wrap">
+  <h2>الربط مع الصحة: طب الأسنان ومواده</h2>
+  <div class="fill">
+    <div class="card">
+      <h3>الحشوة القديمة</h3>
+      <p style="margin-top:0">استخدم أطباء الأسنان منذ أكثر من <b>150 عامًا</b> مزيجًا مكوّنًا من النحاس والفضة والقصدير والزئبق لحشو فجوات الأسنان، مما يعرّض البعض لأبخرة الزئبق السامة.</p>
+      <div class="mix" aria-hidden="true"><span style="flex:1;background:#b8733a">نحاس</span><span style="flex:1;background:#8e9aa6">فضة</span><span style="flex:1;background:#6f7d6a">قصدير</span><span style="flex:1;background:#4f5b6b">زئبق</span></div>
+      <p class="note" style="margin:0">الأجزاء متساوية للتوضيح فقط.</p>
+    </div>
+    <div class="card">
+      <h3>البدائل الحديثة</h3>
+      <p style="margin-top:0">يستخدم الأطباء الآن بدائل مكوّنة من <b>الصمغ والبورسلان</b>، وهي مواد قوية ومقاومة كيميائيًّا لسوائل الجسم، ويتغيّر لونها ويصبح <b>كلون الأسنان الطبيعي</b>. وتحتوي بعض أنواع الصمغ على <b>الفلوريد</b> الذي يحمي الأسنان من النخر. ويستخدم الأطباء معها <b>مثبّتات</b> (مواد لاصقة) قوية ومقاومة لإلصاقها بالسن الطبيعي.</p>
+    </div>
+  </div>
+  <div class="two" style="margin-top:16px">
+    <div class="card"><h3>ماذا قرأت؟</h3><p style="margin-top:0">لماذا يُستخدم الصمغ والبورسلان في علاج الأسنان؟</p><details class="reveal" style="margin:0"><summary>الإجابة</summary><p style="margin:0">لأنها مواد <b>قوية ومقاومة كيميائيًّا لسوائل الجسم</b>، ويتغيّر لونها فيصبح كلون الأسنان الطبيعي، وبعض أنواع الصمغ يحتوي على الفلوريد الذي يحمي الأسنان من النخر.</p></details></div>
+    <div class="card"><h3>تقويم الأسنان</h3><p style="margin-top:0">يستخدم الأطباء سبائك من <b>النيكل والتيتانيوم</b> لتقويم الأسنان المعوجّة، إذ تُصنع في صورة أسلاك تُعالج بالحرارة لتأخذ شكل الأسنان. تُرى كيف تعمل هذه الأسلاك؟</p><details class="reveal" style="margin:0"><summary>إجابة مقترحة</summary><p style="margin:0">تُشكَّل السبيكة بالحرارة على هيئة الصف المنتظم للأسنان، ثم تُثبَّت على الأسنان المعوجّة. وتميل السبيكة إلى العودة إلى شكلها الذي شُكّلت عليه، فتضغط على الأسنان <b>ضغطًا خفيفًا ومستمرًّا</b> يحرّكها تدريجيًّا نحو الوضع الصحيح. <span class="note">(من المعرفة العامة: تُسمّى «سبيكة ذاكرة الشكل».)</span></p></details></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>العلوم عبر المواقع الإلكترونية: الأخطار الصحية</h3>
+    <p style="margin-top:0">ابحثي في المواقع الموثوقة عن الأضرار الصحية للزئبق، ثم اكتبي فقرة حول تأثيره في صحتك.</p>
+    <label for="hgNote" class="mut">فقرتك (لا تُحفظ بعد إغلاق الصفحة):</label>
+    <textarea id="hgNote"></textarea>
+  </div>
+</div></section>
+
+<style>
+.sorts{display:grid;gap:10px}
+.sort{display:grid;gap:8px;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+@media(max-width:640px){.sort{grid-template-columns:1fr}}
+.sort .opts{display:flex;gap:6px;flex-wrap:wrap}.sort.ok{border-color:var(--ok)}.sort.bad{border-color:var(--no)}.sort .fb{grid-column:1/-1;font-size:15px;margin:0}
+.status{font-weight:600}
+</style>
+<section class="band alt" id="sortS"><div class="wrap">
+  <h2>نشاط: إلى أي مجموعة؟</h2>
+  <p class="mut" style="margin-top:0">صنّفي كل عبارة: عنصر انتقالي، أم لانثانيد، أم أكتنيد. لكل عبارة محاولة واحدة.</p>
+  <div class="sorts" id="clsSort"></div>
+  <p class="status" id="clsScore"></p>
+</div></section>
+
+<!-- إتمام حضور الدرس -->
+<style>
+#lbEnd{padding:32px max(5vw,16px) 48px;text-align:center}
+#lbEnd .in{max-width:720px;margin:auto;display:grid;gap:12px;justify-items:center}
+#lbBtn{font-family:inherit;font-size:18px;font-weight:700;min-height:52px;padding:10px 30px;border-radius:14px;border:0;background:#1f7a3a;color:#fff;cursor:pointer}
+#lbBtn:disabled{background:#9aa39c;cursor:not-allowed}
+#lbBtn:focus-visible{outline:3px solid #f0a020;outline-offset:3px}
+#lbLeft{font-size:15px;opacity:.85;margin:0}#lbLeft a{color:inherit;text-decoration:underline;margin-inline:4px}
+#lbMsg{width:100%;padding:16px 18px;border-radius:16px;border:2px solid #1f7a3a;background:#e8f6ec;color:#14301d}
+#lbMsg b{display:block;font-size:clamp(20px,3.5vw,26px)}
+#lbProg{position:fixed;inset-block-end:12px;inset-inline-start:12px;z-index:50;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.94);color:#1c2620;border:1px solid rgba(0,0,0,.15);box-shadow:0 2px 10px rgba(0,0,0,.12);font:600 13px system-ui,sans-serif;font-family:inherit}
+#lbProg .bar{width:70px;height:7px;border-radius:9px;background:#dfe5e1;overflow:hidden}#lbProg .bar i{display:block;height:100%;width:0;background:#1f7a3a;transition:width .3s}
+#lbProg.done{background:#1f7a3a;color:#fff}#lbProg.done .bar{background:rgba(255,255,255,.35)}#lbProg.done .bar i{background:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #lbMsg{background:#14301d;color:#e8f6ec}:root:not([data-theme=light]) #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}}
+:root[data-theme=dark] #lbMsg{background:#14301d;color:#e8f6ec}:root[data-theme=dark] #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}
+@media (prefers-reduced-motion:reduce){#lbProg .bar i{transition:none}}
+</style>
+<div id="lbEnd"><div class="in">
+  <button id="lbBtn" type="button" disabled>أنهيت الدرس</button>
+  <p id="lbLeft" aria-live="polite"></p>
+  <div id="lbMsg" role="status" hidden><b>أحسنتِ! أتممتِ حضور الدرس</b><span id="lbMsgT"></span></div>
+</div></div>
+<div id="lbProg" aria-hidden="true"><span id="lbProgT"></span><span class="bar"><i id="lbProgI"></i></span></div>
+
+<footer class="band"><div class="wrap note">مصدر المحتوى: كتاب العلوم، الدرس 3 «العناصر الانتقالية» (الصفحات 192–195). الرسوم والمحاكاة توضيحية، ودرجات الانصهار غير قيمتي التنجستون والزئبق تقريبية من مصادر عامة.</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const LB=(x,y,t,fs=14,anchor='middle')=>`<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="IBM Plex Sans Arabic" font-size="${fs}" font-weight="600" fill="#fff" stroke="#123c5a" stroke-width="4" paint-order="stroke">${t}</text>`;
+
+/* hero */
+{
+ let s=`<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ec5ea"/><stop offset="1" stop-color="#d8ecf8"/></linearGradient><linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#5f8fb2"/><stop offset=".5" stop-color="#a9cde6"/><stop offset="1" stop-color="#4c7898"/></linearGradient></defs>`;
+ s+=`<rect width="900" height="240" fill="url(#sky)" rx="18"/>`;
+ const B=[[40,120,60],[110,80,70],[190,150,50],[250,40,80],[340,110,60],[600,100,64],[674,60,74],[760,130,56],[826,90,60]];
+ B.forEach(([x,y,w])=>{s+=`<rect x="${x}" y="${y}" width="${w}" height="${240-y}" fill="url(#gl)" stroke="#36607e"/>`;for(let yy=y+10;yy<230;yy+=14)s+=`<path d="M${x+4} ${yy} H${x+w-4}" stroke="#ffffff" stroke-opacity=".35"/>`});
+ s+=`<path d="M424 40 L470 20 L516 40 V240 H424Z" fill="url(#gl)" stroke="#36607e"/><path d="M470 20 V240" stroke="#fff" stroke-opacity=".4"/>`;
+ s+=`<path d="M0 200 H900" stroke="#4a5a68" stroke-width="10"/>`;for(let x=10;x<900;x+=40)s+=`<path d="M${x} 205 L${x+20} 225 L${x+40} 205" stroke="#4a5a68" stroke-width="3" fill="none"/>`;
+ s+=`<path d="M0 225 H900" stroke="#4a5a68" stroke-width="5"/>`;
+ [['Fe','26','Iron'],['Co','27','Cobalt'],['Ni','28','Nickel']].forEach((e,i)=>{const x=560+i*82;s+=`<g transform="translate(${x-150} 18)"><rect width="74" height="74" rx="10" fill="#c9e7fa" stroke="#1f5f8b" stroke-width="3"/><text x="37" y="20" text-anchor="middle" font-family="Readex Pro" font-size="12" fill="#123c5a">${e[2]} ${e[1]}</text><text x="37" y="58" text-anchor="middle" font-family="Readex Pro" font-size="32" font-weight="700" fill="#123c5a">${e[0]}</text></g>`});
+ $('#heroSvg').innerHTML=s;
+}
+
+/* vocab */
+const VOC=[['العامل المحفز','catalyst','مادة تعمل على زيادة سرعة التفاعل دون أن تتغيّر، ويُسمّى أيضًا العامل المساعد.'],
+ ['اللانثانيدات','Lanthanides','سلسلة العناصر الانتقالية الداخلية من السيريوم إلى اللوتيتيوم، وتُسمّى العناصر الترابية النادرة.'],
+ ['الأكتنيدات','Actinides','سلسلة العناصر الانتقالية الداخلية من الثوريوم إلى اللورنسيوم، وجميعها عناصر مشعة.'],
+ ['العناصر المصنّعة','Synthetic elements','عناصر تُكوَّن في المختبرات والمفاعلات النووية، ومنها معظم الأكتنيدات.'],
+ ['العدد الكتلي (مراجعة)','Mass number','مجموع عدد البروتونات والنيوترونات في نواة الذرة.',1]];
+$('#flips').innerHTML=VOC.map(v=>`<button class="flip${v[4]?' rev':''}" aria-pressed="false"><span class="in"><span class="f"><strong>${v[0]}</strong><i>${v[1]}</i><span class="mut" style="font-size:13px">اضغطي للقلب</span></span><span class="b">${v[2]}</span></span></button>`).join('');
+$$('.flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+
+/* periodic table data: [Z,sym,arabic,group,period] */
+const NM={1:'هيدروجين',2:'هيليوم',3:'ليثيوم',4:'بيريليوم',5:'بورون',6:'كربون',7:'نيتروجين',8:'أكسجين',9:'فلور',10:'نيون',11:'صوديوم',12:'ماغنسيوم',13:'ألومنيوم',14:'سيليكون',15:'فوسفور',16:'كبريت',17:'كلور',18:'أرجون',19:'بوتاسيوم',20:'كالسيوم',21:'سكانديوم',22:'تيتانيوم',23:'فاناديوم',24:'كروم',25:'منجنيز',26:'حديد',27:'كوبالت',28:'نيكل',29:'نحاس',30:'خارصين',31:'جاليوم',32:'جرمانيوم',33:'زرنيخ',34:'سيلينيوم',35:'بروم',36:'كريبتون',37:'روبيديوم',38:'سترونشيوم',39:'إتريوم',40:'زركونيوم',41:'نيوبيوم',42:'موليبدنوم',43:'تكنيشيوم',44:'روثينيوم',45:'روديوم',46:'بلاديوم',47:'فضة',48:'كادميوم',49:'إنديوم',50:'قصدير',51:'أنتيمون',52:'تيلوريوم',53:'يود',54:'زينون',55:'سيزيوم',56:'باريوم',57:'لانثانوم',72:'هافنيوم',73:'تنتالوم',74:'تنجستون',75:'رينيوم',76:'أوزميوم',77:'إريديوم',78:'بلاتين',79:'ذهب',80:'زئبق',81:'ثاليوم',82:'رصاص',83:'بزموث',84:'بولونيوم',85:'أستاتين',86:'رادون',87:'فرانسيوم',88:'راديوم',89:'أكتينيوم',104:'رذرفورديوم',105:'دوبنيوم',106:'سيبورجيوم',107:'بوريوم',108:'هاسيوم',109:'مايتنريوم',110:'دارمشتاتيوم',111:'رونتجينيوم',112:'كوبرنيسيوم',113:'نيهونيوم',114:'فليروفيوم',115:'موسكوفيوم',116:'ليفرموريوم',117:'تينيسين',118:'أوجانيسون',
+ 58:'سيريوم',59:'براسيوديميوم',60:'نيوديميوم',61:'بروميثيوم',62:'ساماريوم',63:'يوروبيوم',64:'جادولينيوم',65:'تيربيوم',66:'ديسبروسيوم',67:'هولميوم',68:'إربيوم',69:'ثوليوم',70:'إتيربيوم',71:'لوتيتيوم',90:'ثوريوم',91:'بروتاكتينيوم',92:'يورانيوم',93:'نبتونيوم',94:'بلوتونيوم',95:'أميريسيوم',96:'كوريوم',97:'بيركليوم',98:'كاليفورنيوم',99:'أينشتاينيوم',100:'فيرميوم',101:'مندليفيوم',102:'نوبليوم',103:'لورنسيوم'};
+const SY='H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr Rb Sr Y Zr Nb Mo Tc Ru Rh Pd Ag Cd In Sn Sb Te I Xe Cs Ba La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U Np Pu Am Cm Bk Cf Es Fm Md No Lr Rf Db Sg Bh Hs Mt Ds Rg Cn Nh Fl Mc Lv Ts Og'.split(' ');
+const NOTE={26:'من ثلاثية الحديد. أكثر العناصر ثباتًا، وله خاصية مغناطيسية أقوى. ضروري للهيموجلوبين، ويُمزج مع الكربون وفلزات أخرى لإنتاج الفولاذ.',
+ 27:'من ثلاثية الحديد، وله صفات مغناطيسية. يدخل في المغناطيس الصناعي، ويعمل عاملًا مساعدًا.',
+ 28:'من ثلاثية الحديد. يدخل في المغناطيس الصناعي، ويُستخدم في البطاريات مع الكادميوم، ويعمل عاملًا مساعدًا، ومع التيتانيوم في أسلاك تقويم الأسنان.',
+ 74:'له أعلى درجة انصهار (3410 °س)، لذا يُصنع منه فتيل المصباح الكهربائي.',
+ 80:'درجة انصهاره −39 °س، وهو الفلز الوحيد السائل عند درجة حرارة الغرفة. يدخل في مقاييس الحرارة والضغط الجوي، وهو سام.',
+ 24:'اشتُق اسمه من الكلمة الإغريقية chroma وتعني اللون؛ ويدخل في مواد ذات ألوان لامعة.',
+ 30:'يعمل عاملًا مساعدًا (محفزًا).',29:'كان يدخل مع الفضة والقصدير والزئبق في حشوات الأسنان القديمة.',
+ 47:'قد يوجد حرًّا في الطبيعة، وكان يدخل في حشوات الأسنان القديمة.',79:'قد يوجد حرًّا في الطبيعة غير متحد بعناصر أخرى.',
+ 22:'تُصنع منه مع النيكل سبائك أسلاك تقويم الأسنان.',48:'يُستخدم مع النيكل في البطاريات.',
+ 39:'يُستخدم أكسيده Y₂O₃ في شاشات التلفاز لإعطاء اللون الأحمر.',57:'يدخل في سبيكة الميشميتال (حجر الولاعة) بنسبة 25%.'};
+[44,45,46,76,77,78].forEach(z=>NOTE[z]='من مجموعة البلاتين: لا يتحد بسهولة مع العناصر الأخرى، ويُستخدم في التفاعلات الكيميائية عاملًا مساعدًا.');
+const pos=z=>{ /* returns [group,period] for main table */
+ if(z===1)return[1,1];if(z===2)return[18,1];
+ const P=[[3,10,2],[11,18,3],[19,36,4],[37,54,5],[55,86,6],[87,118,7]];
+ for(const [a,b,p] of P)if(z>=a&&z<=b){if(p<=3){const i=z-a;return[i<2?i+1:i+11,p]}
+  if(p<=5)return[z-a+1,p];
+  if(z<=a+2)return[z-a+1,p]; /* Cs Ba La / Fr Ra Ac */
+  if(z<=a+16)return null; /* f block */
+  return[z-a-13,p]}};
+const kind=z=>(z>=58&&z<=71)?'ln':(z>=90&&z<=103)?'ac':(()=>{const p=pos(z);return p&&p[0]>=3&&p[0]<=12?'tr':'rep'})();
+const KN={tr:'عنصر انتقالي (المجموعات 3–12)، وهو فلز.',rep:'عنصر ممثّل (المجموعات 1 و2 و13–18).',ln:'عنصر انتقالي داخلي من اللانثانيدات.',ac:'عنصر انتقالي داخلي من الأكتنيدات، وهو مشع.'};
+{
+ const cells=[];
+ for(let p=1;p<=7;p++)for(let g=1;g<=18;g++){const z=[...Array(118)].map((_,i)=>i+1).find(z=>{const q=pos(z);return q&&q[0]===g&&q[1]===p});
+  cells.push(z?`<button class="${kind(z)}" data-z="${z}" aria-label="${NM[z]} ${z}"><small>${z}</small>${SY[z-1]}</button>`:'<span class="gap"></span>')}
+ cells.push('<span class="gap sp" style="aspect-ratio:auto"></span>');
+ [[58,71],[90,103]].forEach(([a,b])=>{cells.push('<span class="gap"></span><span class="gap"></span><span class="gap"></span>');for(let z=a;z<=b;z++)cells.push(`<button class="${kind(z)}" data-z="${z}" aria-label="${NM[z]} ${z}"><small>${z}</small>${SY[z-1]}</button>`);cells.push('<span class="gap"></span>')});
+ $('#pt').innerHTML=cells.join('');
+ const pick=z=>{$$('#pt button').forEach(b=>b.classList.toggle('sel',+b.dataset.z===z));const k=kind(z),p=pos(z);
+  $('#ptInfo').innerHTML=`<b>${NM[z]} <span dir="ltr">${SY[z-1]}</span></b> · العدد الذري ${AR(z)}${p?` · المجموعة ${AR(p[0])} · الدورة ${AR(p[1])}`:''}<br>${KN[k]}${NOTE[z]?`<br><b>في الدرس:</b> ${NOTE[z]}`:''}`};
+ $$('#pt button').forEach(b=>b.onclick=()=>pick(+b.dataset.z));pick(26);
+ $$('#ptMode .chip').forEach(c=>c.onclick=()=>{$$('#ptMode .chip').forEach(x=>x.setAttribute('aria-pressed',x===c));$('#pt').classList.toggle('fade',c.dataset.m==='tr')});
+}
+
+/* magnet */
+{
+ const M=[['Fe','حديد',1,'#8a8f96'],['Co','كوبالت',1,'#6f86a8'],['Ni','نيكل',1,'#b5b9a8'],['Cu','نحاس',0,'#c27a43'],['Ag','فضة',0,'#cfd6dc'],['Au','ذهب',0,'#e5b93a'],['Zn','خارصين',0,'#a7b3bd']];
+ let on=false,t=0,raf=0;
+ const draw=k=>{let s='';const mx=-60+k*540,my=34;
+  M.forEach((m,i)=>{const x=36+i*58;const near=Math.max(0,1-Math.abs(mx-x)/70);const lift=m[2]?Math.min(1,k>0?(mx>x-40?1:near):0):0;const y=185-lift*112;
+   if(m[2]&&lift>0)s+=`<path d="M${x} ${y-18} V${my+28}" stroke="#d6453a" stroke-dasharray="3 4" opacity="${lift*.6}"/>`;
+   s+=`<ellipse cx="${x}" cy="${y}" rx="24" ry="16" fill="${m[3]}" stroke="#2a3644" stroke-width="2"/><text x="${x}" y="${y+5}" text-anchor="middle" font-family="Readex Pro" font-size="15" font-weight="700" fill="#14202c">${m[0]}</text>`;
+   s+=`<text x="${x}" y="222" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="12" fill="currentColor">${m[1]}</text>`});
+  if(k>0)s+=`<g transform="translate(${mx} ${my})"><path d="M-34 0 V24 Q-34 40 -18 40 H18 Q34 40 34 24 V0 H18 V22 Q18 26 14 26 H-14 Q-18 26 -18 22 V0Z" fill="#d6453a" stroke="#7a1a12" stroke-width="2"/><rect x="-34" y="-12" width="16" height="12" fill="#d8dde2"/><rect x="18" y="-12" width="16" height="12" fill="#d8dde2"/></g>`;
+  $('#magSvg').innerHTML=s;$('#magSvg').style.color=getComputedStyle(document.body).color};
+ const step=n=>{t=Math.min(1,t+.008);draw(t);if(t<1)raf=requestAnimationFrame(step);else done()};
+ const done=()=>{$('#magTxt').innerHTML='انجذبت قطع <b>الحديد والكوبالت والنيكل</b> فقط؛ فهي ثلاثية الحديد ولها صفات مغناطيسية. أما النحاس والفضة والذهب والخارصين فلم تنجذب.';$('#magBtn').textContent='أعيدي التجربة'};
+ $('#magBtn').onclick=()=>{cancelAnimationFrame(raf);if(on&&t>=1){on=false;t=0;draw(0);$('#magTxt').textContent='';$('#magBtn').textContent='قرّبي المغناطيس';return}on=true;t=0;if(RM){t=1;draw(1);done()}else raf=requestAnimationFrame(step)};
+ draw(0);
+}
+
+/* melting */
+{
+ const MP=[['تنجستون W',3410],['حديد Fe',1538],['نيكل Ni',1455],['نحاس Cu',1085],['ذهب Au',1064],['فضة Ag',962],['خارصين Zn',420],['زئبق Hg',-39]];
+ const up=()=>{const T=+$('#tSl').value;$('#tVal').textContent=`${T} °س`;
+  $('#mp').innerHTML=MP.map(([n,m])=>{const liq=T>=m;return `<div class="r${liq?' liq':''}"><span>${n}</span><span class="bar"><i style="width:${(m+60)/3560*100}%"></i></span><span class="st">${liq?'سائل':'صلب'}</span></div>`}).join('')+`<p class="note" style="margin:2px 0 0">طول الشريط = درجة الانصهار (${MP.map(m=>m[1]).join('، ')} °س)</p>`};
+ $('#tSl').oninput=up;$$('#uses [data-t]').forEach(b=>b.onclick=()=>{$('#tSl').value=b.dataset.t;up()});up();
+}
+
+/* catalyst */
+{
+ const mk=(n,c)=>{const P=[];for(let i=0;i<n;i++)P.push({x:20+Math.random()*200,y:40+Math.random()*140,vx:(Math.random()-.5)*2.4,vy:(Math.random()-.5)*2.4,t:i%2?'b':'r'});for(let i=0;i<c;i++)P.push({x:40+i*40,y:100,vx:(Math.random()-.5),vy:(Math.random()-.5),t:'c'});return P};
+ let A,B,nA=0,nB=0,run=false,raf=0,t0=0;
+ const reset=()=>{A=mk(24,0);B=mk(24,5);nA=0;nB=0;$('#nA').textContent='٠';$('#nB').textContent='٠';draw()};
+ const svgOf=P=>{let s=`<path d="M70 10 V40 L14 186 Q12 196 24 196 H216 Q228 196 226 186 L170 40 V10" fill="none" stroke="currentColor" stroke-width="3" opacity=".6"/>`;
+  P.forEach(p=>{const c={r:'#d6453a',b:'#2b7fd8',p:'#8a3ac0',c:'#2fa35a'}[p.t];s+=`<circle cx="${p.x}" cy="${p.y}" r="${p.t==='p'?8:p.t==='c'?7:6}" fill="${c}" stroke="#fff" stroke-width="1.5"/>`});return s};
+ const draw=()=>{$('#fA').innerHTML=svgOf(A);$('#fB').innerHTML=svgOf(B)};
+ const move=(P,prob,cat)=>{let made=0;P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.x<24||p.x>216)p.vx*=-1;if(p.y<44||p.y>188)p.vy*=-1});
+  const R=P.filter(p=>p.t==='r'),Bl=P.filter(p=>p.t==='b'),C=P.filter(p=>p.t==='c');
+  for(const r of R){const b=Bl.find(b=>b.t==='b'&&Math.hypot(b.x-r.x,b.y-r.y)<14);if(!b)continue;
+   const near=cat&&C.some(c=>Math.hypot(c.x-r.x,c.y-r.y)<55);if(Math.random()<(near?prob*40:prob)){r.t='p';b.t='x';made++}}
+  for(let i=P.length-1;i>=0;i--)if(P[i].t==='x')P.splice(i,1);return made};
+ const step=n=>{const el=(n-t0)/1000;nA+=move(A,.003,0);nB+=move(B,.003,1);$('#nA').textContent=AR(nA);$('#nB').textContent=AR(nB);$('#cE').textContent=AR(B.filter(p=>p.t==='c').length);draw();
+  $('#catT').textContent=`الزمن: ${AR(Math.min(10,Math.floor(el)))} ث`;
+  if(el<10&&run)raf=requestAnimationFrame(step);else{run=false;$('#catBtn').textContent='أعيدي التجربة';$('#catTxt').innerHTML=`تكوّن ناتج أكثر في الوعاء الذي فيه <b>عامل محفز</b>، وبقي عدد ذرات العامل المحفز <b>${AR(B.filter(p=>p.t==='c').length)}</b> كما كان: زادت سرعة التفاعل ولم يتغيّر العامل المحفز.`}};
+ $('#catBtn').onclick=()=>{cancelAnimationFrame(raf);reset();$('#catTxt').textContent='';run=true;$('#catBtn').textContent='يجري التفاعل…';
+  if(RM){for(let i=0;i<600;i++){nA+=move(A,.003,0);nB+=move(B,.003,1)}run=false;$('#nA').textContent=AR(nA);$('#nB').textContent=AR(nB);draw();$('#catTxt').innerHTML='تكوّن ناتج أكثر مع <b>العامل المحفز</b>، وبقي عدد ذراته كما كان.';$('#catBtn').textContent='أعيدي التجربة'}
+  else{t0=performance.now();raf=requestAnimationFrame(step)}};
+ reset();$('#fA').style.color=$('#fB').style.color='var(--ink)';
+}
+
+/* f-block */
+{
+ const NAT=[90,91,92];
+ const NOTEF={58:'يكوّن 50% من سبيكة الميشميتال (حجر الولاعة)، والقشرة الأرضية تحوي منه أكثر من الرصاص.',60:'يدخل في سبيكة الميشميتال.',63:'يُستخدم أكسيده Eu₂O₃ في شاشات التلفاز لإعطاء اللون الأحمر.',92:'عنصر طبيعي، فترة عمر النصف له 4.5 مليارات سنة.',90:'عنصر طبيعي يوجد في القشرة الأرضية.',91:'عنصر طبيعي يوجد في القشرة الأرضية.',94:'يُستخدم وقودًا في المفاعلات النووية.',95:'يُستخدم في بعض أجهزة الكشف عن الدخان في المباني.',98:'الكاليفورنيوم–252 يُستخدم في قتل الخلايا السرطانية.'};
+ let h='';for(let z=58;z<=71;z++)h+=`<button class="ln" data-z="${z}" aria-label="${NM[z]}"><small>${z}</small>${SY[z-1]}</button>`;
+ for(let z=90;z<=103;z++)h+=`<button class="ac${NAT.includes(z)?'':' syn'}" data-z="${z}" aria-label="${NM[z]}"><small>${z}</small>${SY[z-1]}</button>`;
+ $('#fb').innerHTML=h;
+ const pick=z=>{$$('#fb button').forEach(b=>b.classList.toggle('sel',+b.dataset.z===z));const ln=z<=71;
+  $('#fbInfo').innerHTML=`<b>${NM[z]} <span dir="ltr">${SY[z-1]}</span></b> · العدد الذري ${AR(z)}<br>${ln?'من <b>اللانثانيدات</b> (العناصر الترابية النادرة).':`من <b>الأكتنيدات</b>: عنصر مشع، ${NAT.includes(z)?'<b>طبيعي</b> يوجد في القشرة الأرضية.':'<b>مصنّع</b> في المختبرات والمفاعلات النووية.'}`}${NOTEF[z]?`<br><b>في الدرس:</b> ${NOTEF[z]}`:''}`};
+ $$('#fb button').forEach(b=>b.onclick=()=>pick(+b.dataset.z));pick(58);
+}
+
+/* misch metal donut */
+{
+ const D=[['السيريوم',50,'#e0a400'],['اللانثانوم',25,'#1f5f8b'],['النيوديميوم',15,'#b85a1e'],['فلزات نادرة أخرى وحديد',10,'#7a8794']];
+ let a0=-Math.PI/2,s='';
+ D.forEach((d,i)=>{const a1=a0+d[1]/100*2*Math.PI,L=a1-a0>Math.PI?1:0,R=100,r=55;
+  const p=(R,a)=>`${(R*Math.cos(a)).toFixed(2)} ${(R*Math.sin(a)).toFixed(2)}`;
+  s+=`<path data-i="${i}" tabindex="0" role="button" aria-label="${d[0]} ${d[1]}%" d="M${p(R,a0)} A${R} ${R} 0 ${L} 1 ${p(R,a1)} L${p(r,a1)} A${r} ${r} 0 ${L} 0 ${p(r,a0)}Z" fill="${d[2]}" stroke="var(--card)" stroke-width="3"/>`;
+  const m=(a0+a1)/2;s+=`<text x="${(78*Math.cos(m)).toFixed(1)}" y="${(78*Math.sin(m)+5).toFixed(1)}" text-anchor="middle" font-family="Readex Pro" font-size="14" font-weight="700" fill="#fff" pointer-events="none">${d[1]}%</text>`;a0=a1});
+ s+=`<text y="-4" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="13" font-weight="600" fill="currentColor">سبيكة</text><text y="14" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="13" font-weight="600" fill="currentColor">الميشميتال</text>`;
+ $('#dn').innerHTML=s;$('#dn').style.color='var(--ink)';
+ const show=i=>{$$('#dn path').forEach(p=>p.classList.toggle('dim',+p.dataset.i!==i));$('#dnTxt').innerHTML=`يتكوّن الحجر المستخدم في الولاعة من <b>سبيكة الميشميتال</b>: <b>${D[i][0]}</b> بنسبة <b>${AR(D[i][1])}%</b>.<br><span class="mut">اضغطي جزءًا آخر من الدائرة.</span>`};
+ $$('#dn path').forEach(p=>{p.onclick=()=>show(+p.dataset.i);p.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(+p.dataset.i)}}});show(0);
+}
+
+/* screen */
+{
+ $('#scr').innerHTML='<i></i>'.repeat(36);
+ $('#scrBtn').onclick=()=>{const on=$('#scr').classList.toggle('on');$('#scrBtn').textContent=on?'أوقفي الشعاع':'أطلقي شعاع الإلكترونات';
+  $('#scrTxt').textContent=on?'عندما يُقذف أكسيد الإتريوم وأكسيد اليوروبيوم بالإلكترونات تتوهج النقاط باللون الأحمر.':''};
+}
+
+/* half-life */
+{
+ let k=0;
+ const up=()=>{const left=100/2**k;$('#hl').innerHTML=`<div class="r"><span>يورانيوم</span><span class="bar"><i style="width:${left}%"></i></span></div><div class="r"><span>تحوّل إلى عناصر أخرى</span><span class="bar"><i style="width:${100-left}%;background:var(--g)"></i></span></div>`;
+  $('#hlTxt').innerHTML=k?`بعد <b>${AR(k)}</b> ${k===1?'فترة':'فترات'} عمر نصف (${AR((4.5*k).toFixed(1).replace('.0',''))} مليار سنة) بقي <b>${AR(+left.toFixed(2))}%</b> من اليورانيوم.`:'في البداية: 100% يورانيوم.'};
+ $('#hlBtn').onclick=()=>{if(k<4)k++;up()};$('#hlR').onclick=()=>{k=0;up()};up();
+}
+
+/* sorter */
+function sorter(box,score,OPT,ST,msg){
+ let r=0,d=0;
+ $(box).innerHTML=ST.map((s,i)=>`<div class="card sort" data-i="${i}"><span>${s[0]}</span><div class="opts">${OPT.map((o,j)=>`<button class="chip" data-j="${j}">${o}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
+ $$(box+' .sort').forEach(row=>{const a=ST[row.dataset.i][1];row.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(row.dataset.done)return;row.dataset.done=1;d++;const ok=+b.dataset.j===a;if(ok)r++;
+  b.classList.add(ok?'right':'wrong');if(!ok)row.querySelector(`[data-j="${a}"]`).classList.add('right');row.classList.add(ok?'ok':'bad');const fb=row.querySelector('.fb');fb.hidden=false;fb.textContent=ok?'صحيح.':`الإجابة: ${OPT[a]}.`;
+  if(d===ST.length){$(score).textContent=`${msg} ${AR(r)} من ${AR(ST.length)}.`}})});
+}
+sorter('#clsSort','#clsScore',['عنصر انتقالي','لانثانيد','أكتنيد'],[
+ ['التنجستون: له أعلى درجة انصهار ويُصنع منه فتيل المصباح',0],['يُعرف بالعناصر الترابية النادرة',1],['جميع أنويتها غير مستقرة (مشعة)',2],
+ ['الحديد والكوبالت والنيكل',0],['السيريوم: يكوّن نصف سبيكة حجر الولاعة',1],['الأميريسيوم في أجهزة الكشف عن الدخان',2],
+ ['الزئبق: سائل عند درجة حرارة الغرفة',0],['أكسيد اليوروبيوم يعطي اللون الأحمر في الشاشات',1],['البلوتونيوم وقود المفاعلات النووية',2],
+ ['البلاتين والبلاديوم عوامل مساعدة لا تتحد بسهولة',0],['فلزات لينة تُقطع بالسكين ويصعب فصلها من خامها',1],['اليورانيوم: عمر النصف له 4.5 مليارات سنة',2]],'أصبتِ');
+}
+</script>
+<script>
+{
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const el=i=>document.getElementById(i);
+const secs=[...document.querySelectorAll('section[id]')].filter(s=>!s.closest('#lbEnd'));
+const name=s=>((s.querySelector('h2')||{}).textContent||s.id).replace(/\s+/g,' ').trim();
+const seen=new Set();let sent=false;
+const upd=()=>{const n=seen.size,t=secs.length,all=n>=t;
+ el('lbProgT').textContent=all?'زرتِ أقسام الدرس كلها':`التقدّم: ${AR(n)} من ${AR(t)}`;el('lbProgI').style.width=(t?n/t*100:100)+'%';el('lbProg').classList.toggle('done',all);
+ if(!sent){el('lbBtn').disabled=!all;
+  const left=secs.filter(s=>!seen.has(s.id));
+  el('lbLeft').innerHTML=all?'زرتِ أقسام الدرس كلها. اضغطي «أنهيت الدرس».':'يُفتح الزر بعد زيارة الأقسام كلها. بقي: '+left.map(s=>`<a href="#${s.id}"></a>`).join('،');
+  if(!all)el('lbLeft').querySelectorAll('a').forEach((a,i)=>a.textContent=name(left[i]));}};
+const io=new IntersectionObserver(es=>{let ch=false;es.forEach(e=>{if(e.isIntersecting&&!seen.has(e.target.id)){seen.add(e.target.id);ch=true}});if(ch)upd()},{rootMargin:'-35% 0px -35% 0px'});
+secs.forEach(s=>io.observe(s));
+const atEnd=()=>{if(innerHeight+scrollY>=document.documentElement.scrollHeight-8){let ch=false;secs.forEach(s=>{if(!seen.has(s.id)&&s.getBoundingClientRect().top<innerHeight){seen.add(s.id);ch=true}});if(ch)upd()}};
+addEventListener('scroll',atEnd,{passive:true});
+el('lbBtn').onclick=()=>{if(el('lbBtn').disabled||sent)return;sent=true;el('lbBtn').disabled=true;el('lbBtn').textContent='سُجّل حضورك';el('lbLeft').textContent='';
+ el('lbMsg').hidden=false;el('lbMsgT').textContent='وصل تسجيل حضورك إلى المعلمة.';
+ try{parent.postMessage({type:'labeeba-lab-complete',score:100,tasks:1},'*')}catch(e){}};
+upd();
+}
+</script>
+</body>
+</html>
