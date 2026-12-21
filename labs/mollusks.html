@@ -51,7 +51,7 @@ nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;paddi
   </div>
 </header>
 <nav class="scroll" aria-label="أقسام الدرس">
-  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#body">تركيب الجسم</a><a href="#sys">أجهزة الجسم</a><a href="#move">الحركة والتكاثر</a><a href="#div">التنوع</a><a href="#imp">الأهمية</a><a href="#quiz">التقويم</a>
+  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#body">تركيب الجسم</a><a href="#sys">أجهزة الجسم</a><a href="#move">الحركة والتكاثر</a><a href="#div">التنوع</a><a href="#imp">الأهمية</a>
 </nav>
 
 <style>
@@ -234,44 +234,29 @@ nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;paddi
   </div>
 </div></section>
 
+<!-- إتمام حضور الدرس -->
 <style>
-.sum{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:0 0 18px;padding:0;list-style:none}
-.sum li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
-.q{margin-bottom:12px}.q p{margin:0 0 8px;font-weight:600}.q .fb{font-weight:400;font-size:15px;margin:8px 0 0}
-.q.ok{border-color:var(--ok)}.q.bad{border-color:var(--no)}
-.score{font:700 clamp(28px,5vw,40px) "Readex Pro";color:var(--g)}
-.key{display:grid;gap:6px;margin:0;padding:0;list-style:none}.key li{background:var(--gl);border-radius:10px;padding:6px 10px}
+#lbEnd{padding:32px max(5vw,16px) 48px;text-align:center}
+#lbEnd .in{max-width:720px;margin:auto;display:grid;gap:12px;justify-items:center}
+#lbBtn{font-family:inherit;font-size:18px;font-weight:700;min-height:52px;padding:10px 30px;border-radius:14px;border:0;background:#1f7a3a;color:#fff;cursor:pointer}
+#lbBtn:disabled{background:#9aa39c;cursor:not-allowed}
+#lbBtn:focus-visible{outline:3px solid #f0a020;outline-offset:3px}
+#lbLeft{font-size:15px;opacity:.85;margin:0}#lbLeft a{color:inherit;text-decoration:underline;margin-inline:4px}
+#lbMsg{width:100%;padding:16px 18px;border-radius:16px;border:2px solid #1f7a3a;background:#e8f6ec;color:#14301d}
+#lbMsg b{display:block;font-size:clamp(20px,3.5vw,26px)}
+#lbProg{position:fixed;inset-block-end:12px;inset-inline-start:12px;z-index:50;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.94);color:#1c2620;border:1px solid rgba(0,0,0,.15);box-shadow:0 2px 10px rgba(0,0,0,.12);font:600 13px system-ui,sans-serif;font-family:inherit}
+#lbProg .bar{width:70px;height:7px;border-radius:9px;background:#dfe5e1;overflow:hidden}#lbProg .bar i{display:block;height:100%;width:0;background:#1f7a3a;transition:width .3s}
+#lbProg.done{background:#1f7a3a;color:#fff}#lbProg.done .bar{background:rgba(255,255,255,.35)}#lbProg.done .bar i{background:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #lbMsg{background:#14301d;color:#e8f6ec}:root:not([data-theme=light]) #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}}
+:root[data-theme=dark] #lbMsg{background:#14301d;color:#e8f6ec}:root[data-theme=dark] #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}
+@media (prefers-reduced-motion:reduce){#lbProg .bar i{transition:none}}
 </style>
-<section class="band alt" id="quiz"><div class="wrap">
-  <h2>التقويم 7-3</h2>
-  <h3>الخلاصة</h3>
-  <ul class="sum">
-    <li>الرخويات من الحيوانات التي لها تجويف جسمي حقيقي.</li>
-    <li>قُسّمت الرخويات إلى ثلاث طوائف بناءً على خصائص مختلفة.</li>
-    <li>تتميز الرخويات عن الحيوانات الأخرى بوجود العباءة والقدم العضلية.</li>
-    <li>للرخويات أجهزة وأعضاء معقدة أكثر من الديدان المفلطحة والأسطوانية.</li>
-    <li>تؤدي الرخويات دورًا مهمًّا في النظام البيئي الذي تعيش فيه.</li>
-  </ul>
-  <p class="mut">أجيبي عن الأسئلة. تُحسب الدرجة من المحاولة الأولى في كل سؤال.</p>
-  <div id="quizBox"></div>
-  <div class="card" id="quizEnd" hidden style="text-align:center"><div class="score" id="quizScore"></div><p id="quizMsg" style="margin:0"></p></div>
-
-  <h3 style="margin-top:22px">أسئلة الكتاب: إجابات مقترحة</h3>
-  <div class="two">
-    <div class="card"><b>١. لخّصي</b> أهم الصفات الرئيسة لطوائف الرخويات الثلاث.
-      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">بطنية القدم: أكبرها، قدم بطنية تحت المعدة، صدفة واحدة أو بلا صدفة. ذات المصراعين: صدفتان، بطيئة الحركة، معظمها يتغذى بالترشيح. رأسية القدم: سريعة، قدم عند الرأس مقسمة إلى أذرع ولوامس بممصات، صدفة داخلية أو مختزلة غالبًا.</p></details></div>
-    <div class="card"><b>٢. قوّمي</b> الطرائق التي ساعد بها التجويف الجسمي الرخويات على التكيف.
-      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">أتاح مكانًا لأعضاء معقدة ومتخصصة: قناة هضمية بفتحتين، وقلب بحجرات، ونفريديا تنقي الدم. ويحوي تجويف العباءة الخياشيم ويُدفع منه الماء عبر السيفون في الحركة النفاثة، وتُطرح فيه الفضلات.</p></details></div>
-    <div class="card"><b>٣. ارسمي</b> مخططًا لإحدى الرخويات، وبيّني التكيف الرئيس فيها.
-      <details class="reveal"><summary>مثال</summary><p style="margin:0">ارسمي الأخطبوط: رأس كبير بعينين، وعباءة، وثماني أذرع بممصات، وسيفون أسفل الرأس. التكيف الرئيس: <b>الدفع النفاث</b>؛ يسحب الماء إلى تجويف العباءة ثم يدفعه عبر السيفون ليهرب من الخطر. (يمكنك الاستعانة برسم الحلزون أو الحبار في قسم تركيب الجسم.)</p></details></div>
-    <div class="card"><b>٤. حلّلي</b> أهمية العباءة، والمخاط، والقدم العضلية.
-      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">العباءة: تحيط بالأعضاء الداخلية وتحميها، وتفرز الصدفة، ومنها تتكون الخياشيم. المخاط: يسهّل انزلاق القدم في الحركة، ويحمي بعض بطنيات القدم التي لا صدفة لها. القدم العضلية: للزحف والحفر والدفن، وفي رأسية القدم أذرع ولوامس تمسك الفريسة.</p></details></div>
-    <div class="card"><b>٥. صمّمي تجربة</b> تفسّر اختلاف لون الصدفة بين المجموعتين.
-      <details class="reveal"><summary>تجربة مقترحة</summary><p style="margin:0"><b>الفرضية:</b> يعود اختلاف اللون إلى عوامل البيئة (كالغذاء أو درجة الحرارة) لا إلى الوراثة. <b>الطريقة:</b> اجمعي صغارًا من الشاطئين وربّيها في أحواض بالظروف نفسها، ثم انقلي بعض أفراد كل مجموعة إلى ظروف المجموعة الأخرى. <b>المتغير المستقل:</b> الظروف البيئية. <b>التابع:</b> لون الصدفة التي تنمو حديثًا. إن تغيّر اللون مع الظروف فالسبب بيئي، وإن بقي ثابتًا فالسبب وراثي.</p></details></div>
-    <div class="card"><b>٦. صنّفي:</b> اعملي مفتاحًا ثنائيًّا يميز الطوائف الثلاث.
-      <details class="reveal"><summary>مفتاح مقترح</summary><ul class="key"><li>1أ. لها صدفتان ← <b>ذات المصراعين</b></li><li>1ب. صدفة واحدة أو داخلية أو بلا صدفة ← اذهبي إلى 2</li><li>2أ. القدم عند الرأس مقسمة إلى أذرع ولوامس ← <b>رأسية القدم</b></li><li>2ب. القدم عضلية بطنية تحت المعدة ← <b>بطنية القدم</b></li></ul></details></div>
-  </div>
-</div></section>
+<div id="lbEnd"><div class="in">
+  <button id="lbBtn" type="button" disabled>أنهيت الدرس</button>
+  <p id="lbLeft" aria-live="polite"></p>
+  <div id="lbMsg" role="status" hidden><b>أحسنتِ! أتممتِ حضور الدرس</b><span id="lbMsgT"></span></div>
+</div></div>
+<div id="lbProg" aria-hidden="true"><span id="lbProgT"></span><span class="bar"><i id="lbProgI"></i></span></div>
 
 <footer class="band" style="padding-top:0"><div class="wrap note">مصدر المحتوى: كتاب الأحياء، الدرس 7-3 «الرخويات» (الصفحات 192–199)، دون مختبر تحليل البيانات 7-2. الرسوم تخطيطية وليست بمقياس حقيقي.</div></footer>
 
@@ -439,28 +424,29 @@ function sorter(box,score,OPT,ST,msg){
 sorter('#clsSort','#clsScore',['بطنية القدم','ذات المصراعين','رأسية القدم'],[
  ['لها صدفتان',1],['قدمها مقسمة إلى أذرع ولوامس فيها ممصات',2],['أكبر الطوائف الثلاث',0],['قدمها تحت المعدة من الجهة البطنية',0],['منها الأسقلوب وبلح البحر',1],['منها الحبار والسبيدج',2],['منها الحلزون وأذن البحر والبزاق',0],['تتحرك بالدفع النفاث عبر السيفون',2],['يلتصق بعضها بالصخور بخيوط البيسوس',1],['تعيش في المياه المالحة والعذبة واليابسة الرطبة',0]],'أصبتِ');
 
-/* quiz */
-{
- const Q=[
-  ['ما الغشاء الذي يحيط بالأعضاء الداخلية للرخويات ويفرز الصدفة؟',['العباءة','الخيشوم','النفريديا'],0,'تفرز العباءة كربونات الكالسيوم التي تكوّن الصدفة.'],
-  ['ما نوع التجويف الجسمي في الرخويات؟',['تجويف جسمي حقيقي','تجويف جسمي كاذب','عديمة التجويف الجسمي'],0,'وهو ما يسمح بتعقيد الأنسجة والأعضاء.'],
-  ['ما وظيفة الطاحنة؟',['كشط الطعام وتقطيعه','تبادل الغازات','التخلص من الفضلات'],0,'تشبه اللسان وعليها صفوف من الأسنان.'],
-  ['أي الرخويات التالية ليس له طاحنة ويعتمد على الترشيح؟',['المحار','الحلزون','الأخطبوط'],0,'يرشّح المحار الغذاء من الماء.'],
-  ['لماذا يحتاج الحبار إلى جهاز دوران مغلق؟',['لأنه سريع الحركة ويحتاج إلى أكسجين وغذاء أسرع','لأنه يعيش على اليابسة','لأنه ليس له قلب'],0,'الدوران المغلق يزوّد الجسم بالغذاء والأكسجين أسرع وبكفاءة أكبر.'],
-  ['ما التراكيب التي تخلّص الرخويات من الفضلات؟',['النفريديا','الخياشيم','الطاحنة'],0,'تنقّي الدم وتطرح الفضلات عبر تجويف العباءة.'],
-  ['كيف يهرب الأخطبوط من الخطر؟',['يدفع الماء عبر السيفون','يزحف بقدمه على المخاط','يدفن نفسه في الرمل'],0,'هذا هو الدفع النفاث.'],
-  ['ما اسم اليرقة التي تشبه يرقة الديدان الحلقية؟',['حاملة العجل','حاملة الغشاء ذات القدم','البريعم'],0,'لذلك افترض العلماء وجود تقارب بين الرخويات والديدان الحلقية.'],
-  ['ماذا يحدث للماء إذا قلّ عدد المحار الصلب في البيئة؟',['تنمو الطحالب سريعًا فتسوء نوعية الماء','يصبح الماء أنقى','يزداد عدد المحار في الشبكة الغذائية'],0,'لأن المحار ينقّي الماء ويمنع تكاثر الطحالب.']];
- const order=Q.map(q=>{const o=q[1].map((t,i)=>[t,i]);for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}return o});
- let first=0,done=0;
- $('#quizBox').innerHTML=Q.map((q,i)=>`<div class="card q" data-i="${i}"><p>${AR(i+1)}. ${q[0]}</p><div class="chips">${order[i].map(o=>`<button class="chip" data-j="${o[1]}">${o[0]}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
- $$('#quizBox .q').forEach(card=>{const q=Q[card.dataset.i];let tries=0,solved=false;
-  card.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(solved||b.classList.contains('wrong'))return;tries++;const ok=+b.dataset.j===q[2];const fb=card.querySelector('.fb');fb.hidden=false;
-   if(ok){solved=true;b.classList.add('right');card.classList.remove('bad');card.classList.add('ok');if(tries===1)first++;done++;fb.innerHTML=`<b>${tries===1?'أحسنتِ.':'صحيح الآن.'}</b> ${q[3]}`;
-    if(done===Q.length){const pct=Math.round(first/Q.length*100);$('#quizEnd').hidden=false;$('#quizScore').textContent=`${AR(first)} / ${AR(Q.length)}`;$('#quizMsg').textContent=`أصبتِ من المحاولة الأولى في ${AR(first)} أسئلة (${AR(pct)}٪). ${pct>=80?'عمل رائع!':'راجعي الأقسام التي أخطأتِ فيها.'}`;
-     if(!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:pct,tasks:Q.length},'*')}catch(e){}}}}
-   else{b.classList.add('wrong');card.classList.add('bad');fb.innerHTML='<b>حاولي مرة أخرى.</b>'}})});
 }
+</script>
+<script>
+{
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const el=i=>document.getElementById(i);
+const secs=[...document.querySelectorAll('section[id]')].filter(s=>!s.closest('#lbEnd'));
+const name=s=>((s.querySelector('h2')||{}).textContent||s.id).replace(/\s+/g,' ').trim();
+const seen=new Set();let sent=false;
+const upd=()=>{const n=seen.size,t=secs.length,all=n>=t;
+ el('lbProgT').textContent=all?'زرتِ أقسام الدرس كلها':`التقدّم: ${AR(n)} من ${AR(t)}`;el('lbProgI').style.width=(t?n/t*100:100)+'%';el('lbProg').classList.toggle('done',all);
+ if(!sent){el('lbBtn').disabled=!all;
+  const left=secs.filter(s=>!seen.has(s.id));
+  el('lbLeft').innerHTML=all?'زرتِ أقسام الدرس كلها. اضغطي «أنهيت الدرس».':'يُفتح الزر بعد زيارة الأقسام كلها. بقي: '+left.map(s=>`<a href="#${s.id}"></a>`).join('،');
+  if(!all)el('lbLeft').querySelectorAll('a').forEach((a,i)=>a.textContent=name(left[i]));}};
+const io=new IntersectionObserver(es=>{let ch=false;es.forEach(e=>{if(e.isIntersecting&&!seen.has(e.target.id)){seen.add(e.target.id);ch=true}});if(ch)upd()},{rootMargin:'-35% 0px -35% 0px'});
+secs.forEach(s=>io.observe(s));
+const atEnd=()=>{if(innerHeight+scrollY>=document.documentElement.scrollHeight-8){let ch=false;secs.forEach(s=>{if(!seen.has(s.id)&&s.getBoundingClientRect().top<innerHeight){seen.add(s.id);ch=true}});if(ch)upd()}};
+addEventListener('scroll',atEnd,{passive:true});
+el('lbBtn').onclick=()=>{if(el('lbBtn').disabled||sent)return;sent=true;el('lbBtn').disabled=true;el('lbBtn').textContent='سُجّل حضورك';el('lbLeft').textContent='';
+ el('lbMsg').hidden=false;el('lbMsgT').textContent='وصل تسجيل حضورك إلى المعلمة.';
+ try{parent.postMessage({type:'labeeba-lab-complete',score:100,tasks:1},'*')}catch(e){}};
+upd();
 }
 </script>
 </body>

@@ -52,7 +52,7 @@ nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;paddi
   </div>
 </header>
 <nav class="scroll" aria-label="أقسام الدرس">
-  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#body">التركيب</a><a href="#sys">أجهزة الجسم</a><a href="#regen">التجديد</a><a href="#div">التنوع</a><a href="#schist">البلهارسيا</a><a href="#tape">الشريطية</a><a href="#quiz">التقويم</a>
+  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#body">التركيب</a><a href="#sys">أجهزة الجسم</a><a href="#regen">التجديد</a><a href="#div">التنوع</a><a href="#schist">البلهارسيا</a><a href="#tape">الشريطية</a>
 </nav>
 
 <style>
@@ -168,11 +168,6 @@ nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;paddi
     </div>
     <p class="note" style="margin:8px 0 0">اللون الفاتح = الجزء الذي نما من جديد. الرسم تخطيطي.</p>
   </div>
-  <details class="reveal card"><summary>تجربة 7-1: لاحظي البلاناريا (إجابات التحليل)</summary>
-    <p><b>١. قارني</b> بين البلاناريا ودودة الأرض: البلاناريا مسطحة رقيقة بلا قطع، لها رأس بأذينات وبقع عينية وتنزلق بالأهداب والمخاط؛ ودودة الأرض أسطوانية مقسّمة إلى حلقات وتتحرك بانقباض العضلات.</p>
-    <p><b>٢. حلّلي:</b> شكلها المسطح الرقيق يسمح بانتشار الغازات عبر الجلد، ويلامس سطحًا واسعًا فيسهّل الانزلاق والالتصاق تحت الحجارة في الماء.</p>
-    <p style="margin:0"><b>٣. استنتجي:</b> صُنّفت البلاناريا مجموعة منفصلة لأنها حرة المعيشة، بينما الديدان المثقبة والشريطية متطفلة لها ممصات وخطاطيف.</p>
-  </details>
 </div></section>
 
 <style>
@@ -244,29 +239,29 @@ nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;paddi
   <p class="note">تنتشر غالبًا في الدول النامية لعدم توافر برامج وأنظمة صارمة لفحص اللحوم قبل بيعها.</p>
 </div></section>
 
+<!-- إتمام حضور الدرس -->
 <style>
-.sum{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:0 0 18px;padding:0;list-style:none}
-.sum li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
-.q{margin-bottom:12px}.q p{margin:0 0 8px;font-weight:600}.q .fb{font-weight:400;font-size:15px;margin:8px 0 0}
-.q.ok{border-color:var(--ok)}.q.bad{border-color:var(--no)}
-.score{font:700 clamp(28px,5vw,40px) "Readex Pro";color:var(--g)}
+#lbEnd{padding:32px max(5vw,16px) 48px;text-align:center}
+#lbEnd .in{max-width:720px;margin:auto;display:grid;gap:12px;justify-items:center}
+#lbBtn{font-family:inherit;font-size:18px;font-weight:700;min-height:52px;padding:10px 30px;border-radius:14px;border:0;background:#1f7a3a;color:#fff;cursor:pointer}
+#lbBtn:disabled{background:#9aa39c;cursor:not-allowed}
+#lbBtn:focus-visible{outline:3px solid #f0a020;outline-offset:3px}
+#lbLeft{font-size:15px;opacity:.85;margin:0}#lbLeft a{color:inherit;text-decoration:underline;margin-inline:4px}
+#lbMsg{width:100%;padding:16px 18px;border-radius:16px;border:2px solid #1f7a3a;background:#e8f6ec;color:#14301d}
+#lbMsg b{display:block;font-size:clamp(20px,3.5vw,26px)}
+#lbProg{position:fixed;inset-block-end:12px;inset-inline-start:12px;z-index:50;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.94);color:#1c2620;border:1px solid rgba(0,0,0,.15);box-shadow:0 2px 10px rgba(0,0,0,.12);font:600 13px system-ui,sans-serif;font-family:inherit}
+#lbProg .bar{width:70px;height:7px;border-radius:9px;background:#dfe5e1;overflow:hidden}#lbProg .bar i{display:block;height:100%;width:0;background:#1f7a3a;transition:width .3s}
+#lbProg.done{background:#1f7a3a;color:#fff}#lbProg.done .bar{background:rgba(255,255,255,.35)}#lbProg.done .bar i{background:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #lbMsg{background:#14301d;color:#e8f6ec}:root:not([data-theme=light]) #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}}
+:root[data-theme=dark] #lbMsg{background:#14301d;color:#e8f6ec}:root[data-theme=dark] #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}
+@media (prefers-reduced-motion:reduce){#lbProg .bar i{transition:none}}
 </style>
-<section class="band" id="quiz"><div class="wrap">
-  <h2>التقويم 7-1</h2>
-  <h3>الخلاصة</h3>
-  <ul class="sum">
-    <li>للديدان المفلطحة تناظر جانبي، وهي عديمة التجويف الجسمي، ولها عدد محدود من الأعضاء والأجهزة.</li>
-    <li>بعض الديدان المفلطحة يعيش حرًّا، وبعضها الآخر متطفلًا.</li>
-    <li>الطوائف الثلاث الرئيسة: التربلاريا، والديدان المثقبة، والديدان الشريطية (السستودا).</li>
-    <li>للديدان المفلطحة الطفيلية تكيّفات خاصة للعيش متطفلة.</li>
-  </ul>
-  <p class="mut">أجيبي عن الأسئلة. تُحسب الدرجة من المحاولة الأولى في كل سؤال.</p>
-  <div id="quizBox"></div>
-  <div class="card" id="quizEnd" hidden style="text-align:center"><div class="score" id="quizScore"></div><p id="quizMsg" style="margin:0"></p></div>
-
-  <h3 style="margin-top:22px">أسئلة الكتاب: إجابات مقترحة</h3>
-  <div class="two" id="bookQ"></div>
-</div></section>
+<div id="lbEnd"><div class="in">
+  <button id="lbBtn" type="button" disabled>أنهيت الدرس</button>
+  <p id="lbLeft" aria-live="polite"></p>
+  <div id="lbMsg" role="status" hidden><b>أحسنتِ! أتممتِ حضور الدرس</b><span id="lbMsgT"></span></div>
+</div></div>
+<div id="lbProg" aria-hidden="true"><span id="lbProgT"></span><span class="bar"><i id="lbProgI"></i></span></div>
 
 <footer class="band" style="padding-top:0"><div class="wrap note">مصدر المحتوى: كتاب الأحياء، الدرس 7-1 «الديدان المفلطحة» (الصفحات 182–186). الرسوم تخطيطية وليست بمقياس حقيقي.</div></footer>
 
@@ -452,40 +447,29 @@ sorter('#clsSort','#clsScore',['التربلاريا','المثقبة','الشر
  draw();
 }
 
-/* quiz */
-{
- const Q=[
-  ['ما نوع التناظر في الديدان المفلطحة؟',['جانبي','شعاعي','عديمة التناظر'],0,'وهي أول الحيوانات ذات التناظر الجانبي في مخطط الشكل 1-7.'],
-  ['بماذا تختلف الديدان المفلطحة عن الإسفنجيات واللاسعات؟',['لها رأس محدد وأعضاء داخل جسمها','لها تجويف جسمي حقيقي','ليس لها أنسجة'],0,'وهي عديمة التجويف الجسمي.'],
-  ['كيف تتناول البلاناريا غذاءها؟',['بالبلعوم الذي يمتد خارج فمها','بالممصات والخطاطيف','بترشيح الماء عبر الثقوب'],0,'الممصات والخطاطيف للطفيلية.'],
-  ['كيف تتخلص البلاناريا من فضلات الهضم؟',['عن طريق الفم','عن طريق فتحة الإخراج','عن طريق الخلايا اللهبية'],0,'ليس لها فتحة إخراج.'],
-  ['كيف ينتقل الأكسجين إلى خلايا الديدان المفلطحة؟',['بالانتشار عبر جسمها الرقيق','بالأوعية الدموية','بالخياشيم'],0,'ليس لها أعضاء متخصصة لنقل الغازات.'],
-  ['ما وظيفة الخلايا اللهبية؟',['توجيه الماء والفضلات إلى الأنابيب الإخراجية','إرسال الإشارات العصبية','الإحساس بالضوء'],0,'فتحافظ على الاتزان الداخلي.'],
-  ['ماذا يحدث إذا قُطعت البلاناريا نصفين؟',['ينمو لكل جزء ما فقده فتتكوّن دودتان','يموت الجزءان','يعيش الجزء الذي فيه الرأس فقط'],0,'هذا هو التجديد، وهو تكاثر لاجنسي.'],
-  ['ما العائلان اللذان تحتاج إليهما دودة البلهارسيا؟',['الإنسان والقوقع','الإنسان والبقر','البقر والقوقع'],0,'أما الدودة الشريطية فتنتقل من البقر إلى الإنسان.'],
-  ['كيف يصاب الإنسان بالدودة الشريطية؟',['بأكل لحوم البقر غير المطبوخة جيدًا','بالسباحة في ماء ملوث','بلمس القواقع'],0,'السباحة في الماء الملوث طريق الإصابة بالبلهارسيا.']];
- const order=Q.map(q=>{const o=q[1].map((t,i)=>[t,i]);for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}return o});
- let first=0,done=0;
- $('#quizBox').innerHTML=Q.map((q,i)=>`<div class="card q" data-i="${i}"><p>${AR(i+1)}. ${q[0]}</p><div class="chips">${order[i].map(o=>`<button class="chip" data-j="${o[1]}">${o[0]}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
- $$('#quizBox .q').forEach(card=>{const q=Q[card.dataset.i];let tries=0,solved=false;
-  card.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(solved||b.classList.contains('wrong'))return;tries++;const ok=+b.dataset.j===q[2];const fb=card.querySelector('.fb');fb.hidden=false;
-   if(ok){solved=true;b.classList.add('right');card.classList.remove('bad');card.classList.add('ok');if(tries===1)first++;done++;fb.innerHTML=`<b>${tries===1?'أحسنتِ.':'صحيح الآن.'}</b> ${q[3]}`;
-    if(done===Q.length){const pct=Math.round(first/Q.length*100);$('#quizEnd').hidden=false;$('#quizScore').textContent=`${AR(first)} / ${AR(Q.length)}`;$('#quizMsg').textContent=`أصبتِ من المحاولة الأولى في ${AR(first)} أسئلة (${AR(pct)}٪). ${pct>=80?'عمل رائع!':'راجعي الأقسام التي أخطأتِ فيها.'}`;
-     if(!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:pct,tasks:Q.length},'*')}catch(e){}}}}
-   else{b.classList.add('wrong');card.classList.add('bad');fb.innerHTML='<b>حاولي مرة أخرى.</b>'}})});
 }
-
-/* book questions */
+</script>
+<script>
 {
- const B=[['١. قوّمي فائدة الجسم الرقيق في الديدان المفلطحة.','يسمح بانتقال الأكسجين إلى الخلايا وخروج ثاني أكسيد الكربون والفضلات بالانتشار مباشرة، فلا تحتاج إلى أعضاء للتنفس والدوران.'],
-  ['٢. قارني بين تكيف الديدان الحرة والطفيلية.','الحرة: بقع عينية ومستقبلات كيميائية، وبلعوم وقناة هضمية، وانزلاق بالأهداب والمخاط. الطفيلية: ممصات وخطاطيف للالتصاق، وجهاز هضمي بدائي أو غائب، وتكاثر كبير ودورة حياة قد تحتاج إلى عائلين.'],
-  ['٣. قارني من حيث الهضم والتنفس والتكاثر والحركة.','الهضم: الحرة بالبلعوم والقناة الهضمية، والطفيلية تمتص غذاء العائل. التنفس: كلتاهما بالانتشار. التكاثر: كلتاهما جنسيًّا (غالبًا خنثى)، والحرة لاجنسيًّا بالتجديد. الحركة: الحرة تنزلق، والطفيلية تثبت نفسها في العائل.'],
-  ['٤. حلّلي أهمية الخلايا اللهبية.','توجّه الماء الزائد والفضلات إلى الأنابيب الإخراجية ثم خارج الجسم، فتحافظ على الاتزان الداخلي.'],
-  ['٥. صمّمي تجربة تحدّد البيئة المناسبة للبلاناريا.','ضعي البلاناريا في حوض نصفه مظلل ونصفه مضاء (أو ماء بدرجتي حرارة)، وسجّلي بعد مدة عدد الديدان في كل جزء، مع تكرار التجربة وثبات بقية العوامل. المتوقع: تتجمع في الجزء المظلل البارد.'],
-  ['٦. كيف تكيفت الطفيلية للعيش في مواطنها؟','الممصات والخطاطيف تمنع انجرافها، وامتصاص الغذاء مباشرة يغنيها عن جهاز هضمي معقد، وإنتاج أعداد كبيرة من البيوض ويرقات متكيفة لكل عائل يضمن استمرار دورة حياتها.'],
-  ['٧. ارسمي التناظر الجانبي في البلاناريا ووضّحي فائدته.','ارسمي خطًّا طوليًّا من الرأس إلى الذيل يقسمها نصفين متماثلين. فائدته: وجود رأس تتجمع فيه أعضاء الحس والعقد العصبية يتقدّم في الحركة، فتستكشف بيئتها وتجد الغذاء وتهرب من الأعداء بكفاءة.']];
- $('#bookQ').innerHTML=B.map(b=>`<div class="card"><b>${b[0]}</b><details class="reveal"><summary>الإجابة</summary><p style="margin:0">${b[1]}</p></details></div>`).join('');
-}
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const el=i=>document.getElementById(i);
+const secs=[...document.querySelectorAll('section[id]')].filter(s=>!s.closest('#lbEnd'));
+const name=s=>((s.querySelector('h2')||{}).textContent||s.id).replace(/\s+/g,' ').trim();
+const seen=new Set();let sent=false;
+const upd=()=>{const n=seen.size,t=secs.length,all=n>=t;
+ el('lbProgT').textContent=all?'زرتِ أقسام الدرس كلها':`التقدّم: ${AR(n)} من ${AR(t)}`;el('lbProgI').style.width=(t?n/t*100:100)+'%';el('lbProg').classList.toggle('done',all);
+ if(!sent){el('lbBtn').disabled=!all;
+  const left=secs.filter(s=>!seen.has(s.id));
+  el('lbLeft').innerHTML=all?'زرتِ أقسام الدرس كلها. اضغطي «أنهيت الدرس».':'يُفتح الزر بعد زيارة الأقسام كلها. بقي: '+left.map(s=>`<a href="#${s.id}"></a>`).join('،');
+  if(!all)el('lbLeft').querySelectorAll('a').forEach((a,i)=>a.textContent=name(left[i]));}};
+const io=new IntersectionObserver(es=>{let ch=false;es.forEach(e=>{if(e.isIntersecting&&!seen.has(e.target.id)){seen.add(e.target.id);ch=true}});if(ch)upd()},{rootMargin:'-35% 0px -35% 0px'});
+secs.forEach(s=>io.observe(s));
+const atEnd=()=>{if(innerHeight+scrollY>=document.documentElement.scrollHeight-8){let ch=false;secs.forEach(s=>{if(!seen.has(s.id)&&s.getBoundingClientRect().top<innerHeight){seen.add(s.id);ch=true}});if(ch)upd()}};
+addEventListener('scroll',atEnd,{passive:true});
+el('lbBtn').onclick=()=>{if(el('lbBtn').disabled||sent)return;sent=true;el('lbBtn').disabled=true;el('lbBtn').textContent='سُجّل حضورك';el('lbLeft').textContent='';
+ el('lbMsg').hidden=false;el('lbMsgT').textContent='وصل تسجيل حضورك إلى المعلمة.';
+ try{parent.postMessage({type:'labeeba-lab-complete',score:100,tasks:1},'*')}catch(e){}};
+upd();
 }
 </script>
 </body>

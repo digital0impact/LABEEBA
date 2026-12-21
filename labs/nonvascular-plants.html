@@ -360,7 +360,6 @@ svg{direction:ltr}
     <a href="#horn">الحشائش البوقية</a>
     <a href="#liver">الحشائش الكبدية</a>
     <a href="#compare">المقارنة</a>
-    <a href="#review">التقويم</a>
   </div>
 </nav>
 
@@ -500,28 +499,31 @@ svg{direction:ltr}
     <details class="reveal"><summary>عمّمي القيمة الاقتصادية للحزازيات.</summary><p>يُستعمل فحم الخث المتكوّن من الحزاز سفاجنوم وقودًا، ويستعمله من يعتنون بالأزهار للاحتفاظ بالرطوبة، كما تمنع سجادات الحزازيات تعرية التربة في المنحدرات الصخرية.</p></details>
   </section>
 
-  <!-- ١٠ التقويم -->
-  <section class="sec wrap" id="review">
-    <div class="sec-head"><span class="n">١٠</span><h2>التقويم 5-1</h2><p>أجيبي عن الأسئلة كلها ثم اضغطي «أرسلي إجاباتي». تُحسب درجتك من المحاولة الأولى، وتصل نتيجتك إلى المعلمة.</p></div>
-    <div class="box" style="margin-bottom:12px">
-      <h3 style="font-size:1.05rem;margin-bottom:6px">الخلاصة</h3>
-      <ul class="summary-list">
-        <li>توزيع النباتات اللاوعائية محدّد بقدرتها على نقل الماء والمواد الأخرى داخلها.</li>
-        <li>الحزازيات القائمة نباتات صغيرة تستطيع العيش في بيئات مختلفة.</li>
-        <li>تعتمد الحزازيات على الخاصية الأسموزية والانتشار لنقل المواد.</li>
-        <li>هناك نوعان من الحشائش الكبدية، هما الثالوسية والورقية.</li>
-      </ul>
-    </div>
-    <div class="rows" id="quiz" style="gap:12px"></div>
-    <div class="steps-nav"><button class="btn" type="button" id="qz-send">أرسلي إجاباتي</button></div>
-    <div class="result" id="qz-result" aria-live="polite"></div>
-    <div class="activity" style="text-align:center" id="qz-end" hidden>
-      <h3>انتهيتِ من الدرس</h3>
-      <p>عودي إلى جدول التعلّم واكتبي في عمود «ماذا تعلّمت؟» ثلاث أفكار من الدرس.</p>
-      <a class="btn" href="#kwl" style="display:inline-block;text-decoration:none">العودة إلى جدول التعلّم</a>
-    </div>
-  </section>
 </main>
+<!-- إتمام حضور الدرس -->
+<style>
+#lbEnd{padding:32px max(5vw,16px) 48px;text-align:center}
+#lbEnd .in{max-width:720px;margin:auto;display:grid;gap:12px;justify-items:center}
+#lbBtn{font-family:inherit;font-size:18px;font-weight:700;min-height:52px;padding:10px 30px;border-radius:14px;border:0;background:#1f7a3a;color:#fff;cursor:pointer}
+#lbBtn:disabled{background:#9aa39c;cursor:not-allowed}
+#lbBtn:focus-visible{outline:3px solid #f0a020;outline-offset:3px}
+#lbLeft{font-size:15px;opacity:.85;margin:0}#lbLeft a{color:inherit;text-decoration:underline;margin-inline:4px}
+#lbMsg{width:100%;padding:16px 18px;border-radius:16px;border:2px solid #1f7a3a;background:#e8f6ec;color:#14301d}
+#lbMsg b{display:block;font-size:clamp(20px,3.5vw,26px)}
+#lbProg{position:fixed;inset-block-end:12px;inset-inline-start:12px;z-index:50;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.94);color:#1c2620;border:1px solid rgba(0,0,0,.15);box-shadow:0 2px 10px rgba(0,0,0,.12);font:600 13px system-ui,sans-serif;font-family:inherit}
+#lbProg .bar{width:70px;height:7px;border-radius:9px;background:#dfe5e1;overflow:hidden}#lbProg .bar i{display:block;height:100%;width:0;background:#1f7a3a;transition:width .3s}
+#lbProg.done{background:#1f7a3a;color:#fff}#lbProg.done .bar{background:rgba(255,255,255,.35)}#lbProg.done .bar i{background:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #lbMsg{background:#14301d;color:#e8f6ec}:root:not([data-theme=light]) #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}}
+:root[data-theme=dark] #lbMsg{background:#14301d;color:#e8f6ec}:root[data-theme=dark] #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}
+@media (prefers-reduced-motion:reduce){#lbProg .bar i{transition:none}}
+</style>
+<div id="lbEnd"><div class="in">
+  <button id="lbBtn" type="button" disabled>أنهيت الدرس</button>
+  <p id="lbLeft" aria-live="polite"></p>
+  <div id="lbMsg" role="status" hidden><b>أحسنتِ! أتممتِ حضور الدرس</b><span id="lbMsgT"></span></div>
+</div></div>
+<div id="lbProg" aria-hidden="true"><span id="lbProgT"></span><span class="bar"><i id="lbProgI"></i></span></div>
+
 <footer>لبيبة · فكّري بذكاء، تعلّمي بعمق. · المحتوى من كتاب الأحياء، الدرس 5-1 النباتات اللاوعائية.</footer>
 
 <script>
@@ -794,43 +796,29 @@ document.querySelectorAll("section.sec").forEach(s => io.observe(s));
     res.textContent = ok === ROWS.length ? "أحسنتِ! ميّزتِ بين أقسام النباتات اللاوعائية الثلاثة." : `${AR(ok)} من ${AR(ROWS.length)} صحيحة.`;
   });
 })();
-/* ===== التقويم: يرسل النتيجة إلى لبيبة ===== */
-(function () {
-  const QZ = [
-    ["أيّ مما يلي تشترك فيه النباتات مع الطحالب؟", ["جدار خلوي مكوّن من السيليلوز", "أنسجة وعائية", "بذور", "أزهار"], 0, "وتخزّن كلاهما الغذاء على صورة نشا، وتستخدمان النوع نفسه من الكلوروفيل."],
-    ["كيف ينتقل الماء والمواد الأخرى في النباتات اللاوعائية؟", ["عبر أنسجة وعائية حقيقية", "بالخاصية الأسموزية والانتشار", "عبر جذور حقيقية", "بوساطة الأزهار"], 1, "ليس لها أنسجة وعائية حقيقية، فتنتقل المواد من خلية إلى خلية."],
-    ["لماذا توجد النباتات اللاوعائية على الأغلب في المناطق الرطبة الظليلة؟", ["لأنها تحتاج إلى ضوء قوي", "لأن البيئة تزوّدها بالماء الذي تحتاج إليه لنقل المواد الغذائية وتساعدها على التكاثر", "لأنها لا تقوم بالبناء الضوئي", "لأنها لا تتحمل البرودة"], 1, "توزيع النباتات اللاوعائية محدّد بقدرتها على نقل الماء والمواد الأخرى داخلها."],
-    ["ما التراكيب التي تقوم بعملية البناء الضوئي في الحزازيات القائمة؟", ["أوراق حقيقية", "أشباه الجذور", "تراكيب شبيهة بالأوراق تتكوّن عادة من طبقة واحدة من الخلايا", "الأزهار"], 2, "الحزازيات ليس لديها أوراق حقيقية."],
-    ["ماذا يتكوّن من تراكم الحزاز الطحلبي سفاجنوم ومواد نباتية متعفّنة؟", ["فحم الخث (البِيت)", "النفط", "التربة الرملية", "الصخور النارية"], 0, "يمكن تقطيعه وحرقه واستعماله وقودًا، ويُستعمل للاحتفاظ بالرطوبة."],
-    ["ما الصفة المميزة للحشائش البوقية التي يمكن ملاحظتها بالمجهر؟", ["أشباه جذور متعددة الخلايا", "بلاستيدة خضراء واحدة كبيرة في كل خلية", "ثالوس يشبه الكبد", "أنسجة وعائية"], 1, "في كل خلية من خلايا الطور المشيجي والطور البوغي."],
-    ["ما نوع العلاقة بين الحشائش البوقية والبكتيريا الخضراء المزرقة النوستك؟", ["تعايش", "تطفل", "افتراس", "تنافس"], 0, "تنمو النوستك في المادة المخاطية في الفراغات المحيطة بخلايا النبات."],
-    ["بماذا تختلف أشباه جذور الحشائش الكبدية عن أشباه جذور الحزازيات القائمة؟", ["أشباه جذور الحشائش الكبدية متعددة الخلايا", "أشباه جذور الحشائش الكبدية وحيدة الخلية", "الحشائش الكبدية لها جذور حقيقية", "لا توجد للحشائش الكبدية أشباه جذور"], 1, "أشباه جذور الحزازيات القائمة متعددة الخلايا."],
-    ["إلامَ يشير تحليل DNA للحشائش الكبدية؟", ["أنها أكثر نباتات اليابسة بساطة في التركيب", "أنها أقرب النباتات إلى النباتات الزهرية", "أن لها أنسجة وعائية", "أنها طحالب وليست نباتات"], 0, "فهي تفتقر إلى تسلسل DNA الذي لمعظم نباتات اليابسة الأخرى."]
-  ];
-  const box = $("quiz");
-  box.innerHTML = QZ.map(([q, o], i) => `<div class="qitem" id="qi${i}"><span class="qn">${AR(i + 1)}. ${q}</span><div class="opts">${o.map((x, j) => `<label><input type="radio" name="q${i}" value="${j}"><span>${x}</span></label>`).join("")}</div><span class="exp" hidden></span></div>`).join("");
-  let first = null;
-  $("qz-send").addEventListener("click", () => {
-    const res = $("qz-result");
-    const ans = QZ.map((_, i) => { const c = box.querySelector(`input[name="q${i}"]:checked`); return c ? +c.value : null; });
-    const left = ans.filter(a => a === null).length;
-    if (left) { res.className = "result no"; res.textContent = `أجيبي عن الأسئلة كلها أولًا (بقي ${AR(left)}).`; return; }
-    let ok = 0;
-    QZ.forEach((q, i) => {
-      const good = ans[i] === q[2]; if (good) ok++;
-      const el = $("qi" + i); el.classList.remove("ok", "no"); el.classList.add(good ? "ok" : "no");
-      const ex = el.querySelector(".exp"); ex.hidden = false; ex.innerHTML = good ? `<b>✓ صحيح.</b> ${q[3]}` : `<b>✗ الإجابة الصحيحة: ${q[1][q[2]]}.</b> ${q[3]}`;
-    });
-    const total = QZ.length, score = Math.round((ok / total) * 100);
-    if (first === null) first = { ok, score };
-    res.className = "result " + (ok === total ? "ok" : "no");
-    res.textContent = `${ok === total ? "أحسنتِ! " : ""}${AR(ok)} من ${AR(total)} صحيحة (${AR(score)}٪).` + (first.score !== score ? ` درجتك المسجّلة من المحاولة الأولى: ${AR(first.score)}٪.` : "");
-    $("qz-send").textContent = "تحقّقي مرة أخرى";
-    $("qz-end").hidden = false;
-    if (!window.__labeebaDone) { window.__labeebaDone = true; try { parent.postMessage({ type: "labeeba-lab-complete", score: first.score, tasks: total }, "*"); } catch (e) {} }
-  });
-  box.addEventListener("change", e => { const q = e.target.closest(".qitem"); if (q) { q.classList.remove("ok", "no"); q.querySelector(".exp").hidden = true; } });
-})();
+</script>
+<script>
+{
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const el=i=>document.getElementById(i);
+const secs=[...document.querySelectorAll('section[id]')].filter(s=>!s.closest('#lbEnd'));
+const name=s=>((s.querySelector('h2')||{}).textContent||s.id).replace(/\s+/g,' ').trim();
+const seen=new Set();let sent=false;
+const upd=()=>{const n=seen.size,t=secs.length,all=n>=t;
+ el('lbProgT').textContent=all?'زرتِ أقسام الدرس كلها':`التقدّم: ${AR(n)} من ${AR(t)}`;el('lbProgI').style.width=(t?n/t*100:100)+'%';el('lbProg').classList.toggle('done',all);
+ if(!sent){el('lbBtn').disabled=!all;
+  const left=secs.filter(s=>!seen.has(s.id));
+  el('lbLeft').innerHTML=all?'زرتِ أقسام الدرس كلها. اضغطي «أنهيت الدرس».':'يُفتح الزر بعد زيارة الأقسام كلها. بقي: '+left.map(s=>`<a href="#${s.id}"></a>`).join('،');
+  if(!all)el('lbLeft').querySelectorAll('a').forEach((a,i)=>a.textContent=name(left[i]));}};
+const io=new IntersectionObserver(es=>{let ch=false;es.forEach(e=>{if(e.isIntersecting&&!seen.has(e.target.id)){seen.add(e.target.id);ch=true}});if(ch)upd()},{rootMargin:'-35% 0px -35% 0px'});
+secs.forEach(s=>io.observe(s));
+const atEnd=()=>{if(innerHeight+scrollY>=document.documentElement.scrollHeight-8){let ch=false;secs.forEach(s=>{if(!seen.has(s.id)&&s.getBoundingClientRect().top<innerHeight){seen.add(s.id);ch=true}});if(ch)upd()}};
+addEventListener('scroll',atEnd,{passive:true});
+el('lbBtn').onclick=()=>{if(el('lbBtn').disabled||sent)return;sent=true;el('lbBtn').disabled=true;el('lbBtn').textContent='سُجّل حضورك';el('lbLeft').textContent='';
+ el('lbMsg').hidden=false;el('lbMsgT').textContent='وصل تسجيل حضورك إلى المعلمة.';
+ try{parent.postMessage({type:'labeeba-lab-complete',score:100,tasks:1},'*')}catch(e){}};
+upd();
+}
 </script>
 </body>
 </html>

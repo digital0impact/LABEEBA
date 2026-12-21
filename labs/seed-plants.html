@@ -340,6 +340,30 @@ input[type=range]{width:100%;height:44px;accent-color:var(--g)}
   <p class="status" id="gaScore"></p>
 </div></section>
 
+<!-- إتمام حضور الدرس -->
+<style>
+#lbEnd{padding:32px max(5vw,16px) 48px;text-align:center}
+#lbEnd .in{max-width:720px;margin:auto;display:grid;gap:12px;justify-items:center}
+#lbBtn{font-family:inherit;font-size:18px;font-weight:700;min-height:52px;padding:10px 30px;border-radius:14px;border:0;background:#1f7a3a;color:#fff;cursor:pointer}
+#lbBtn:disabled{background:#9aa39c;cursor:not-allowed}
+#lbBtn:focus-visible{outline:3px solid #f0a020;outline-offset:3px}
+#lbLeft{font-size:15px;opacity:.85;margin:0}#lbLeft a{color:inherit;text-decoration:underline;margin-inline:4px}
+#lbMsg{width:100%;padding:16px 18px;border-radius:16px;border:2px solid #1f7a3a;background:#e8f6ec;color:#14301d}
+#lbMsg b{display:block;font-size:clamp(20px,3.5vw,26px)}
+#lbProg{position:fixed;inset-block-end:12px;inset-inline-start:12px;z-index:50;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.94);color:#1c2620;border:1px solid rgba(0,0,0,.15);box-shadow:0 2px 10px rgba(0,0,0,.12);font:600 13px system-ui,sans-serif;font-family:inherit}
+#lbProg .bar{width:70px;height:7px;border-radius:9px;background:#dfe5e1;overflow:hidden}#lbProg .bar i{display:block;height:100%;width:0;background:#1f7a3a;transition:width .3s}
+#lbProg.done{background:#1f7a3a;color:#fff}#lbProg.done .bar{background:rgba(255,255,255,.35)}#lbProg.done .bar i{background:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #lbMsg{background:#14301d;color:#e8f6ec}:root:not([data-theme=light]) #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}}
+:root[data-theme=dark] #lbMsg{background:#14301d;color:#e8f6ec}:root[data-theme=dark] #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}
+@media (prefers-reduced-motion:reduce){#lbProg .bar i{transition:none}}
+</style>
+<div id="lbEnd"><div class="in">
+  <button id="lbBtn" type="button" disabled>أنهيت الدرس</button>
+  <p id="lbLeft" aria-live="polite"></p>
+  <div id="lbMsg" role="status" hidden><b>أحسنتِ! أتممتِ حضور الدرس</b><span id="lbMsgT"></span></div>
+</div></div>
+<div id="lbProg" aria-hidden="true"><span id="lbProgT"></span><span class="bar"><i id="lbProgI"></i></span></div>
+
 <footer class="band" style="padding-top:0"><div class="wrap note">مصدر المحتوى: كتاب الأحياء، الدرس 5-3 «النباتات الوعائية البذرية» (الصفحات 133–139). الرسوم تخطيطية وليست بمقياس حقيقي.</div></footer>
 
 <script>
@@ -621,13 +645,36 @@ function sorter(box,score,OPT,ST,msg){
   $(box).innerHTML=ST.map((s,i)=>`<div class="card sort" data-i="${i}"><span>${s[0]}</span><div class="opts">${OPT.map((o,j)=>`<button class="chip" data-j="${j}">${o}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
   $$(box+' .sort').forEach(row=>{const a=ST[row.dataset.i][1];row.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(row.dataset.done)return;row.dataset.done=1;d++;const ok=+b.dataset.j===a;if(ok)r++;
     b.classList.add(ok?'right':'wrong');if(!ok)row.querySelector(`[data-j="${a}"]`).classList.add('right');row.classList.add(ok?'ok':'bad');const fb=row.querySelector('.fb');fb.hidden=false;fb.textContent=(ok?'صحيح. ':`الإجابة: ${OPT[a]}. `)+(ST[row.dataset.i][2]||'');
-    if(d===ST.length){$(score).textContent=`${msg} ${AR(r)} من ${AR(ST.length)}.`;if(box==='#gaSort'&&!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:Math.round(r/ST.length*100),tasks:ST.length},'*')}catch(e){}}}})});
+    if(d===ST.length){$(score).textContent=`${msg} ${AR(r)} من ${AR(ST.length)}.`;if(box==='#gaSort'&&!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-activity-done',score:Math.round(r/ST.length*100),tasks:ST.length},'*')}catch(e){}}}})});
 }
 sorter('#lifeSort','#lifeScore',['سنوي','ثنائي الحول','معمّر'],[
  ['معظم الأعشاب',0,'تكمل دورة حياتها في فصل نمو واحد.'],['الجزر',1,'يكوّن جذرًا لحميًّا خازنًا في السنة الأولى.'],['الشمندر',1,''],['زهرة الربيع المسائية',1,'تزهر في السنة الثانية من النمو (الشكل 5-17).'],['الورد',2,''],['أشجار الفواكه',2,'تعيش سنوات وتثمر كل عام.'],['السوسن',2,''],['كثير من نباتات الحديقة',0,'']],'صنّفتِ صحيحًا');
 sorter('#gaSort','#gaScore',['معرّاة البذور','مغطّاة البذور','كلاهما'],[
  ['بذورها جزء من ثمرة',1,''],['تحمل تراكيبها التكاثرية في مخاريط',0,''],['تنتج بذورًا تحوي طورًا بوغيًّا صغيرًا',2,''],['تضم الصنوبر والجنكة والسيكادا',0,''],['تُصنَّف إلى ذات فلقة واحدة وذات فلقتين',1,''],['الطور البوغي هو السائد',2,''],['معظمها لا يحتاج إلى طبقة ماء ليصل المشيج المذكر إلى البويضة',2,'']],'صنّفتِ صحيحًا');
 
+}
+</script>
+<script>
+{
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const el=i=>document.getElementById(i);
+const secs=[...document.querySelectorAll('section[id]')].filter(s=>!s.closest('#lbEnd'));
+const name=s=>((s.querySelector('h2')||{}).textContent||s.id).replace(/\s+/g,' ').trim();
+const seen=new Set();let sent=false;
+const upd=()=>{const n=seen.size,t=secs.length,all=n>=t;
+ el('lbProgT').textContent=all?'زرتِ أقسام الدرس كلها':`التقدّم: ${AR(n)} من ${AR(t)}`;el('lbProgI').style.width=(t?n/t*100:100)+'%';el('lbProg').classList.toggle('done',all);
+ if(!sent){el('lbBtn').disabled=!all;
+  const left=secs.filter(s=>!seen.has(s.id));
+  el('lbLeft').innerHTML=all?'زرتِ أقسام الدرس كلها. اضغطي «أنهيت الدرس».':'يُفتح الزر بعد زيارة الأقسام كلها. بقي: '+left.map(s=>`<a href="#${s.id}"></a>`).join('،');
+  if(!all)el('lbLeft').querySelectorAll('a').forEach((a,i)=>a.textContent=name(left[i]));}};
+const io=new IntersectionObserver(es=>{let ch=false;es.forEach(e=>{if(e.isIntersecting&&!seen.has(e.target.id)){seen.add(e.target.id);ch=true}});if(ch)upd()},{rootMargin:'-35% 0px -35% 0px'});
+secs.forEach(s=>io.observe(s));
+const atEnd=()=>{if(innerHeight+scrollY>=document.documentElement.scrollHeight-8){let ch=false;secs.forEach(s=>{if(!seen.has(s.id)&&s.getBoundingClientRect().top<innerHeight){seen.add(s.id);ch=true}});if(ch)upd()}};
+addEventListener('scroll',atEnd,{passive:true});
+el('lbBtn').onclick=()=>{if(el('lbBtn').disabled||sent)return;sent=true;el('lbBtn').disabled=true;el('lbBtn').textContent='سُجّل حضورك';el('lbLeft').textContent='';
+ el('lbMsg').hidden=false;el('lbMsgT').textContent='وصل تسجيل حضورك إلى المعلمة.';
+ try{parent.postMessage({type:'labeeba-lab-complete',score:100,tasks:1},'*')}catch(e){}};
+upd();
 }
 </script>
 </body>

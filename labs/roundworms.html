@@ -51,7 +51,7 @@ nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;paddi
   </div>
 </header>
 <nav class="scroll" aria-label="أقسام الدرس">
-  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#body">التركيب</a><a href="#feed">التغذي والأجهزة</a><a href="#move">الحركة والتكاثر</a><a href="#div">الطفيليات</a><a href="#rot">الدوارات</a><a href="#quiz">التقويم</a>
+  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#body">التركيب</a><a href="#feed">التغذي والأجهزة</a><a href="#move">الحركة والتكاثر</a><a href="#div">الطفيليات</a><a href="#rot">الدوارات</a>
 </nav>
 
 <style>
@@ -242,44 +242,29 @@ nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;paddi
   <p class="status" id="cmpScore"></p>
 </div></section>
 
+<!-- إتمام حضور الدرس -->
 <style>
-.sum{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:0 0 18px;padding:0;list-style:none}
-.sum li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
-.q{margin-bottom:12px}.q p{margin:0 0 8px;font-weight:600}.q .fb{font-weight:400;font-size:15px;margin:8px 0 0}
-.q.ok{border-color:var(--ok)}.q.bad{border-color:var(--no)}
-.score{font:700 clamp(28px,5vw,40px) "Readex Pro";color:var(--g)}
-.pie{width:160px;aspect-ratio:1;border-radius:50%;margin:10px auto;background:conic-gradient(#b8475d 0 2%,#2f6b3a 2% 100%)}
-.pk{display:grid;gap:4px;font-size:15px}.pk i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-inline-end:6px}
+#lbEnd{padding:32px max(5vw,16px) 48px;text-align:center}
+#lbEnd .in{max-width:720px;margin:auto;display:grid;gap:12px;justify-items:center}
+#lbBtn{font-family:inherit;font-size:18px;font-weight:700;min-height:52px;padding:10px 30px;border-radius:14px;border:0;background:#1f7a3a;color:#fff;cursor:pointer}
+#lbBtn:disabled{background:#9aa39c;cursor:not-allowed}
+#lbBtn:focus-visible{outline:3px solid #f0a020;outline-offset:3px}
+#lbLeft{font-size:15px;opacity:.85;margin:0}#lbLeft a{color:inherit;text-decoration:underline;margin-inline:4px}
+#lbMsg{width:100%;padding:16px 18px;border-radius:16px;border:2px solid #1f7a3a;background:#e8f6ec;color:#14301d}
+#lbMsg b{display:block;font-size:clamp(20px,3.5vw,26px)}
+#lbProg{position:fixed;inset-block-end:12px;inset-inline-start:12px;z-index:50;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.94);color:#1c2620;border:1px solid rgba(0,0,0,.15);box-shadow:0 2px 10px rgba(0,0,0,.12);font:600 13px system-ui,sans-serif;font-family:inherit}
+#lbProg .bar{width:70px;height:7px;border-radius:9px;background:#dfe5e1;overflow:hidden}#lbProg .bar i{display:block;height:100%;width:0;background:#1f7a3a;transition:width .3s}
+#lbProg.done{background:#1f7a3a;color:#fff}#lbProg.done .bar{background:rgba(255,255,255,.35)}#lbProg.done .bar i{background:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #lbMsg{background:#14301d;color:#e8f6ec}:root:not([data-theme=light]) #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}}
+:root[data-theme=dark] #lbMsg{background:#14301d;color:#e8f6ec}:root[data-theme=dark] #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}
+@media (prefers-reduced-motion:reduce){#lbProg .bar i{transition:none}}
 </style>
-<section class="band alt" id="quiz"><div class="wrap">
-  <h2>التقويم 7-2</h2>
-  <h3>الخلاصة</h3>
-  <ul class="sum">
-    <li>تختلف الديدان المفلطحة عن الأسطوانية في أن للأسطوانية تكيفًا خاصًّا لقناتها الهضمية.</li>
-    <li>تشبه الديدان الأسطوانية الديدان المفلطحة في أن لها عددًا محدودًا من الأعضاء.</li>
-    <li>تعيش الديدان الأسطوانية حرة أو متطفلة، وتسبب الكثير من الأمراض للإنسان والنبات.</li>
-    <li>للدوارات تجويف جسمي كاذب، لكنها تُصنّف تحت فرع مختلف عن الديدان الأسطوانية.</li>
-  </ul>
-  <p class="mut">أجيبي عن الأسئلة. تُحسب الدرجة من المحاولة الأولى في كل سؤال.</p>
-  <div id="quizBox"></div>
-  <div class="card" id="quizEnd" hidden style="text-align:center"><div class="score" id="quizScore"></div><p id="quizMsg" style="margin:0"></p></div>
-
-  <h3 style="margin-top:22px">أسئلة الكتاب: إجابات مقترحة</h3>
-  <div class="two">
-    <div class="card"><b>١. صفي</b> تكيف القناة الهضمية لدى الديدان الأسطوانية.
-      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">قناة هضمية أنبوبية لها فتحتان، تنشأ عن التجويف الجسمي الكاذب، فينتقل الطعام في اتجاه واحد من الفم إلى فتحة الشرج؛ فتتخصص أجزاء القناة، ويمكن للدودة أن تأكل بينما يُهضم الطعام السابق.</p></details></div>
-    <div class="card"><b>٢. قارني</b> بين الخصائص الرئيسة للديدان المفلطحة والأسطوانية.
-      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">كلتاهما ذات تناظر جانبي، وعدد محدود من الأعضاء، وتتنفس بالانتشار بلا جهاز دوران، ومنها الحر والمتطفل. المفلطحة: مسطحة، عديمة التجويف الجسمي، لها فتحة هضمية واحدة، وغالبًا خنثى. الأسطوانية: أسطوانية مدببة، كاذبة التجويف الجسمي، قناتها ذات فتحتين، وجنساها منفصلان.</p></details></div>
-    <div class="card"><b>٣. وضّحي</b> كيف تقوم الديدان الأسطوانية بحركتها المنجلية المميزة؟
-      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">تنقبض العضلات الطولية في جانب من الجسم وتنبسط في الجانب الآخر بالتناوب، فتضغط على السائل في التجويف الكاذب الذي يعمل هيكلًا دعاميًّا مائيًّا، فتتلوى الدودة كخيط يلتوي.</p></details></div>
-    <div class="card"><b>٤. قارني</b> بين طرائق إصابة الإنسان ببعض الأسطوانية المتطفلة.
-      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">عن طريق الفم: التريخينيا (لحم غير مطبوخ جيدًا)، والإسكارس (خضراوات غير مغسولة وأيدٍ ملوثة)، والدبوسية (أيدٍ وألعاب ملوثة بالبيوض). عن طريق الجلد: الخطافية (المشي حافيًا على تراب ملوث). عن طريق حشرة ناقلة: الفيلاريا (لدغة البعوض).</p></details></div>
-    <div class="card"><b>٥. كوّني فرضية:</b> وجدتِ في حديقة منزلك حيوانات خيطية تتحرك بصورة منجلية.
-      <details class="reveal"><summary>فرضية مقترحة</summary><p style="margin:0">إذا كانت الحيوانات خيطية مدببة الطرفين، غير مقسّمة، وتتحرك بصورة منجلية بالتلوي، فهي ديدان أسطوانية (نيماتود) حرة المعيشة في التربة؛ لأن الحركة المنجلية بالهيكل الدعامي المائي تميّزها، بخلاف دودة الأرض المقسّمة إلى حلقات.</p></details></div>
-    <div class="card"><b>٦. الرياضيات في علم الأحياء:</b> منحنى دائري للأنواع المعروفة مقارنة بالعدد التقديري.
-      <details class="reveal"><summary>مثال للحل</summary><p style="margin:0">يختلف تقدير العلماء للعدد الكلي كثيرًا. على فرض تقدير توضيحي بنحو مليون نوع، فإن المعروف (20,000) يمثل <b>2٪</b> فقط، وغير المعروف <b>98٪</b>.</p><div class="pie" role="img" aria-label="رسم دائري: 2٪ أنواع معروفة و98٪ غير معروفة على فرض مليون نوع"></div><div class="pk"><span><i style="background:#b8475d"></i>معروفة 2٪</span><span><i style="background:#2f6b3a"></i>غير معروفة 98٪ (تقدير توضيحي)</span></div></details></div>
-  </div>
-</div></section>
+<div id="lbEnd"><div class="in">
+  <button id="lbBtn" type="button" disabled>أنهيت الدرس</button>
+  <p id="lbLeft" aria-live="polite"></p>
+  <div id="lbMsg" role="status" hidden><b>أحسنتِ! أتممتِ حضور الدرس</b><span id="lbMsgT"></span></div>
+</div></div>
+<div id="lbProg" aria-hidden="true"><span id="lbProgT"></span><span class="bar"><i id="lbProgI"></i></span></div>
 
 <footer class="band" style="padding-top:0"><div class="wrap note">مصدر المحتوى: كتاب الأحياء، الدرس 7-2 «الديدان الأسطوانية والدوارات» (الصفحات 187–191)، دون مختبر تحليل البيانات 7-1. الرسوم تخطيطية وليست بمقياس حقيقي.</div></footer>
 
@@ -438,28 +423,29 @@ sorter('#parSort','#parScore',['الشعرية','الخطافية','الإسكا
 sorter('#cmpSort','#cmpScore',['الأسطوانية','الدوارات','كلتاهما'],[
  ['تجويف جسمي كاذب',2,''],['تناظر جانبي',2,''],['قناة هضمية لها فتحتان: الفم والشرج',2,''],['تتحرك بالأهداب في الماء',1,''],['تتحرك حركة منجلية بالهيكل الدعامي المائي',0,''],['يعيش نصف أنواعها متطفلًا مسببًا الأمراض',0,''],['طولها 0.1–0.5 mm وأغلبها في الماء العذب',1,''],['تتكاثر جنسيًّا',2,'']],'أصبتِ');
 
-/* quiz */
-{
- const Q=[
-  ['ما نوع التجويف الجسمي في الديدان الأسطوانية؟',['تجويف جسمي كاذب','عديمة التجويف الجسمي','تجويف جسمي حقيقي'],0,'وهو ما يميّزها عن الديدان المفلطحة.'],
-  ['كيف يتحرك الطعام في القناة الهضمية للدودة الأسطوانية؟',['في اتجاه واحد من الفم إلى فتحة الشرج','يدخل ويخرج من الفم','يُهضم داخل كل خلية'],0,'للقناة فتحتان.'],
-  ['كيف تنتقل الغازات والغذاء إلى خلايا الديدان الأسطوانية؟',['بالانتشار','بجهاز دوران','بالخياشيم'],0,'ليس لها جهاز دوران أو تنفس.'],
-  ['ما الذي يعمل هيكلًا دعاميًّا مائيًّا في الدودة الأسطوانية؟',['السائل في التجويف الجسمي الكاذب','الشويكات','الطبقة الخارجية الصلبة'],0,'يعطي صلابة وقوة للعضلات لتعمل في الاتجاه المعاكس.'],
-  ['كيف تتكاثر الديدان الأسطوانية؟',['جنسيًّا مع إخصاب داخلي','لاجنسيًّا بالتجديد فقط','بالتبرعم'],0,'تنتج الأنثى البويضات وينتج الذكر الحيوانات المنوية.'],
-  ['كيف يصاب الإنسان بالديدان الخطافية؟',['بالمشي حافيًا على التراب الملوث','بأكل لحم غير مطبوخ جيدًا','بلدغة البعوض'],0,'تخترق جلد القدم.'],
-  ['أين تعيش دودة الفيلاريا البالغة؟',['في الجهاز الليمفي','في العضلات','في الأمعاء'],0,'فتسبب مرض الفيل.'],
-  ['ما أكثر الديدان الأسطوانية إصابة للإنسان؟',['الإسكارس','الفيلاريا','التريخينيا'],0,'وتُتجنّب بغسل الخضراوات والأيدي.'],
-  ['ماذا تستعمل الدوارات في الحركة والإمساك بالغذاء؟',['حلقتين من الأهداب','العضلات الطولية والسائل','الممصات والخطاطيف'],0,'وهذا ما يميّزها عن الديدان الأسطوانية.']];
- const order=Q.map(q=>{const o=q[1].map((t,i)=>[t,i]);for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}return o});
- let first=0,done=0;
- $('#quizBox').innerHTML=Q.map((q,i)=>`<div class="card q" data-i="${i}"><p>${AR(i+1)}. ${q[0]}</p><div class="chips">${order[i].map(o=>`<button class="chip" data-j="${o[1]}">${o[0]}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
- $$('#quizBox .q').forEach(card=>{const q=Q[card.dataset.i];let tries=0,solved=false;
-  card.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(solved||b.classList.contains('wrong'))return;tries++;const ok=+b.dataset.j===q[2];const fb=card.querySelector('.fb');fb.hidden=false;
-   if(ok){solved=true;b.classList.add('right');card.classList.remove('bad');card.classList.add('ok');if(tries===1)first++;done++;fb.innerHTML=`<b>${tries===1?'أحسنتِ.':'صحيح الآن.'}</b> ${q[3]}`;
-    if(done===Q.length){const pct=Math.round(first/Q.length*100);$('#quizEnd').hidden=false;$('#quizScore').textContent=`${AR(first)} / ${AR(Q.length)}`;$('#quizMsg').textContent=`أصبتِ من المحاولة الأولى في ${AR(first)} أسئلة (${AR(pct)}٪). ${pct>=80?'عمل رائع!':'راجعي الأقسام التي أخطأتِ فيها.'}`;
-     if(!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:pct,tasks:Q.length},'*')}catch(e){}}}}
-   else{b.classList.add('wrong');card.classList.add('bad');fb.innerHTML='<b>حاولي مرة أخرى.</b>'}})});
 }
+</script>
+<script>
+{
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const el=i=>document.getElementById(i);
+const secs=[...document.querySelectorAll('section[id]')].filter(s=>!s.closest('#lbEnd'));
+const name=s=>((s.querySelector('h2')||{}).textContent||s.id).replace(/\s+/g,' ').trim();
+const seen=new Set();let sent=false;
+const upd=()=>{const n=seen.size,t=secs.length,all=n>=t;
+ el('lbProgT').textContent=all?'زرتِ أقسام الدرس كلها':`التقدّم: ${AR(n)} من ${AR(t)}`;el('lbProgI').style.width=(t?n/t*100:100)+'%';el('lbProg').classList.toggle('done',all);
+ if(!sent){el('lbBtn').disabled=!all;
+  const left=secs.filter(s=>!seen.has(s.id));
+  el('lbLeft').innerHTML=all?'زرتِ أقسام الدرس كلها. اضغطي «أنهيت الدرس».':'يُفتح الزر بعد زيارة الأقسام كلها. بقي: '+left.map(s=>`<a href="#${s.id}"></a>`).join('،');
+  if(!all)el('lbLeft').querySelectorAll('a').forEach((a,i)=>a.textContent=name(left[i]));}};
+const io=new IntersectionObserver(es=>{let ch=false;es.forEach(e=>{if(e.isIntersecting&&!seen.has(e.target.id)){seen.add(e.target.id);ch=true}});if(ch)upd()},{rootMargin:'-35% 0px -35% 0px'});
+secs.forEach(s=>io.observe(s));
+const atEnd=()=>{if(innerHeight+scrollY>=document.documentElement.scrollHeight-8){let ch=false;secs.forEach(s=>{if(!seen.has(s.id)&&s.getBoundingClientRect().top<innerHeight){seen.add(s.id);ch=true}});if(ch)upd()}};
+addEventListener('scroll',atEnd,{passive:true});
+el('lbBtn').onclick=()=>{if(el('lbBtn').disabled||sent)return;sent=true;el('lbBtn').disabled=true;el('lbBtn').textContent='سُجّل حضورك';el('lbLeft').textContent='';
+ el('lbMsg').hidden=false;el('lbMsgT').textContent='وصل تسجيل حضورك إلى المعلمة.';
+ try{parent.postMessage({type:'labeeba-lab-complete',score:100,tasks:1},'*')}catch(e){}};
+upd();
 }
 </script>
 </body>

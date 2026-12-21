@@ -51,7 +51,7 @@ nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;paddi
   </div>
 </header>
 <nav class="scroll" aria-label="أقسام الدرس">
-  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#sp">الإسفنجيات</a><a href="#feed">التغذي</a><a href="#sprep">تكاثر الإسفنج</a><a href="#spimp">أهمية الإسفنج</a><a href="#cn">اللاسعات</a><a href="#cnlife">الطوران</a><a href="#div">التنوع والمرجان</a><a href="#data">مختبر البيانات</a><a href="#cmp">المقارنة</a><a href="#quiz">التقويم</a>
+  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#sp">الإسفنجيات</a><a href="#feed">التغذي</a><a href="#sprep">تكاثر الإسفنج</a><a href="#spimp">أهمية الإسفنج</a><a href="#cn">اللاسعات</a><a href="#cnlife">الطوران</a><a href="#div">التنوع والمرجان</a><a href="#data">مختبر البيانات</a><a href="#cmp">المقارنة</a>
 </nav>
 
 <style>
@@ -408,45 +408,29 @@ nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;paddi
   <p class="status" id="cmpScore"></p>
 </div></section>
 
+<!-- إتمام حضور الدرس -->
 <style>
-.sum{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:0 0 18px;padding:0;list-style:none}
-.sum li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
-.q{margin-bottom:12px}.q p{margin:0 0 8px;font-weight:600}.q .fb{font-weight:400;font-size:15px;margin:8px 0 0}
-.q.ok{border-color:var(--ok)}.q.bad{border-color:var(--no)}
-.score{font:700 clamp(28px,5vw,40px) "Readex Pro";color:var(--g)}
-.pie{width:170px;aspect-ratio:1;border-radius:50%;margin:10px auto;background:conic-gradient(#11618f 0 27%,#c8631a 27% 29%,#6a4fb3 29% 91%,#8aa2b0 91% 100%)}
-.pk{display:grid;gap:4px;font-size:15px}.pk i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-inline-end:6px}
+#lbEnd{padding:32px max(5vw,16px) 48px;text-align:center}
+#lbEnd .in{max-width:720px;margin:auto;display:grid;gap:12px;justify-items:center}
+#lbBtn{font-family:inherit;font-size:18px;font-weight:700;min-height:52px;padding:10px 30px;border-radius:14px;border:0;background:#1f7a3a;color:#fff;cursor:pointer}
+#lbBtn:disabled{background:#9aa39c;cursor:not-allowed}
+#lbBtn:focus-visible{outline:3px solid #f0a020;outline-offset:3px}
+#lbLeft{font-size:15px;opacity:.85;margin:0}#lbLeft a{color:inherit;text-decoration:underline;margin-inline:4px}
+#lbMsg{width:100%;padding:16px 18px;border-radius:16px;border:2px solid #1f7a3a;background:#e8f6ec;color:#14301d}
+#lbMsg b{display:block;font-size:clamp(20px,3.5vw,26px)}
+#lbProg{position:fixed;inset-block-end:12px;inset-inline-start:12px;z-index:50;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.94);color:#1c2620;border:1px solid rgba(0,0,0,.15);box-shadow:0 2px 10px rgba(0,0,0,.12);font:600 13px system-ui,sans-serif;font-family:inherit}
+#lbProg .bar{width:70px;height:7px;border-radius:9px;background:#dfe5e1;overflow:hidden}#lbProg .bar i{display:block;height:100%;width:0;background:#1f7a3a;transition:width .3s}
+#lbProg.done{background:#1f7a3a;color:#fff}#lbProg.done .bar{background:rgba(255,255,255,.35)}#lbProg.done .bar i{background:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #lbMsg{background:#14301d;color:#e8f6ec}:root:not([data-theme=light]) #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}}
+:root[data-theme=dark] #lbMsg{background:#14301d;color:#e8f6ec}:root[data-theme=dark] #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}
+@media (prefers-reduced-motion:reduce){#lbProg .bar i{transition:none}}
 </style>
-<section class="band" id="quiz"><div class="wrap">
-  <h2>التقويم 6-3</h2>
-  <h3>الخلاصة</h3>
-  <ul class="sum">
-    <li>يمكن وصف الإسفنجيات بناءً على الصفات الحيوانية التي لديها.</li>
-    <li>لا توجد أنسجة في الإسفنجيات، وهي قادرة على القيام بوظائف الحياة كسائر الحيوانات.</li>
-    <li>للاسعات صفات مميزة ليست لدى حيوانات أخرى.</li>
-    <li>للاسعات تراكيب جسمية متقدمة أكثر تعقيدًا من الإسفنج.</li>
-    <li>الإسفنجيات واللاسعات مهمة للبيئة وللإنسان.</li>
-  </ul>
-  <p class="mut">أجيبي عن الأسئلة. تُحسب الدرجة من المحاولة الأولى في كل سؤال.</p>
-  <div id="quizBox"></div>
-  <div class="card" id="quizEnd" hidden style="text-align:center"><div class="score" id="quizScore"></div><p id="quizMsg" style="margin:0"></p></div>
-
-  <h3 style="margin-top:22px">أسئلة الكتاب: إجابات مقترحة</h3>
-  <div class="two">
-    <div class="card"><b>١. وضّحي</b> لماذا يُعدّ الإسفنج واللاسعات أول الحيوانات في سلم التصنيف؟
-      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">لأن مستوى بناء جسميهما أبسط مستويات البناء: الإسفنج بلا أنسجة حقيقية، فيتفرّع أولًا في مخطط العلاقات، واللاسعات لها أنسجة لكن بطبقتين فقط وتناظر شعاعي وفتحة واحدة، فتتفرّع قبل الحيوانات الجانبية التناظر.</p></details></div>
-    <div class="card"><b>٢. صفي</b> الفروق في مستويات بناء أجسام كل من الإسفنجيات واللاسعات.
-      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">الإسفنجيات: بلا أنسجة، ومعظمها عديم التناظر، وطبقتان من الخلايا المستقلة بينهما طبقة هلامية، وهضم داخل الخلايا. اللاسعات: طبقتان منتظمتان في أنسجة، وتناظر شعاعي، وتجويف معوي وعائي يتم فيه الهضم، وشبكة عصبية.</p></details></div>
-    <div class="card"><b>٣. اعملي قائمة</b> بصفتين مميزتين لكل من الإسفنجيات واللاسعات.
-      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">الإسفنجيات: التغذّي الترشيحي بالخلايا المطوقة، والشويكات دعامةً للجسم (أو القدرة على إعادة التجمع من خلايا منفصلة). اللاسعات: الخلايا اللاسعة بأكياسها الخيطية، والطوران البوليبي والميدوزي (أو التجويف المعوي الوعائي).</p></details></div>
-    <div class="card"><b>٤. اعرضي:</b> صفي كيف أثرت اللاسعات في بعض المخلوقات البحرية.
-      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">تكوّن الشعاب المرجانية بيئات تعيش فيها كائنات كثيرة، وتعيش معها الزوكزانثللي معيشة تكافلية، وتحتمي بها سمكة المهرج وسرطان الناسك في علاقات تقايض، بينما تفترس بلوامسها اللاسعة أسماكًا وقشريات.</p></details></div>
-    <div class="card"><b>٥. كوّني فرضية</b> تبيّن أهمية الخلية اللاسعة بوصفها تكيّفًا مفيدًا للاسعات.
-      <details class="reveal"><summary>فرضية مقترحة</summary><p style="margin:0">إذا كانت اللاسعات جالسة أو بطيئة الحركة، فإن الخلية اللاسعة تمكّنها من شلّ الفريسة المتحركة فورًا (خلال 3/1000 ثانية) واختراق أغطيتها الصلبة، فتحصل على غذائها دون مطاردة، وتحمي نفسها من المفترسات.</p></details></div>
-    <div class="card"><b>٦. الرياضيات في علم الأحياء:</b> الهيدرات 2700 نوع، وقناديل البحر 200، وشقائق النعمان والمرجان 6200، و900 نوع آخر. ما النسبة المتوقعة لكل نوع؟
-      <details class="reveal"><summary>الحل والرسم الدائري</summary><p style="margin:0">المجموع = 2700 + 200 + 6200 + 900 = <b>10,000</b> نوع. الهيدرات 27٪، وقناديل البحر 2٪، وشقائق النعمان والمرجان 62٪، والأنواع الأخرى 9٪.</p><div class="pie" role="img" aria-label="رسم دائري: 62٪ شقائق النعمان والمرجان، 27٪ الهيدرات، 9٪ أنواع أخرى، 2٪ قناديل البحر"></div><div class="pk"><span><i style="background:#6a4fb3"></i>شقائق النعمان والمرجان 62٪</span><span><i style="background:#11618f"></i>الهيدرات 27٪</span><span><i style="background:#8aa2b0"></i>أنواع أخرى 9٪</span><span><i style="background:#c8631a"></i>قناديل البحر 2٪</span></div></details></div>
-  </div>
-</div></section>
+<div id="lbEnd"><div class="in">
+  <button id="lbBtn" type="button" disabled>أنهيت الدرس</button>
+  <p id="lbLeft" aria-live="polite"></p>
+  <div id="lbMsg" role="status" hidden><b>أحسنتِ! أتممتِ حضور الدرس</b><span id="lbMsgT"></span></div>
+</div></div>
+<div id="lbProg" aria-hidden="true"><span id="lbProgT"></span><span class="bar"><i id="lbProgI"></i></span></div>
 
 <footer class="band" style="padding-top:0"><div class="wrap note">مصدر المحتوى: كتاب الأحياء، الدرس 6-3 «الإسفنجيات واللاسعات» (الصفحات 162–171). الرسوم تخطيطية وليست بمقياس حقيقي.</div></footer>
 
@@ -737,28 +721,29 @@ sorter('#clsSort','#clsScore',['الهيدرات','قناديل البحر','ا�
 sorter('#cmpSort','#cmpScore',['الإسفنجيات','اللاسعات','كلتاهما'],[
  ['معظمها عديم التناظر',0,''],['تناظر شعاعي',1,''],['ترشيحية التغذّي، والهضم داخل الخلايا',0,''],['يتم الهضم في التجويف المعوي الوعائي',1,''],['جالسة',0,'أما اللاسعات فطافية على الماء أو جالسة.'],['لا يوجد جهاز عصبي، والخلايا تستجيب للمثير',0,''],['جهاز عصبي بسيط من شبكة عصبية',1,''],['تتكاثر جنسيًّا ولاجنسيًّا (بالتبرعم مثلًا)',2,''],['لها فتحة واحدة للجسم وطبقتان من الخلايا (في أغلبها)',2,''],['أغلبها خنثى، ومن تكاثرها اللاجنسي البريعمات',0,''],['الجنس فيها منفصل، والطور البوليبي يتكاثر لاجنسيًّا',1,'']],'صنّفتِ صحيحًا');
 
-/* ---------- quiz ---------- */
-{
- const Q=[
-  ['ما الذي يميّز الإسفنج عن غيره من الحيوانات؟',['ليس له أنسجة أو أعضاء','له تناظر شعاعي','له شبكة عصبية','له تجويف معوي وعائي'],0,'ومع ذلك يقوم بجميع وظائف الحياة.'],
-  ['ما وظيفة الخلايا المطوقة في الإسفنج؟',['تحريك أسواطها لسحب الماء والتقاط الغذاء','حماية الإسفنج من الخارج','إنتاج الشويكات','إطلاق الأكياس اللاسعة'],0,'تبطّن الإسفنج من الداخل.'],
-  ['أين يتم الهضم في الإسفنج؟',['داخل كل خلية','في التجويف المعوي الوعائي','في الطبقة الهلامية فقط'],0,'تهضم كل خلية الغذاء الملتصق بها.'],
-  ['متى تكوّن بعض إسفنجيات المياه العذبة البريعمات؟',['في الظروف غير المناسبة كالجفاف أو تجمّد المياه','عند مرور عاصفة','عند وفرة الغذاء'],0,'وتعيش البريعمات وتنمو عندما تصبح الظروف ملائمة.'],
-  ['كيف يستجيب الإسفنج للمس أو لمنبه كيميائي؟',['يغلق ثقوبه فيتوقف تيار الماء','يحرك لوامسه','يسبح بعيدًا'],0,'تحس الخلايا شبه الطلائية بالمؤثر، وليس للإسفنج جهاز عصبي.'],
-  ['ما الذي يجعل الكيس الخيطي اللاسع ينطلق؟',['زيادة نفاذية غشائه للماء عند اللمس أو المنبه الكيميائي','إشارة من الدماغ','انقباض العضلات حول الفم'],0,'فيرتفع الضغط الأسموزي داخله إلى نحو 150 ضغطًا جويًّا.'],
-  ['من أين تخرج المواد غير المهضومة في اللاسعات؟',['من الفم','من الشرج','من الثقوب'],0,'للتجويف المعوي الوعائي فتحة واحدة.'],
-  ['ما الطور السائد في قناديل البحر (الفنجانيات)؟',['الميدوزي','البوليبي','لا يوجد طور سائد'],0,'أما الزهريات (الشقائق والمرجان) فيسود فيها البوليبي.'],
-  ['ماذا تقدّم الزوكزانثللي للمرجان؟',['الأكسجين والغذاء','ثاني أكسيد الكربون والفضلات','كربونات الكالسيوم'],0,'وتستخدم في المقابل ثاني أكسيد الكربون والفضلات التي ينتجها المرجان.']];
- const order=Q.map(q=>{const o=q[1].map((t,i)=>[t,i]);for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}return o});
- let first=0,done=0;
- $('#quizBox').innerHTML=Q.map((q,i)=>`<div class="card q" data-i="${i}"><p>${AR(i+1)}. ${q[0]}</p><div class="chips">${order[i].map(o=>`<button class="chip" data-j="${o[1]}">${o[0]}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
- $$('#quizBox .q').forEach(card=>{const q=Q[card.dataset.i];let tries=0,solved=false;
-  card.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(solved||b.classList.contains('wrong'))return;tries++;const ok=+b.dataset.j===q[2];const fb=card.querySelector('.fb');fb.hidden=false;
-   if(ok){solved=true;b.classList.add('right');card.classList.remove('bad');card.classList.add('ok');if(tries===1)first++;done++;fb.innerHTML=`<b>${tries===1?'أحسنتِ.':'صحيح الآن.'}</b> ${q[3]}`;
-    if(done===Q.length){const pct=Math.round(first/Q.length*100);$('#quizEnd').hidden=false;$('#quizScore').textContent=`${AR(first)} / ${AR(Q.length)}`;$('#quizMsg').textContent=`أصبتِ من المحاولة الأولى في ${AR(first)} أسئلة (${AR(pct)}٪). ${pct>=80?'عمل رائع!':'راجعي الأقسام التي أخطأتِ فيها.'}`;
-     if(!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:pct,tasks:Q.length},'*')}catch(e){}}}}
-   else{b.classList.add('wrong');card.classList.add('bad');fb.innerHTML='<b>حاولي مرة أخرى.</b>'}})});
 }
+</script>
+<script>
+{
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const el=i=>document.getElementById(i);
+const secs=[...document.querySelectorAll('section[id]')].filter(s=>!s.closest('#lbEnd'));
+const name=s=>((s.querySelector('h2')||{}).textContent||s.id).replace(/\s+/g,' ').trim();
+const seen=new Set();let sent=false;
+const upd=()=>{const n=seen.size,t=secs.length,all=n>=t;
+ el('lbProgT').textContent=all?'زرتِ أقسام الدرس كلها':`التقدّم: ${AR(n)} من ${AR(t)}`;el('lbProgI').style.width=(t?n/t*100:100)+'%';el('lbProg').classList.toggle('done',all);
+ if(!sent){el('lbBtn').disabled=!all;
+  const left=secs.filter(s=>!seen.has(s.id));
+  el('lbLeft').innerHTML=all?'زرتِ أقسام الدرس كلها. اضغطي «أنهيت الدرس».':'يُفتح الزر بعد زيارة الأقسام كلها. بقي: '+left.map(s=>`<a href="#${s.id}"></a>`).join('،');
+  if(!all)el('lbLeft').querySelectorAll('a').forEach((a,i)=>a.textContent=name(left[i]));}};
+const io=new IntersectionObserver(es=>{let ch=false;es.forEach(e=>{if(e.isIntersecting&&!seen.has(e.target.id)){seen.add(e.target.id);ch=true}});if(ch)upd()},{rootMargin:'-35% 0px -35% 0px'});
+secs.forEach(s=>io.observe(s));
+const atEnd=()=>{if(innerHeight+scrollY>=document.documentElement.scrollHeight-8){let ch=false;secs.forEach(s=>{if(!seen.has(s.id)&&s.getBoundingClientRect().top<innerHeight){seen.add(s.id);ch=true}});if(ch)upd()}};
+addEventListener('scroll',atEnd,{passive:true});
+el('lbBtn').onclick=()=>{if(el('lbBtn').disabled||sent)return;sent=true;el('lbBtn').disabled=true;el('lbBtn').textContent='سُجّل حضورك';el('lbLeft').textContent='';
+ el('lbMsg').hidden=false;el('lbMsgT').textContent='وصل تسجيل حضورك إلى المعلمة.';
+ try{parent.postMessage({type:'labeeba-lab-complete',score:100,tasks:1},'*')}catch(e){}};
+upd();
 }
 </script>
 </body>

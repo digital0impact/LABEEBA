@@ -57,7 +57,7 @@ nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;paddi
   </div>
 </header>
 <nav class="scroll" aria-label="أقسام الدرس">
-  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#process">العملية</a><a href="#chloro">البلاستيدة</a><a href="#pig">الأصباغ</a><a href="#etc">نقل الإلكترون</a><a href="#calvin">حلقة كالفن</a><a href="#alt">مسارات بديلة</a><a href="#lab">تجربة <bdi class="l">5-2</bdi></a><a href="#quiz">التقويم</a>
+  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#process">العملية</a><a href="#chloro">البلاستيدة</a><a href="#pig">الأصباغ</a><a href="#etc">نقل الإلكترون</a><a href="#calvin">حلقة كالفن</a><a href="#alt">مسارات بديلة</a>
 </nav>
 
 <style>
@@ -240,47 +240,29 @@ input[type=range]{width:100%;accent-color:var(--g);min-height:44px;direction:ltr
   </div>
 </div></section>
 
-<section class="band" id="lab"><div class="wrap">
-  <h2>تجربة <bdi class="l">5-2</bdi>: ملاحظة البلاستيدات الخضراء</h2>
-  <div class="two">
-    <div class="card">
-      <p style="margin-top:0"><b>كيف تبدو البلاستيدات الخضراء؟</b> تعتمد معظم الأنظمة البيئية والمخلوقات الحية على هذه العُضيات الصغيرة جدًّا.</p>
-      <ol style="margin:0;padding-inline-start:22px">
-        <li>املئي بطاقة السلامة في دليل التجارب العملية.</li>
-        <li>لاحظي شرائح خلايا نباتية وأخرى للطحالب الخضراء بالمجهر المركب.</li>
-        <li>حدّدي البلاستيدات الخضراء في الخلايا التي تلاحظينها.</li>
-        <li>اعملي جدول بيانات لملاحظاتك، وارسمي البلاستيدات داخل الخلايا.</li>
-      </ol>
-    </div>
-    <details class="card reveal" style="margin:0"><summary>التحليل: إجابات مقترحة</summary>
-      <p><b>١. قارني بين خصائص البلاستيدات الخضراء في الخلايا المختلفة.</b> في خلايا ورقة النبات تظهر بلاستيدات كثيرة صغيرة قرصية أو بيضية، موزّعة قرب جدار الخلية. وقد يختلف شكلها وعددها في الطحالب الخضراء؛ ففي بعضها بلاستيدة كبيرة على شكل شريط حلزوني أو كأس. تختلف الإجابة حسب الشرائح المستخدمة.</p>
-      <p style="margin:0"><b>٢. كوّني فرضية: لماذا تختلف أوراق النبات الخضراء في لونها؟</b> لاختلاف كمية الكلوروفيل وأنواع الأصباغ الإضافية (مثل الكاروتينات) وكميتها في الأوراق، وقد يختلف عدد البلاستيدات الخضراء في خلاياها.</p>
-    </details>
-  </div>
-</div></section>
-
+<!-- إتمام حضور الدرس -->
 <style>
-.sum{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:0 0 18px;padding:0;list-style:none}
-.sum li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
-.q{margin-bottom:12px}.q p{margin:0 0 8px;font-weight:600}.q .fb{font-weight:400;font-size:15px;margin:8px 0 0}
-.q.ok{border-color:var(--ok)}.q.bad{border-color:var(--no)}
-.score{font:700 clamp(28px,5vw,40px) "Readex Pro";color:var(--g)}
+#lbEnd{padding:32px max(5vw,16px) 48px;text-align:center}
+#lbEnd .in{max-width:720px;margin:auto;display:grid;gap:12px;justify-items:center}
+#lbBtn{font-family:inherit;font-size:18px;font-weight:700;min-height:52px;padding:10px 30px;border-radius:14px;border:0;background:#1f7a3a;color:#fff;cursor:pointer}
+#lbBtn:disabled{background:#9aa39c;cursor:not-allowed}
+#lbBtn:focus-visible{outline:3px solid #f0a020;outline-offset:3px}
+#lbLeft{font-size:15px;opacity:.85;margin:0}#lbLeft a{color:inherit;text-decoration:underline;margin-inline:4px}
+#lbMsg{width:100%;padding:16px 18px;border-radius:16px;border:2px solid #1f7a3a;background:#e8f6ec;color:#14301d}
+#lbMsg b{display:block;font-size:clamp(20px,3.5vw,26px)}
+#lbProg{position:fixed;inset-block-end:12px;inset-inline-start:12px;z-index:50;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.94);color:#1c2620;border:1px solid rgba(0,0,0,.15);box-shadow:0 2px 10px rgba(0,0,0,.12);font:600 13px system-ui,sans-serif;font-family:inherit}
+#lbProg .bar{width:70px;height:7px;border-radius:9px;background:#dfe5e1;overflow:hidden}#lbProg .bar i{display:block;height:100%;width:0;background:#1f7a3a;transition:width .3s}
+#lbProg.done{background:#1f7a3a;color:#fff}#lbProg.done .bar{background:rgba(255,255,255,.35)}#lbProg.done .bar i{background:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #lbMsg{background:#14301d;color:#e8f6ec}:root:not([data-theme=light]) #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}}
+:root[data-theme=dark] #lbMsg{background:#14301d;color:#e8f6ec}:root[data-theme=dark] #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}
+@media (prefers-reduced-motion:reduce){#lbProg .bar i{transition:none}}
 </style>
-<section class="band alt" id="quiz"><div class="wrap">
-  <h2>التقويم <bdi class="l">5-2</bdi></h2>
-  <h3>الخلاصة</h3>
-  <ul class="sum">
-    <li>تحتوي النباتات على بلاستيدات خضراء وأصباغ تمتص الضوء، وتحوّل الطاقة الضوئية إلى طاقة كيميائية.</li>
-    <li>تمر عملية البناء الضوئي بمرحلتين تضمّان تفاعلات ضوئية وحلقة كالفن.</li>
-    <li>في التفاعلات الضوئية تمتص المخلوقات ذاتية التغذي الطاقة الضوئية وتحوّلها إلى طاقة كيميائية في صورة ATP و NADPH.</li>
-    <li>في حلقة كالفن تُستخدم الطاقة المخزنة في ATP و NADPH لإنتاج الكربوهيدرات ومنها الجلوكوز.</li>
-  </ul>
-  <p class="mut">أجيبي عن الأسئلة. تُحسب الدرجة من المحاولة الأولى في كل سؤال.</p>
-  <div id="quizBox"></div>
-  <div class="card" id="quizEnd" hidden style="text-align:center"><div class="score" id="quizScore"></div><p id="quizMsg" style="margin:0"></p></div>
-  <h3 style="margin-top:22px">أسئلة الكتاب: إجابات مقترحة</h3>
-  <div class="two" id="bookQ"></div>
-</div></section>
+<div id="lbEnd"><div class="in">
+  <button id="lbBtn" type="button" disabled>أنهيت الدرس</button>
+  <p id="lbLeft" aria-live="polite"></p>
+  <div id="lbMsg" role="status" hidden><b>أحسنتِ! أتممتِ حضور الدرس</b><span id="lbMsgT"></span></div>
+</div></div>
+<div id="lbProg" aria-hidden="true"><span id="lbProgT"></span><span class="bar"><i id="lbProgI"></i></span></div>
 
 <footer class="band" style="padding-top:0"><div class="wrap note">مصدر المحتوى: كتاب الأحياء، الدرس <bdi class="l">5-2</bdi> «البناء الضوئي» (الصفحات 127–134). الرسوم تخطيطية وليست بمقياس حقيقي.</div></footer>
 
@@ -530,40 +512,29 @@ $$('.flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('a
  $$('#altPlant .chip').forEach(c=>c.onclick=()=>{p=c.dataset.k;draw()});$$('#altTime .chip').forEach(c=>c.onclick=()=>{t=c.dataset.k;draw()});draw();
 }
 
-/* quiz */
-{
- const Q=[
-  ['ما مكان حدوث التفاعلات الضوئية؟',['أغشية الثايلاكويد','الحشوة','الغشاء الخارجي للبلاستيدة'],0,'فيها الأصباغ والنظامان الضوئيان.'],
-  ['ما الجزيئان اللذان تنتجهما التفاعلات الضوئية لتستخدمهما حلقة كالفن؟',['ATP و NADPH','الجلوكوز والأكسجين','CO₂ والماء'],0,'تخزّن فيهما الطاقة مؤقتًا.'],
-  ['من أين يأتي الأكسجين الناتج في البناء الضوئي؟',['من تحلّل جزيء الماء','من ثاني أكسيد الكربون','من الجلوكوز'],0,'يحدث ذلك عند النظام الضوئي II.'],
-  ['لماذا نرى الأوراق خضراء؟',['لأن الكلوروفيل يعكس الضوء الأخضر','لأن الكلوروفيل يمتص الضوء الأخضر بقوة','لأن الكاروتينات خضراء'],0,'ويمتص الكلوروفيل الأزرق والبنفسجي والأحمر أكثر.'],
-  ['لماذا تظهر الألوان الصفراء والبرتقالية في أوراق الخريف؟',['لتحلّل جزيئات الكلوروفيل فتظهر الأصباغ الأخرى','لتكوّن كاروتينات جديدة فجأة','لتوقف الماء عن الوصول إلى الورقة فقط'],0,'الكاروتينات موجودة أصلًا لكن الكلوروفيل يطغى عليها.'],
-  ['ماذا يحدث عندما تتدفق أيونات H⁺ عبر إنزيم بناء ATP؟',['يتكوّن ATP في الحشوة','يتحلّل الماء','يتكوّن NADPH'],0,'هذه هي الأسموزية الكيميائية.'],
-  ['ما المستقبل النهائي للإلكترونات في سلسلة نقل الإلكترون؟',['NADP⁺','الأكسجين','ATP'],0,'ينقلها إليه الفيرودوكسين فيتكوّن NADPH.'],
-  ['ما أهمية إنزيم روبيسكو؟',['يحوّل CO₂ غير العضوي إلى جزيئات عضوية','يبني ATP من ADP','يحلّل جزيء الماء'],0,'لذا يُعدّ من أهم الإنزيمات الحيوية.'],
-  ['كيف تقلّل نباتات CAM فقدان الماء؟',['تفتح ثغورها ليلًا فقط وتثبّت CO₂ في مركبات عضوية','تفتح ثغورها نهارًا فقط','لا تقوم بحلقة كالفن أبدًا'],0,'ومنها الصبار والأناناس.']];
- const order=Q.map(q=>{const o=q[1].map((t,i)=>[t,i]);for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}return o});
- let first=0,done=0;
- $('#quizBox').innerHTML=Q.map((q,i)=>`<div class="card q" data-i="${i}"><p>${AR(i+1)}. ${q[0]}</p><div class="chips">${order[i].map(o=>`<button class="chip" data-j="${o[1]}">${o[0]}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
- $$('#quizBox .q').forEach(card=>{const q=Q[card.dataset.i];let tries=0,solved=false;
-  card.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(solved||b.classList.contains('wrong'))return;tries++;const ok=+b.dataset.j===q[2];const fb=card.querySelector('.fb');fb.hidden=false;
-   if(ok){solved=true;b.classList.add('right');card.classList.remove('bad');card.classList.add('ok');if(tries===1)first++;done++;fb.innerHTML=`<b>${tries===1?'أحسنتِ.':'صحيح الآن.'}</b> ${q[3]}`;
-    if(done===Q.length){const pct=Math.round(first/Q.length*100);$('#quizEnd').hidden=false;$('#quizScore').textContent=`${AR(first)} / ${AR(Q.length)}`;$('#quizMsg').textContent=`أصبتِ من المحاولة الأولى في ${AR(first)} أسئلة (${AR(pct)}٪). ${pct>=80?'عمل رائع!':'راجعي الأقسام التي أخطأتِ فيها.'}`;
-     if(!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:pct,tasks:Q.length},'*')}catch(e){}}}}
-   else{b.classList.add('wrong');card.classList.add('bad');fb.innerHTML='<b>حاولي مرة أخرى.</b>'}})});
 }
-
-/* book questions */
+</script>
+<script>
 {
- const B=[['١. لخّصي كيف تتكوّن الطاقة الكيميائية من الطاقة الضوئية في أثناء البناء الضوئي.','تمتص الأصباغ في أغشية الثايلاكويد الطاقة الضوئية فتحفّز الإلكترونات، فتنتقل عبر سلسلة نقل الإلكترون فيتكوّن NADPH، ويُضخ H⁺ إلى داخل الثايلاكويد فيتكوّن ATP بالأسموزية الكيميائية. ثم تُستخدم الطاقة في ATP و NADPH في حلقة كالفن لتخزينها في جزيئات عضوية كالجلوكوز.'],
-  ['٢. اربطي تركيب البلاستيدة الخضراء مع مراحل البناء الضوئي.','أغشية الثايلاكويد (المرتبة في غرانا) تحوي الأصباغ والنظامين الضوئيين ونواقل الإلكترون، وفيها تحدث التفاعلات الضوئية، ومساحة سطحها الكبيرة تتسع لنواقل كثيرة. والحشوة المحيطة بالغرانا تحوي إنزيمات حلقة كالفن، وفيها تحدث المرحلة الثانية.'],
-  ['٣. فسّري أهمية الماء في التفاعلات الضوئية.','يتحلّل الماء فيعوّض الإلكترونات التي فقدها النظام الضوئي II لتستمر سلسلة النقل، ويوفّر البروتونات H⁺ اللازمة لتكوين ATP بالأسموزية الكيميائية، ويخرج منه الأكسجين.'],
-  ['٤. لخّصي الخطوات في حلقة كالفن.','(1) تثبيت 6 CO₂ مع 6 RuBP لإنتاج 12 جزيئًا ثلاثي الكربون (3-PGA). (2) تحويلها إلى 12 G3P باستخدام 12 ATP و12 NADPH. (3) خروج جزيئي G3P لإنتاج الجلوكوز ومركبات أخرى. (4) تحويل 10 G3P إلى 6 RuBP باستخدام 6 ATP لإعادة الحلقة.'],
-  ['٥. ارسمي آلية نقل الإلكترون وفسّريها.','يُرسم غشاء الثايلاكويد وعليه بالترتيب: النظام الضوئي II ← نواقل الإلكترون ← النظام الضوئي I ← الفيرودوكسين ← NADP⁺، ثم إنزيم بناء ATP. التفسير: الضوء يحفّز الإلكترونات في النظام II ويتحلل الماء، تنتقل الإلكترونات عبر النواقل ويُضخ H⁺ إلى الداخل، يعيد النظام I تحفيزها فتصل إلى NADP⁺ فيتكوّن NADPH، ثم يعود H⁺ عبر إنزيم بناء ATP فيتكوّن ATP. (استعيني بالرسم التفاعلي أعلاه.)'],
-  ['٦. توقّعي كيف تؤثر العوامل البيئية مثل كثافة الأشعة الضوئية ومستويات CO₂ في معدلات البناء الضوئي.','زيادة كثافة الضوء تزيد غالبًا معدل التفاعلات الضوئية فيزيد إنتاج ATP و NADPH، حتى حد معيّن يثبت بعده المعدل. وزيادة CO₂ تزيد تثبيت الكربون في حلقة كالفن حتى حد معيّن. ونقص أي منهما يقلّل المعدل؛ فالعامل الأقل توافرًا يحدّ من العملية.'],
-  ['٧. الكتابة في علم الأحياء: ابحثي في آثار الاحتباس الحراري في عملية البناء الضوئي، واكتبي مقالة.','عناصر مقترحة للمقالة: ارتفاع CO₂ قد يزيد البناء الضوئي في بعض النباتات؛ وارتفاع الحرارة والجفاف يدفع النباتات إلى إغلاق ثغورها فيقل CO₂ الداخل ويقل البناء الضوئي؛ ومقارنة استجابة نباتات C₄ و CAM المتكيّفة مع الحر والجفاف؛ وخاتمة عن أثر ذلك في المحاصيل والسلاسل الغذائية. تُدعَّم المقالة بمصادر موثوقة.']];
- $('#bookQ').innerHTML=B.map(b=>`<div class="card"><b>${b[0]}</b><details class="reveal"><summary>الإجابة</summary><p style="margin:0">${b[1]}</p></details></div>`).join('');
-}
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const el=i=>document.getElementById(i);
+const secs=[...document.querySelectorAll('section[id]')].filter(s=>!s.closest('#lbEnd'));
+const name=s=>((s.querySelector('h2')||{}).textContent||s.id).replace(/\s+/g,' ').trim();
+const seen=new Set();let sent=false;
+const upd=()=>{const n=seen.size,t=secs.length,all=n>=t;
+ el('lbProgT').textContent=all?'زرتِ أقسام الدرس كلها':`التقدّم: ${AR(n)} من ${AR(t)}`;el('lbProgI').style.width=(t?n/t*100:100)+'%';el('lbProg').classList.toggle('done',all);
+ if(!sent){el('lbBtn').disabled=!all;
+  const left=secs.filter(s=>!seen.has(s.id));
+  el('lbLeft').innerHTML=all?'زرتِ أقسام الدرس كلها. اضغطي «أنهيت الدرس».':'يُفتح الزر بعد زيارة الأقسام كلها. بقي: '+left.map(s=>`<a href="#${s.id}"></a>`).join('،');
+  if(!all)el('lbLeft').querySelectorAll('a').forEach((a,i)=>a.textContent=name(left[i]));}};
+const io=new IntersectionObserver(es=>{let ch=false;es.forEach(e=>{if(e.isIntersecting&&!seen.has(e.target.id)){seen.add(e.target.id);ch=true}});if(ch)upd()},{rootMargin:'-35% 0px -35% 0px'});
+secs.forEach(s=>io.observe(s));
+const atEnd=()=>{if(innerHeight+scrollY>=document.documentElement.scrollHeight-8){let ch=false;secs.forEach(s=>{if(!seen.has(s.id)&&s.getBoundingClientRect().top<innerHeight){seen.add(s.id);ch=true}});if(ch)upd()}};
+addEventListener('scroll',atEnd,{passive:true});
+el('lbBtn').onclick=()=>{if(el('lbBtn').disabled||sent)return;sent=true;el('lbBtn').disabled=true;el('lbBtn').textContent='سُجّل حضورك';el('lbLeft').textContent='';
+ el('lbMsg').hidden=false;el('lbMsgT').textContent='وصل تسجيل حضورك إلى المعلمة.';
+ try{parent.postMessage({type:'labeeba-lab-complete',score:100,tasks:1},'*')}catch(e){}};
+upd();
 }
 </script>
 </body>

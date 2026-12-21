@@ -244,8 +244,7 @@ html{scroll-behavior:smooth}
     <li><a href="#s-drift">خريطة الانجراف</a></li>
     <li><a href="#s-evidence">أدلة فاجنر</a></li>
     <li><a href="#s-fail">قصور الفرضية</a></li>
-    <li><a href="#s-quiz">التقويم</a></li>
-  </ul>
+    </ul>
 </header>
 
 <main>
@@ -361,16 +360,31 @@ html{scroll-behavior:smooth}
   <div class="vocab" id="vocab"></div>
 </section>
 
-<section id="s-quiz" aria-labelledby="h-quiz">
-  <div class="sec-head"><h2 id="h-quiz">التقويم</h2><span class="en">Assessment</span></div>
-  <p class="lead">تسعة أسئلة قصيرة تراجعين بها الدرس. بعد كل إجابة تظهر تغذية راجعة قصيرة، وعند إنهاء الأسئلة تصل نتيجتك إلى المعلمة تلقائيًا. تُحسب الدرجة من المحاولة الأولى.</p>
-  <p class="caption" id="prev" hidden></p>
-  <div class="quiz" id="quiz"></div>
-</section>
-
-
-
 </main>
+
+<!-- إتمام حضور الدرس -->
+<style>
+#lbEnd{padding:32px max(5vw,16px) 48px;text-align:center}
+#lbEnd .in{max-width:720px;margin:auto;display:grid;gap:12px;justify-items:center}
+#lbBtn{font-family:inherit;font-size:18px;font-weight:700;min-height:52px;padding:10px 30px;border-radius:14px;border:0;background:#1f7a3a;color:#fff;cursor:pointer}
+#lbBtn:disabled{background:#9aa39c;cursor:not-allowed}
+#lbBtn:focus-visible{outline:3px solid #f0a020;outline-offset:3px}
+#lbLeft{font-size:15px;opacity:.85;margin:0}#lbLeft a{color:inherit;text-decoration:underline;margin-inline:4px}
+#lbMsg{width:100%;padding:16px 18px;border-radius:16px;border:2px solid #1f7a3a;background:#e8f6ec;color:#14301d}
+#lbMsg b{display:block;font-size:clamp(20px,3.5vw,26px)}
+#lbProg{position:fixed;inset-block-end:12px;inset-inline-start:12px;z-index:50;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.94);color:#1c2620;border:1px solid rgba(0,0,0,.15);box-shadow:0 2px 10px rgba(0,0,0,.12);font:600 13px system-ui,sans-serif;font-family:inherit}
+#lbProg .bar{width:70px;height:7px;border-radius:9px;background:#dfe5e1;overflow:hidden}#lbProg .bar i{display:block;height:100%;width:0;background:#1f7a3a;transition:width .3s}
+#lbProg.done{background:#1f7a3a;color:#fff}#lbProg.done .bar{background:rgba(255,255,255,.35)}#lbProg.done .bar i{background:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #lbMsg{background:#14301d;color:#e8f6ec}:root:not([data-theme=light]) #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}}
+:root[data-theme=dark] #lbMsg{background:#14301d;color:#e8f6ec}:root[data-theme=dark] #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}
+@media (prefers-reduced-motion:reduce){#lbProg .bar i{transition:none}}
+</style>
+<div id="lbEnd"><div class="in">
+  <button id="lbBtn" type="button" disabled>أنهيت الدرس</button>
+  <p id="lbLeft" aria-live="polite"></p>
+  <div id="lbMsg" role="status" hidden><b>أحسنتِ! أتممتِ حضور الدرس</b><span id="lbMsgT"></span></div>
+</div></div>
+<div id="lbProg" aria-hidden="true"><span id="lbProgT"></span><span class="bar"><i id="lbProgI"></i></span></div>
 
 <footer>المصدر: كتاب الطالب، الدرس 5-1 «انجراف القارات»، الصفحات 152–156.</footer>
 </div>
@@ -680,97 +694,31 @@ setV(0);
     vocab.appendChild(b);
   });
 
-  /* ---------- quiz ---------- */
-  var Q = [
-    {q:"من أول من اقترح فكرة حركة القارات في فرضية علمية قدمها عام 1912م؟",
-     o:["أبراهام أورتيليوس","ألفريد فاجنر","رسامو الخرائط في القرن التاسع عشر","فيزيائيو مطلع القرن العشرين"], a:1,
-     e:"ألفريد فاجنر عالم ألماني قدّم فرضية الانجراف القاري عام 1912م. أما أورتيليوس فلاحظ تطابق حافات القارات على جانبي الأطلسي."},
-    {q:"ماذا تعني كلمة «بانجيا» الإغريقية؟",
-     o:["المحيط الواحد","جميع اليابسة","الجبال المتصدعة","القطب الجنوبي"], a:1,
-     e:"بانجيا تعني جميع اليابسة، وهي القارة الأم التي كانت القارات مجتمعة فيها."},
-    {q:"قبل كم سنة اقترح فاجنر أن بانجيا بدأت بالانقسام؟",
-     o:["65 مليون سنة","135 مليون سنة","200 مليون سنة","290 مليون سنة"], a:2,
-     e:"اقترح فاجنر أن بانجيا بدأت الانقسام قبل 200 مليون سنة، ثم انفصلت أجزاؤها وانجرفت ببطء إلى مواقعها الحالية."},
-    {q:"ماذا حدث قبل 65 مليون سنة بحسب الشكل 5-2؟",
-     o:["بدأت إفريقيا وأمريكا الجنوبية بالانفصال","تحركت الهند شمالًا نحو قارة آسيا","تشققت بانجيا إلى كتل أصغر","اصطدمت الهند بآسيا وتكونت الهملايا"], a:1,
-     e:"قبل 65 مليون سنة تحركت الهند شمالًا نحو آسيا، ثم اصطدمت بها فتكونت جبال الهملايا."},
-    {q:"لماذا تدعم أحفورة الميزوسورس فكرة الانجراف القاري؟",
-     o:["لأنه زاحف كان يسبح مسافات طويلة في المحيط","لأنه كان يعيش في المياه العذبة فقط ولا يقطع المحيط المالح","لأنه عاش في القطب الجنوبي فقط","لأنه تكوّن منه الفحم الحجري"], a:1,
-     e:"الميزوسورس لا يستطيع عبور المحيط المالح، فوجوده في قارات متباعدة يعني أنها كانت متصلة في زمن حياته."},
-    {q:"ماذا استنتج فاجنر من وجود الفحم الحجري في القارة القطبية الجنوبية؟",
-     o:["أنها كانت قريبة من خط الاستواء في الزمن البعيد","أن الفحم يتكون في الجليد","أن البراكين كانت نشطة فيها","أنها كانت منفصلة عن بقية القارات"], a:0,
-     e:"يتكون الفحم من نباتات مستنقعات المناطق الاستوائية، فوجوده في القطب الجنوبي يدل على أن القارة كانت على خط الاستواء أو قريبة منه."},
-    {q:"ماذا تدل عليه الترسبات الجليدية القديمة (290 مليون سنة) في إفريقيا والهند وأستراليا وأمريكا الجنوبية؟",
-     o:["أن المناخ كان دافئًا دائمًا في هذه المناطق","أن هذه القارات كانت مجتمعة قرب القطب الجنوبي ومغطاة بالجليد","أن المحيطات كانت متجمدة","أن الصخور هناك أحدث من الأحافير"], a:1,
-     e:"لا تتشكل أغطية جليدية في مناطق دافئة جدًا، لذا رجّح فاجنر أن القارات كانت قريبة من القطب الجنوبي ثم انجرفت بعيدًا."},
-    {q:"لماذا لم تُقبل فرضية الانجراف القاري في البداية؟",
-     o:["لأنه لم يجمع أي أدلة","لأنها لم توضح القوة التي تحرك القارات ولا كيف تتحرك","لأن الأحافير كانت متشابهة في كل القارات","لأن العلماء لم يهتموا بالقارات"], a:1,
-     e:"عجزت الفرضية عن تفسير القوة اللازمة لتحريك القارات وعن آلية حركتها، فرُفضت في ذلك الوقت."},
-    {q:"ما الذي جعل العلماء يعيدون النظر في أفكار فاجنر منذ مطلع الستينات؟",
-     o:["اكتشاف بانجيا في الأحافير","خرائط متطورة لقيعان المحيطات وفهم المجال المغناطيسي للأرض","ملاحظات رسامي الخرائط القدماء","قياس دوران الأرض حول نفسها"], a:1,
-     e:"التقنية الجديدة قدمت أدلة جوهرية عن آلية حركة القارات ومصدر القوى المحركة لها."}
-  ];
-  var qi = 0, score = 0, answered = false;
-  var picks = [];
-  var box = document.getElementById('quiz');
-  var firstScore = null;
-
-  function renderQuiz(){
-    if(qi >= Q.length){ renderResult(); return; }
-    var it = Q[qi];
-    var opts = it.o.map(function(t,i){
-      return '<button type="button" class="opt" data-i="'+i+'">'+t+'</button>';
-    }).join('');
-    box.innerHTML =
-      '<div class="qmeta"><span>السؤال '+(qi+1)+' من '+Q.length+'</span><span>الدرجة: '+score+'</span></div>'+
-      '<div class="bar"><i style="width:'+(qi/Q.length*100)+'%"></i></div>'+
-      '<p class="qtext">'+it.q+'</p>'+
-      '<div class="opts">'+opts+'</div>'+
-      '<div id="fb" aria-live="polite"></div>';
-    answered = false;
-  }
-
-  function renderResult(){
-    var pct = Math.round(score/Q.length*100);
-    var msg = score >= 8 ? "ممتاز. أنتِ متمكنة من الدرس." : score >= 5 ? "جيد. راجعي الأدلة التي أخطأتِ فيها ثم أعيدي المحاولة." : "ارجعي إلى قسم أدلة فاجنر وقسم قصور الفرضية، ثم أعيدي المحاولة.";
-    box.innerHTML =
-      '<div class="qmeta"><span>النتيجة النهائية</span></div>'+
-      '<div class="bar"><i style="width:100%"></i></div>'+
-      '<div class="score">'+score+' / '+Q.length+'</div>'+
-      '<p style="margin-top:6px">'+msg+' ('+pct+'٪)</p>'+
-      '<button class="reveal" type="button" data-restart="1">أعيدي الاختبار</button>'+
-      '<p class="msg ok" style="margin-top:12px">'+(firstScore === null || firstScore === score ? 'وصلت نتيجتك إلى المعلمة.' : 'وصلت نتيجتك من المحاولة الأولى ('+firstScore+' من '+Q.length+') إلى المعلمة.')+'</p>';
-    // إشعار منصة لبيبة مرة واحدة بنتيجة المحاولة الأولى
-    if(firstScore === null){
-      firstScore = score;
-      try{ parent.postMessage({type:"labeeba-lab-complete", score: pct, tasks: Q.length}, "*"); }catch(e){}
-    }
-  }
-
-  box.addEventListener('click', function(ev){
-    if(ev.target.closest('[data-restart]')){ qi = 0; score = 0; picks = []; renderQuiz(); return; }
-    if(ev.target.closest('[data-next]')){ qi++; renderQuiz(); return; }
-    var o = ev.target.closest('.opt');
-    if(!o || answered) return;
-    answered = true;
-    var it = Q[qi];
-    var pick = Number(o.getAttribute('data-i'));
-    var ok = pick === it.a;
-    picks[qi] = pick;
-    if(ok) score++;
-    box.querySelectorAll('.opt').forEach(function(b,i){
-      b.disabled = true;
-      if(i === it.a) b.classList.add('right');
-      else if(i === pick) b.classList.add('wrong');
-    });
-    document.getElementById('fb').innerHTML =
-      '<div class="fb '+(ok?'right':'wrong')+'"><b>'+(ok?'إجابة صحيحة':'إجابة غير صحيحة')+'</b>'+it.e+'</div>'+
-      '<button class="primary" type="button" data-next="1">'+(qi === Q.length-1 ? 'اعرضي النتيجة' : 'السؤال التالي')+'</button>';
-  });
-
-  renderQuiz();
 
 })();
 </script>
 
+<script>
+{
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const el=i=>document.getElementById(i);
+const secs=[...document.querySelectorAll('section[id]')].filter(s=>!s.closest('#lbEnd'));
+const name=s=>((s.querySelector('h2')||{}).textContent||s.id).replace(/\s+/g,' ').trim();
+const seen=new Set();let sent=false;
+const upd=()=>{const n=seen.size,t=secs.length,all=n>=t;
+ el('lbProgT').textContent=all?'زرتِ أقسام الدرس كلها':`التقدّم: ${AR(n)} من ${AR(t)}`;el('lbProgI').style.width=(t?n/t*100:100)+'%';el('lbProg').classList.toggle('done',all);
+ if(!sent){el('lbBtn').disabled=!all;
+  const left=secs.filter(s=>!seen.has(s.id));
+  el('lbLeft').innerHTML=all?'زرتِ أقسام الدرس كلها. اضغطي «أنهيت الدرس».':'يُفتح الزر بعد زيارة الأقسام كلها. بقي: '+left.map(s=>`<a href="#${s.id}"></a>`).join('،');
+  if(!all)el('lbLeft').querySelectorAll('a').forEach((a,i)=>a.textContent=name(left[i]));}};
+const io=new IntersectionObserver(es=>{let ch=false;es.forEach(e=>{if(e.isIntersecting&&!seen.has(e.target.id)){seen.add(e.target.id);ch=true}});if(ch)upd()},{rootMargin:'-35% 0px -35% 0px'});
+secs.forEach(s=>io.observe(s));
+const atEnd=()=>{if(innerHeight+scrollY>=document.documentElement.scrollHeight-8){let ch=false;secs.forEach(s=>{if(!seen.has(s.id)&&s.getBoundingClientRect().top<innerHeight){seen.add(s.id);ch=true}});if(ch)upd()}};
+addEventListener('scroll',atEnd,{passive:true});
+el('lbBtn').onclick=()=>{if(el('lbBtn').disabled||sent)return;sent=true;el('lbBtn').disabled=true;el('lbBtn').textContent='سُجّل حضورك';el('lbLeft').textContent='';
+ el('lbMsg').hidden=false;el('lbMsgT').textContent='وصل تسجيل حضورك إلى المعلمة.';
+ try{parent.postMessage({type:'labeeba-lab-complete',score:100,tasks:1},'*')}catch(e){}};
+upd();
+}
+</script>
 </body></html>

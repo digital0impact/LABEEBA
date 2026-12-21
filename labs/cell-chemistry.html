@@ -53,7 +53,7 @@ nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;paddi
   </div>
 </header>
 <nav class="scroll" aria-label="أقسام الدرس">
-  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#carbon">الكربون</a><a href="#macro">الجزيئات الكبيرة</a><a href="#carb">الكربوهيدرات</a><a href="#lip">الدهون</a><a href="#data">مختبر البيانات</a><a href="#prot">البروتينات</a><a href="#enz">الإنزيمات</a><a href="#nuc">الأحماض النووية</a><a href="#sortall">صنّفي</a><a href="#quiz">التقويم</a>
+  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#carbon">الكربون</a><a href="#macro">الجزيئات الكبيرة</a><a href="#carb">الكربوهيدرات</a><a href="#lip">الدهون</a><a href="#data">مختبر البيانات</a><a href="#prot">البروتينات</a><a href="#enz">الإنزيمات</a><a href="#nuc">الأحماض النووية</a><a href="#sortall">صنّفي</a>
 </nav>
 
 <style>
@@ -428,48 +428,29 @@ nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;paddi
   <p class="status" id="bigScore"></p>
 </div></section>
 
+<!-- إتمام حضور الدرس -->
 <style>
-.sum{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:0 0 18px;padding:0;list-style:none}
-.sum li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
-.q{margin-bottom:12px}.q p{margin:0 0 8px;font-weight:600}.q .fb{font-weight:400;font-size:15px;margin:8px 0 0}
-.q.ok{border-color:var(--ok)}.q.bad{border-color:var(--no)}
-.score{font:700 clamp(28px,5vw,40px) "Readex Pro";color:var(--acc)}
-.rings{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-top:10px}
-.rings svg{width:150px;height:auto}
+#lbEnd{padding:32px max(5vw,16px) 48px;text-align:center}
+#lbEnd .in{max-width:720px;margin:auto;display:grid;gap:12px;justify-items:center}
+#lbBtn{font-family:inherit;font-size:18px;font-weight:700;min-height:52px;padding:10px 30px;border-radius:14px;border:0;background:#1f7a3a;color:#fff;cursor:pointer}
+#lbBtn:disabled{background:#9aa39c;cursor:not-allowed}
+#lbBtn:focus-visible{outline:3px solid #f0a020;outline-offset:3px}
+#lbLeft{font-size:15px;opacity:.85;margin:0}#lbLeft a{color:inherit;text-decoration:underline;margin-inline:4px}
+#lbMsg{width:100%;padding:16px 18px;border-radius:16px;border:2px solid #1f7a3a;background:#e8f6ec;color:#14301d}
+#lbMsg b{display:block;font-size:clamp(20px,3.5vw,26px)}
+#lbProg{position:fixed;inset-block-end:12px;inset-inline-start:12px;z-index:50;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.94);color:#1c2620;border:1px solid rgba(0,0,0,.15);box-shadow:0 2px 10px rgba(0,0,0,.12);font:600 13px system-ui,sans-serif;font-family:inherit}
+#lbProg .bar{width:70px;height:7px;border-radius:9px;background:#dfe5e1;overflow:hidden}#lbProg .bar i{display:block;height:100%;width:0;background:#1f7a3a;transition:width .3s}
+#lbProg.done{background:#1f7a3a;color:#fff}#lbProg.done .bar{background:rgba(255,255,255,.35)}#lbProg.done .bar i{background:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #lbMsg{background:#14301d;color:#e8f6ec}:root:not([data-theme=light]) #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}}
+:root[data-theme=dark] #lbMsg{background:#14301d;color:#e8f6ec}:root[data-theme=dark] #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}
+@media (prefers-reduced-motion:reduce){#lbProg .bar i{transition:none}}
 </style>
-<section class="band alt" id="quiz"><div class="wrap">
-  <h2>التقويم 4-2</h2>
-  <h3>الخلاصة</h3>
-  <ul class="sum">
-    <li>المركبات الكربونية جزيئات البناء الأساسية في المخلوقات الحية.</li>
-    <li>تتكوّن الجزيئات الحيوية الكبيرة بواسطة ارتباط مركبات كربونية صغيرة لتكوّن البوليمرات.</li>
-    <li>هناك أربعة أنواع من الجزيئات الحيوية الكبيرة.</li>
-    <li>ترتبط الأحماض الأمينية برابطة ببتيدية لتكوّن البروتين.</li>
-    <li>تكوّن سلاسل النيوكليوتيدات الأحماض النووية.</li>
-    <li>الإنزيمات محفّزات حيوية.</li>
-  </ul>
-  <p class="mut">أجيبي عن الأسئلة. تُحسب الدرجة من المحاولة الأولى في كل سؤال.</p>
-  <div id="quizBox"></div>
-  <div class="card" id="quizEnd" hidden style="text-align:center"><div class="score" id="quizScore"></div><p id="quizMsg" style="margin:0"></p></div>
-
-  <h3 style="margin-top:22px">أسئلة الكتاب: إجابات مقترحة</h3>
-  <div class="two">
-    <div class="card"><b>١. فسّري:</b> إذا تم تحديد مادة غير معروفة وُجدت في النيزك ولا تحتوي على بقايا كربون، فهل يستطيع العلماء استنتاج أن هناك حياة في النيزك؟
-      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">لا؛ لأن الحياة كما نعرفها تعتمد على الكربون الذي يدخل في تركيب الجزيئات الحيوية الكبيرة الأربع. فغياب الكربون لا يقدّم دليلًا على وجود حياة.</p></details></div>
-    <div class="card"><b>٢. اعملي قائمة</b> تقارنين فيها بين الجزيئات الحيوية الكبيرة الأربعة.
-      <details class="reveal"><summary>الإجابة</summary><p style="margin:0"><b>الكربوهيدرات:</b> وحدتها السكر الأحادي، تخزّن الطاقة وتوفّر دعمًا تركيبيًّا. <b>الدهون:</b> من الأحماض الدهنية والجليسرول، تخزّن الطاقة وتشكّل حواجز. <b>البروتينات:</b> وحدتها الحمض الأميني، تنقل المواد وتسرّع التفاعلات وتعطي دعمًا وتكوّن الهرمونات. <b>الأحماض النووية:</b> وحدتها النيوكليوتيد، تخزّن المعلومات الوراثية وتنقلها.</p></details></div>
-    <div class="card"><b>٣. حدّدي</b> مكونات الكربوهيدرات والبروتينات.
-      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">الكربوهيدرات: كربون وهيدروجين وأكسجين بنسبة 1:2:1، ووحداتها السكريات الأحادية. البروتينات: كربون ونيتروجين وأكسجين وهيدروجين وأحيانًا كبريت، ووحداتها الأحماض الأمينية المرتبطة بروابط ببتيدية.</p></details></div>
-    <div class="card"><b>٤. ناقشي</b> أهمية ترتيب الحمض الأميني في وظيفة البروتين.
-      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">لكل حمض أميني مجموعة متغيرة (R) مختلفة، فترتيب الأحماض الأمينية العشرين في السلسلة يحدد نوع البروتين وشكله، ومن ثم وظيفته. وتغيير الترتيب ينتج بروتينًا مختلفًا قد لا يؤدي الوظيفة نفسها، كالإنزيم الذي يتغير شكل موقعه النشط.</p></details></div>
-    <div class="card"><b>٥. صفي</b> أهمية الإنزيمات في المخلوقات الحية.
-      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">الإنزيمات محفّزات حيوية تقلل طاقة التنشيط، فتحدث التفاعلات بسرعة عند درجة حرارة الخلية دون استهلاك مزيد من الطاقة، ولا تُستهلك فيُعاد استخدامها، وتختص كل منها بتفاعل واحد فلا تحدث تفاعلات جانبية. وهي ضرورية للهضم والبناء الضوئي والتنفس وغيرها.</p></details></div>
-    <div class="card"><b>٦. لخّصي</b> نتيجة وجود الكثير من البروتينات في الجسم، وفسّري لماذا يُعدّ شكل الإنزيم مهمًّا لوظيفته.
-      <details class="reveal"><summary>الإجابة</summary><p style="margin:0">وجود نحو 10,000 بروتين مختلف يتيح للجسم أداء وظائف كثيرة: الدعم والنقل والإشارات وتسريع التفاعلات. وشكل الإنزيم مهم لأن المادة المتفاعلة لا ترتبط إلا بموقع نشط يناسبها في الحجم والشكل، كقطع الأحجية؛ فإذا تغيّر الشكل لا ترتبط المادة ولا يحدث التفاعل.</p></details></div>
-    <div class="card" style="grid-column:1/-1"><b>٧. ارسمي</b> تركيبين (أحدهما سلسلة مستقيمة وأخرى حلقية) لكربوهيدرات صيغتها الكيميائية <span dir="ltr">(CH<sub>2</sub>O)<sub>6</sub></span>.
-      <details class="reveal"><summary>رسم مقترح</summary><p style="margin:0 0 6px">الصيغة <span dir="ltr">C<sub>6</sub>H<sub>12</sub>O<sub>6</sub></span> (مثل الجلوكوز): ست ذرات كربون في سلسلة مستقيمة، أو خمس ذرات كربون وذرة أكسجين في حلقة سداسية مع ذرة الكربون السادسة خارجها.</p><div class="rings" id="q7"></div></details></div>
-  </div>
-</div></section>
+<div id="lbEnd"><div class="in">
+  <button id="lbBtn" type="button" disabled>أنهيت الدرس</button>
+  <p id="lbLeft" aria-live="polite"></p>
+  <div id="lbMsg" role="status" hidden><b>أحسنتِ! أتممتِ حضور الدرس</b><span id="lbMsgT"></span></div>
+</div></div>
+<div id="lbProg" aria-hidden="true"><span id="lbProgT"></span><span class="bar"><i id="lbProgI"></i></span></div>
 
 <footer class="band" style="padding-top:0"><div class="wrap note">مصدر المحتوى: كتاب الأحياء، الدرس 4-2 «كيمياء الخلية» (الصفحات 103–110). الرسوم تخطيطية وليست بمقياس حقيقي.</div></footer>
 
@@ -758,36 +739,29 @@ function sorter(box,score,OPT,ST,msg){
 sorter('#bigSort','#bigScore',['كربوهيدرات','دهون','بروتينات','أحماض نووية'],[
  ['صيغتها العامة (CH₂O)n',0,''],['وحدتها البنائية الحمض الأميني',2,''],['تخزّن المعلومات الوراثية وتنقلها',3,''],['تشكّل حواجز في الأغشية الحيوية',1,'كالدهون المفسفرة.'],['السيليلوز في الجدار الخلوي للنبات',0,''],['الهيموجلوبين الذي ينقل المواد',2,''],['ATP مخزن الطاقة الكيميائية',3,'ATP نيوكليوتيد فيه ثلاث مجموعات فوسفات.'],['الكولسترول والهرمونات الستيرويدية',1,''],['الإنزيمات التي تسرّع التفاعلات',2,''],['وحداتها البنائية الأحماض الدهنية والجليسرول',1,''],['تحوي فوسفات وقاعدة نيتروجينية وسكرًا خماسيًّا',3,''],['الكايتين في صدفة الروبيان',0,'وهو من المركبات العديدة التسكر التي تحوي النيتروجين.']],'صنّفتِ صحيحًا');
 
-/* Q7 drawings */
-{
- const straight=`<svg viewBox="0 0 150 230" aria-label="سلسلة مستقيمة من ست ذرات كربون">${[...Array(6)].map((_,i)=>`${i?`<path d="M75 ${20+(i-1)*36} V${20+i*36}" stroke="currentColor" stroke-width="3"/>`:''}<text x="75" y="${26+i*36}" text-anchor="middle" font-family="Readex Pro" font-size="16" fill="currentColor" paint-order="stroke" stroke="var(--card)" stroke-width="6">C</text>`).join('')}<text x="75" y="226" text-anchor="middle" font-size="13" fill="currentColor" font-family="IBM Plex Sans Arabic">سلسلة مستقيمة</text></svg>`;
- const P=[0,1,2,3,4,5].map(i=>{const a=(60*i-90)*Math.PI/180;return [75+50*Math.cos(a),100+50*Math.sin(a)]});
- const ring=`<svg viewBox="0 0 150 230" aria-label="حلقة من خمس ذرات كربون وذرة أكسجين">${P.map((p,i)=>{const q=P[(i+1)%6];return `<path d="M${p[0]} ${p[1]} L${q[0]} ${q[1]}" stroke="currentColor" stroke-width="3"/>`}).join('')}<path d="M${P[5][0]} ${P[5][1]} L${P[5][0]-20} ${P[5][1]-36}" stroke="currentColor" stroke-width="3"/>${P.map((p,i)=>`<text x="${p[0]}" y="${p[1]+6}" text-anchor="middle" font-family="Readex Pro" font-size="16" fill="${i===0?'#e24a3b':'currentColor'}" paint-order="stroke" stroke="var(--card)" stroke-width="6">${i===0?'O':'C'}</text>`).join('')}<text x="${P[5][0]-20}" y="${P[5][1]-38}" text-anchor="middle" font-family="Readex Pro" font-size="16" fill="currentColor" paint-order="stroke" stroke="var(--card)" stroke-width="6">C</text><text x="75" y="226" text-anchor="middle" font-size="13" fill="currentColor" font-family="IBM Plex Sans Arabic">تركيب حلقي</text></svg>`;
- $('#q7').innerHTML=straight+ring;
 }
-
-/* quiz */
+</script>
+<script>
 {
- const Q=[
-  ['لماذا تستطيع ذرة الكربون تكوين أربع روابط مشتركة؟',['لأن في مدارها الأخير أربعة إلكترونات','لأن نواتها كبيرة','لأن لها مدارًا واحدًا','لأنها تحتوي على أربعة بروتونات فقط'],0,'فتكوّن سلاسل مستقيمة أو متفرعة أو حلقية.'],
-  ['ما الوحدات المتكررة التي يتكوّن منها البوليمر؟',['المونومرات (الوحدات الأساسية)','الإنزيمات','الذرات الحرة'],0,'ترتبط معًا بروابط تساهمية.'],
-  ['متى يُسمّى الكربوهيدرات سكرًا أحاديًّا؟',['إذا كانت قيمة n فيه 3–7','إذا كانت قيمة n أكبر من 10','إذا احتوى على النيتروجين'],0,'والجلوكوز سكر أحادي فيه n = 6.'],
-  ['أين يُخزَّن الجلايكوجين؟',['في الكبد والعضلات الهيكلية','في الجدار الخلوي للنبات','في نواة الخلية'],0,'ويتحلل إلى جلوكوز عند الحاجة إلى الطاقة.'],
-  ['ما الذي يميّز الدهون المشبعة؟',['كل الروابط بين ذرات الكربون أحادية','تحوي رابطة ثنائية واحدة على الأقل','تتكوّن من الأحماض الأمينية'],0,'أما غير المشبعة فتحوي رابطة ثنائية واحدة على الأقل.'],
-  ['ما الذي يجعل كل حمض أميني مختلفًا عن الآخر؟',['المجموعة المتغيرة (R)','مجموعة الأمين','مجموعة الكربوكسيل','الكربون المركزي'],0,'وهناك 20 مجموعة متغيرة مختلفة.'],
-  ['ماذا يفعل الإنزيم في التفاعل الكيميائي؟',['يقلل طاقة التنشيط','يزيد كمية النواتج','يُستهلك في التفاعل','يرفع طاقة التنشيط'],0,'فيحدث التفاعل بسرعة عند درجة حرارة الخلية.'],
-  ['أين ترتبط المادة المتفاعلة بالإنزيم؟',['في الموقع النشط','في الرابطة الببتيدية','في القاعدة النيتروجينية'],0,'ولهما شكل متطابق كقطع الأحجية.'],
-  ['ما مكوّنات النيوكليوتيد؟',['فوسفات وقاعدة نيتروجينية وسكر خماسي','حمض دهني وجليسرول','أمين وكربوكسيل ومجموعة R'],0,'وتحوي نيوكليوتيدات DNA الرايبوز المنقوص الأكسجين، وRNA الرايبوز.']];
- const order=Q.map(q=>{const o=q[1].map((t,i)=>[t,i]);for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}return o});
- let first=0,done=0;
- $('#quizBox').innerHTML=Q.map((q,i)=>`<div class="card q" data-i="${i}"><p>${AR(i+1)}. ${q[0]}</p><div class="chips">${order[i].map(o=>`<button class="chip" data-j="${o[1]}">${o[0]}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
- $$('#quizBox .q').forEach(card=>{const q=Q[card.dataset.i];let tries=0,solved=false;
-  card.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(solved||b.classList.contains('wrong'))return;tries++;const ok=+b.dataset.j===q[2];const fb=card.querySelector('.fb');fb.hidden=false;
-   if(ok){solved=true;b.classList.add('right');card.classList.remove('bad');card.classList.add('ok');if(tries===1)first++;done++;fb.innerHTML=`<b>${tries===1?'أحسنتِ.':'صحيح الآن.'}</b> ${q[3]}`;
-    if(done===Q.length){const pct=Math.round(first/Q.length*100);$('#quizEnd').hidden=false;$('#quizScore').textContent=`${AR(first)} / ${AR(Q.length)}`;$('#quizMsg').textContent=`أصبتِ من المحاولة الأولى في ${AR(first)} أسئلة (${AR(pct)}٪). ${pct>=80?'عمل رائع!':'راجعي الأقسام التي أخطأتِ فيها.'}`;
-     if(!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:pct,tasks:Q.length},'*')}catch(e){}}}}
-   else{b.classList.add('wrong');card.classList.add('bad');fb.innerHTML='<b>حاولي مرة أخرى.</b>'}})});
-}
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const el=i=>document.getElementById(i);
+const secs=[...document.querySelectorAll('section[id]')].filter(s=>!s.closest('#lbEnd'));
+const name=s=>((s.querySelector('h2')||{}).textContent||s.id).replace(/\s+/g,' ').trim();
+const seen=new Set();let sent=false;
+const upd=()=>{const n=seen.size,t=secs.length,all=n>=t;
+ el('lbProgT').textContent=all?'زرتِ أقسام الدرس كلها':`التقدّم: ${AR(n)} من ${AR(t)}`;el('lbProgI').style.width=(t?n/t*100:100)+'%';el('lbProg').classList.toggle('done',all);
+ if(!sent){el('lbBtn').disabled=!all;
+  const left=secs.filter(s=>!seen.has(s.id));
+  el('lbLeft').innerHTML=all?'زرتِ أقسام الدرس كلها. اضغطي «أنهيت الدرس».':'يُفتح الزر بعد زيارة الأقسام كلها. بقي: '+left.map(s=>`<a href="#${s.id}"></a>`).join('،');
+  if(!all)el('lbLeft').querySelectorAll('a').forEach((a,i)=>a.textContent=name(left[i]));}};
+const io=new IntersectionObserver(es=>{let ch=false;es.forEach(e=>{if(e.isIntersecting&&!seen.has(e.target.id)){seen.add(e.target.id);ch=true}});if(ch)upd()},{rootMargin:'-35% 0px -35% 0px'});
+secs.forEach(s=>io.observe(s));
+const atEnd=()=>{if(innerHeight+scrollY>=document.documentElement.scrollHeight-8){let ch=false;secs.forEach(s=>{if(!seen.has(s.id)&&s.getBoundingClientRect().top<innerHeight){seen.add(s.id);ch=true}});if(ch)upd()}};
+addEventListener('scroll',atEnd,{passive:true});
+el('lbBtn').onclick=()=>{if(el('lbBtn').disabled||sent)return;sent=true;el('lbBtn').disabled=true;el('lbBtn').textContent='سُجّل حضورك';el('lbLeft').textContent='';
+ el('lbMsg').hidden=false;el('lbMsgT').textContent='وصل تسجيل حضورك إلى المعلمة.';
+ try{parent.postMessage({type:'labeeba-lab-complete',score:100,tasks:1},'*')}catch(e){}};
+upd();
 }
 </script>
 </body>

@@ -103,7 +103,6 @@ select,input{font:inherit;padding:7px 10px;border-radius:8px;border:1px solid va
   <a href="#ploidy">ثنائي وأحادي</a>
   <a href="#meiosis">مختبر الانقسام المنصّف</a>
   <a href="#errors">الانحرافات والبغل</a>
-  <a href="#quiz">اختبر نفسك</a>
 </div></nav>
 
 <div class="wrap">
@@ -222,12 +221,31 @@ select,input{font:inherit;padding:7px 10px;border-radius:8px;border:1px solid va
   </div>
 </section>
 
-<section id="quiz">
-  <h2>اختبر نفسك</h2>
-  <div id="quizBox"></div>
-  <div class="score"><span id="scoreTxt">النتيجة: ٠ من ٨</span><button id="reset">أعد الاختبار</button></div>
-</section>
 </div>
+
+<!-- إتمام حضور الدرس -->
+<style>
+#lbEnd{padding:32px max(5vw,16px) 48px;text-align:center}
+#lbEnd .in{max-width:720px;margin:auto;display:grid;gap:12px;justify-items:center}
+#lbBtn{font-family:inherit;font-size:18px;font-weight:700;min-height:52px;padding:10px 30px;border-radius:14px;border:0;background:#1f7a3a;color:#fff;cursor:pointer}
+#lbBtn:disabled{background:#9aa39c;cursor:not-allowed}
+#lbBtn:focus-visible{outline:3px solid #f0a020;outline-offset:3px}
+#lbLeft{font-size:15px;opacity:.85;margin:0}#lbLeft a{color:inherit;text-decoration:underline;margin-inline:4px}
+#lbMsg{width:100%;padding:16px 18px;border-radius:16px;border:2px solid #1f7a3a;background:#e8f6ec;color:#14301d}
+#lbMsg b{display:block;font-size:clamp(20px,3.5vw,26px)}
+#lbProg{position:fixed;inset-block-end:12px;inset-inline-start:12px;z-index:50;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.94);color:#1c2620;border:1px solid rgba(0,0,0,.15);box-shadow:0 2px 10px rgba(0,0,0,.12);font:600 13px system-ui,sans-serif;font-family:inherit}
+#lbProg .bar{width:70px;height:7px;border-radius:9px;background:#dfe5e1;overflow:hidden}#lbProg .bar i{display:block;height:100%;width:0;background:#1f7a3a;transition:width .3s}
+#lbProg.done{background:#1f7a3a;color:#fff}#lbProg.done .bar{background:rgba(255,255,255,.35)}#lbProg.done .bar i{background:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #lbMsg{background:#14301d;color:#e8f6ec}:root:not([data-theme=light]) #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}}
+:root[data-theme=dark] #lbMsg{background:#14301d;color:#e8f6ec}:root[data-theme=dark] #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}
+@media (prefers-reduced-motion:reduce){#lbProg .bar i{transition:none}}
+</style>
+<div id="lbEnd"><div class="in">
+  <button id="lbBtn" type="button" disabled>أنهيت الدرس</button>
+  <p id="lbLeft" aria-live="polite"></p>
+  <div id="lbMsg" role="status" hidden><b>أحسنتِ! أتممتِ حضور الدرس</b><span id="lbMsgT"></span></div>
+</div></div>
+<div id="lbProg" aria-hidden="true"><span id="lbProgT"></span><span class="bar"><i id="lbProgI"></i></span></div>
 
 <script>
 const ar = n => Number(n).toLocaleString('ar-SA',{useGrouping:false});
@@ -371,43 +389,33 @@ muleOpts.forEach(([t,r])=>{const b=document.createElement('button');b.textConten
   [...mq.children].forEach((x,j)=>{x.disabled=true;if(muleOpts[j][1])x.classList.add('right');});
   if(!r)b.classList.add('wrong');document.getElementById('muleWhy').hidden=false;};mq.appendChild(b);});
 
-/* ---------- quiz ---------- */
-const Q=[
- ['أي مما يلي مثال على التكاثر بالتبرعم؟',['الهيدرا','البكتيريا','نجم البحر','الإنسان'],0,'ينمو برعم على جانب جسم الهيدرا ثم ينفصل عندما يكبر.'],
- ['كيف تتكاثر البكتيريا؟',['بالانشطار','بالتجدد','بالانقسام المنصّف','بالإخصاب'],0,'البكتيريا بدائية النوى: تُنسخ مادتها الوراثية ثم تنشطر.'],
- ['ما اسم الخلية الناتجة عن اتحاد البويضة والحيوان المنوي؟',['الزيجوت (البويضة المخصبة)','الخلية الجسمية','الكروماتيد','البرعم'],0,'تُسمى الخلية الناتجة عن الإخصاب البويضة المخصبة أو الزيجوت.'],
- ['ما عدد الكروموسومات في بويضة اللبؤة؟',['٢٤','٤٨','٩٦','١٢'],0,'خلايا اللبؤة الجسمية فيها ٤٨، والبويضة أحادية فيها النصف: ٢٤.'],
- ['في أي طور تصطف أزواج الكروموسومات المتماثلة في وسط الخلية؟',['الطور الاستوائي الأول','الطور الانفصالي الثاني','الطور النهائي الأول','الطور التمهيدي الثاني'],0,'في الطور الاستوائي الأول تصطف الأزواج المتماثلة في مجموعتين متقابلتين.'],
- ['متى تنفصل الكروماتيدات الشقيقة؟',['الطور الانفصالي الثاني','الطور الانفصالي الأول','الطور التمهيدي الأول','قبل بدء الانقسام'],0,'ينقسم السنترومير في الطور الانفصالي الثاني فتنفصل الكروماتيدات.'],
- ['كم خلية جنسية تنتج عن انقسام منصّف واحد؟',['أربع','اثنتان','واحدة','ثمانٍ'],0,'تنتج المرحلة الأولى خليتين، وتنقسم كل منهما في المرحلة الثانية فتنتج أربع خلايا.'],
- ['يحتوي البغل على ٦٣ كروموسومًا. من أين جاءت؟',['٣١ من الحمار و٣٢ من الفرس','٦٢ من الحمار وواحد من الفرس','٣٢ من الحمار و٣١ من الفرس','كلها من الفرس'],0,'الحمار ٦٢ ÷ ٢ = ٣١، والفرس ٦٤ ÷ ٢ = ٣٢، والمجموع ٦٣.']
-];
-const qb=document.getElementById('quizBox');let score=0,answered=0;
-function shuffle(a){return a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(v=>v[1]);}
-function buildQuiz(){
-  qb.innerHTML='';score=0;answered=0;upd();
-  Q.forEach(([q,opts,right,why],i)=>{
-    const d=document.createElement('div');d.className='q';
-    d.innerHTML=`<h3>${ar(i+1)}. ${q}</h3><div class="opts"></div><div class="why" hidden>${why}</div>`;
-    const box=d.querySelector('.opts');
-    shuffle(opts.map((t,j)=>[t,j===right])).forEach(([t,r])=>{
-      const b=document.createElement('button');b.textContent=t;b.dataset.r=r?1:0;
-      b.onclick=()=>{[...box.children].forEach(x=>{x.disabled=true;if(x.dataset.r==='1')x.classList.add('right');});
-        if(r)score++;else b.classList.add('wrong');answered++;d.querySelector('.why').hidden=false;upd();};
-      box.appendChild(b);});
-    qb.appendChild(d);});
-}
-function upd(){document.getElementById('scoreTxt').textContent=`النتيجة: ${ar(score)} من ${ar(Q.length)}`+(answered===Q.length?(score===Q.length?' · ممتاز!':' · راجع الإجابات المظللة'):'');
-  // إشعار منصة لبيبة عند إكمال الاختبار أول مرة
-  if(answered===Q.length&&Q.length&&!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:Math.round(score/Q.length*100),tasks:Q.length},'*');}catch(e){}}
-}
-document.getElementById('reset').onclick=buildQuiz;
-buildQuiz();
-
 /* ---------- nav highlight ---------- */
 const links=[...document.querySelectorAll('#nav a')];
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));}}),{rootMargin:'-40% 0px -55% 0px'});
 document.querySelectorAll('header[id],section[id]').forEach(s=>io.observe(s));
 </script>
 
+<script>
+{
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const el=i=>document.getElementById(i);
+const secs=[...document.querySelectorAll('section[id]')].filter(s=>!s.closest('#lbEnd'));
+const name=s=>((s.querySelector('h2')||{}).textContent||s.id).replace(/\s+/g,' ').trim();
+const seen=new Set();let sent=false;
+const upd=()=>{const n=seen.size,t=secs.length,all=n>=t;
+ el('lbProgT').textContent=all?'زرتِ أقسام الدرس كلها':`التقدّم: ${AR(n)} من ${AR(t)}`;el('lbProgI').style.width=(t?n/t*100:100)+'%';el('lbProg').classList.toggle('done',all);
+ if(!sent){el('lbBtn').disabled=!all;
+  const left=secs.filter(s=>!seen.has(s.id));
+  el('lbLeft').innerHTML=all?'زرتِ أقسام الدرس كلها. اضغطي «أنهيت الدرس».':'يُفتح الزر بعد زيارة الأقسام كلها. بقي: '+left.map(s=>`<a href="#${s.id}"></a>`).join('،');
+  if(!all)el('lbLeft').querySelectorAll('a').forEach((a,i)=>a.textContent=name(left[i]));}};
+const io=new IntersectionObserver(es=>{let ch=false;es.forEach(e=>{if(e.isIntersecting&&!seen.has(e.target.id)){seen.add(e.target.id);ch=true}});if(ch)upd()},{rootMargin:'-35% 0px -35% 0px'});
+secs.forEach(s=>io.observe(s));
+const atEnd=()=>{if(innerHeight+scrollY>=document.documentElement.scrollHeight-8){let ch=false;secs.forEach(s=>{if(!seen.has(s.id)&&s.getBoundingClientRect().top<innerHeight){seen.add(s.id);ch=true}});if(ch)upd()}};
+addEventListener('scroll',atEnd,{passive:true});
+el('lbBtn').onclick=()=>{if(el('lbBtn').disabled||sent)return;sent=true;el('lbBtn').disabled=true;el('lbBtn').textContent='سُجّل حضورك';el('lbLeft').textContent='';
+ el('lbMsg').hidden=false;el('lbMsgT').textContent='وصل تسجيل حضورك إلى المعلمة.';
+ try{parent.postMessage({type:'labeeba-lab-complete',score:100,tasks:1},'*')}catch(e){}};
+upd();
+}
+</script>
 </body></html>

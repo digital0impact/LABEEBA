@@ -90,7 +90,7 @@ nav.scroll a{flex:none;text-decoration:none;color:var(--p2);font-size:15px;paddi
   </div>
 </header>
 <nav class="scroll" aria-label="أقسام الدرس">
-  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#table">الجدول الدوري</a><a href="#g12">المجموعتان ١ و٢</a><a href="#g1316">المجموعات ١٣–١٦</a><a href="#g17">الهالوجينات</a><a href="#g18">الغازات النبيلة</a><a href="#quiz">التقويم</a>
+  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#table">الجدول الدوري</a><a href="#g12">المجموعتان ١ و٢</a><a href="#g1316">المجموعات ١٣–١٦</a><a href="#g17">الهالوجينات</a><a href="#g18">الغازات النبيلة</a>
 </nav>
 
 <section class="band" id="goals"><div class="wrap">
@@ -195,21 +195,29 @@ nav.scroll a{flex:none;text-decoration:none;color:var(--p2);font-size:15px;paddi
   <p class="status" id="sortScore" aria-live="polite"></p>
 </div></section>
 
-<section class="band" id="quiz"><div class="wrap">
-  <h2>مراجعة الدرس ٢</h2>
-  <h3>الخلاصة</h3>
-  <ul class="sum">
-    <li>تتحد عناصر المجموعتين ١ و٢ مع عناصر أخرى، وجميعها فلزات ما عدا الهيدروجين.</li>
-    <li>عناصر الفلزات القلوية الأرضية أقل نشاطًا من عناصر الفلزات القلوية.</li>
-    <li>نجد في المجموعة الواحدة من المجموعات ١٣–١٨ عناصر فلزية ولافلزية وأشباه فلزات.</li>
-    <li>النيتروجين والفوسفور ضروريان للمخلوقات الحية، وتكوّن الهالوجينات أملاحًا مع الفلزات القلوية.</li>
-  </ul>
-  <p class="mut">أجيبي عن الأسئلة. تُحسب الدرجة من المحاولة الأولى في كل سؤال.</p>
-  <div id="quizBox"></div>
-  <div class="card" id="quizEnd" hidden style="text-align:center"><div class="score" id="quizScore"></div><p id="quizMsg" style="margin:0"></p></div>
-  <h3 style="margin-top:22px">اختبري نفسك: إجابات مقترحة لأسئلة الكتاب</h3>
-  <div class="two" id="bookQ"></div>
-</div></section>
+<!-- إتمام حضور الدرس -->
+<style>
+#lbEnd{padding:32px max(5vw,16px) 48px;text-align:center}
+#lbEnd .in{max-width:720px;margin:auto;display:grid;gap:12px;justify-items:center}
+#lbBtn{font-family:inherit;font-size:18px;font-weight:700;min-height:52px;padding:10px 30px;border-radius:14px;border:0;background:#1f7a3a;color:#fff;cursor:pointer}
+#lbBtn:disabled{background:#9aa39c;cursor:not-allowed}
+#lbBtn:focus-visible{outline:3px solid #f0a020;outline-offset:3px}
+#lbLeft{font-size:15px;opacity:.85;margin:0}#lbLeft a{color:inherit;text-decoration:underline;margin-inline:4px}
+#lbMsg{width:100%;padding:16px 18px;border-radius:16px;border:2px solid #1f7a3a;background:#e8f6ec;color:#14301d}
+#lbMsg b{display:block;font-size:clamp(20px,3.5vw,26px)}
+#lbProg{position:fixed;inset-block-end:12px;inset-inline-start:12px;z-index:50;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.94);color:#1c2620;border:1px solid rgba(0,0,0,.15);box-shadow:0 2px 10px rgba(0,0,0,.12);font:600 13px system-ui,sans-serif;font-family:inherit}
+#lbProg .bar{width:70px;height:7px;border-radius:9px;background:#dfe5e1;overflow:hidden}#lbProg .bar i{display:block;height:100%;width:0;background:#1f7a3a;transition:width .3s}
+#lbProg.done{background:#1f7a3a;color:#fff}#lbProg.done .bar{background:rgba(255,255,255,.35)}#lbProg.done .bar i{background:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #lbMsg{background:#14301d;color:#e8f6ec}:root:not([data-theme=light]) #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}}
+:root[data-theme=dark] #lbMsg{background:#14301d;color:#e8f6ec}:root[data-theme=dark] #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}
+@media (prefers-reduced-motion:reduce){#lbProg .bar i{transition:none}}
+</style>
+<div id="lbEnd"><div class="in">
+  <button id="lbBtn" type="button" disabled>أنهيت الدرس</button>
+  <p id="lbLeft" aria-live="polite"></p>
+  <div id="lbMsg" role="status" hidden><b>أحسنتِ! أتممتِ حضور الدرس</b><span id="lbMsgT"></span></div>
+</div></div>
+<div id="lbProg" aria-hidden="true"><span id="lbProgT"></span><span class="bar"><i id="lbProgI"></i></span></div>
 
 <footer class="band" style="padding-top:0"><div class="wrap note">مصدر المحتوى: كتاب العلوم، الدرس ٢ «العناصر الممثلة» (الصفحات ١٨٥–١٩١). الرسوم تخطيطية وليست بمقياس حقيقي.</div></footer>
 
@@ -347,38 +355,29 @@ const ALL={};Object.entries(G).forEach(([g,v])=>v.el.forEach((e,i)=>ALL[e[0]]={e
   if(d===ST.length)$('#sortScore').textContent=`صنّفتِ صحيحًا ${AR(r)} من ${AR(ST.length)}.`})});
 }
 
-/* quiz */
-{
- const Q=[
-  ['أين تقع العناصر الممثلة في الجدول الدوري؟',['في المجموعتين ١ و٢ والمجموعات ١٣–١٨','في المجموعات ٣–١٢ فقط','في الدورة الأولى فقط'],0,'المجموعات ٣–١٢ ليست من العناصر الممثلة.'],
-  ['لماذا توجد عناصر المجموعتين ١ و٢ في الطبيعة متحدة دائمًا مع عناصر أخرى؟',['بسبب ميلها إلى الاتحاد بعناصر أخرى','لأنها غازات خاملة','لأن كثافتها عالية جدًّا'],0,'فهي عناصر نشطة.'],
-  ['كيف يتغير نشاط الفلزات القلوية كلما انتقلنا إلى أسفل المجموعة ١؟',['يزداد','يقل','لا يتغير'],0,'لذا البوتاسيوم أنشط من الصوديوم، والصوديوم أنشط من الليثيوم.'],
-  ['أيّ العبارات صحيحة عن الفلزات القلوية الأرضية مقارنة بالقلوية؟',['أقل نشاطًا وأكثر كثافة وصلابة','أكثر نشاطًا وأقل كثافة','لافلزات غازية'],0,'ودرجات انصهارها أعلى أيضًا.'],
-  ['ما العنصر شبه الفلز في عائلة البورون؟',['البورون','الألومنيوم','الجاليوم'],0,'بقية عناصر المجموعة فلزات.'],
-  ['ما أشباه الموصلات؟',['مواد توصل الكهرباء بدرجة أقل من الفلزات وأكثر من اللافلزات','مواد لا توصل الكهرباء أبدًا','فلزات توصل الكهرباء أفضل من غيرها'],0,'مثل السليكون والجرمانيوم في رقاقات الحاسوب.'],
-  ['ما العنصران اللافلزيان الضروريان للمخلوقات الحية في أعلى المجموعة ١٥؟',['النيتروجين والفوسفور','الكبريت والسيلينيوم','الزرنيخ والأنتيمون'],0,'يدخلان في تركيب المواد الحيوية والأسمدة.'],
-  ['ماذا يعني اسم «الهالوجينات»؟',['مكوّنات الأملاح','الغازات الخاملة','حاملات الضوء'],0,'فهي تكوّن أملاحًا مع الفلزات القلوية.'],
-  ['لماذا نادرًا ما تتحد الغازات النبيلة مع عناصر أخرى؟',['لأن نشاطها قليل جدًّا','لأنها فلزات صلبة','لأنها أنشط العناصر'],0,'لذلك توجد في الطبيعة منفردة.']];
- const order=Q.map(q=>{const o=q[1].map((t,i)=>[t,i]);for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}return o});
- let first=0,done=0;
- $('#quizBox').innerHTML=Q.map((q,i)=>`<div class="card q" data-i="${i}"><p>${AR(i+1)}. ${q[0]}</p><div class="chips">${order[i].map(o=>`<button class="chip" data-j="${o[1]}">${o[0]}</button>`).join('')}</div><p class="fb" hidden></p></div>`).join('');
- $$('#quizBox .q').forEach(card=>{const q=Q[card.dataset.i];let tries=0,solved=false;
-  card.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{if(solved||b.classList.contains('wrong'))return;tries++;const ok=+b.dataset.j===q[2];const fb=card.querySelector('.fb');fb.hidden=false;
-   if(ok){solved=true;b.classList.add('right');card.classList.remove('bad');card.classList.add('ok');if(tries===1)first++;done++;fb.innerHTML=`<b>${tries===1?'أحسنتِ.':'صحيح الآن.'}</b> ${q[3]}`;
-    if(done===Q.length){const pct=Math.round(first/Q.length*100);$('#quizEnd').hidden=false;$('#quizScore').textContent=`${AR(first)} / ${AR(Q.length)}`;$('#quizMsg').textContent=`أصبتِ من المحاولة الأولى في ${AR(first)} أسئلة (${AR(pct)}٪). ${pct>=80?'عمل رائع!':'راجعي الأقسام التي أخطأتِ فيها.'}`;
-     if(!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:pct,tasks:Q.length},'*')}catch(e){}}}}
-   else{b.classList.add('wrong');card.classList.add('bad');fb.innerHTML='<b>حاولي مرة أخرى.</b>'}})});
 }
-
-/* book questions */
+</script>
+<script>
 {
- const B=[['١. قارني بين عناصر المجموعة ١ وعناصر المجموعة ١٧.','عناصر المجموعة ١ فلزات (ما عدا الهيدروجين) لامعة وصلبة وكثافتها منخفضة، أما عناصر المجموعة ١٧ فلافلزات ما عدا الأستاتين (شبه فلز). وتتشابهان في أن كلتيهما نشطة جدًّا، وتتحدان معًا لتكوين الأملاح، مثل كلوريد الصوديوم. ويزداد نشاط المجموعة ١ إلى أسفل، بينما يقل نشاط الهالوجينات من الفلور إلى اليود.'],
-  ['٢. اذكري استخدامين لعنصر واحد من كل مجموعة من مجموعات العناصر الممثلة.','أمثلة: الصوديوم (ملح الطعام، ضروري للجسم)، المغنيسيوم (يوجد في كلوروفيل النباتات الخضراء)، الألومنيوم (علب المشروبات، هياكل الطائرات)، السليكون (الزجاج، رقاقات الحاسوب)، النيتروجين (الأمونيا للأسمدة، والتبريد)، الأكسجين (التنفس، الاشتعال)، الكلور (تعقيم المسابح، ملح الطعام)، النيون (اللوحات الإعلانية) والهيليوم (البالونات، مناطيد الطقس).'],
-  ['٣. حدّدي المجموعة التي لا تتحد عناصرها مع عناصر أخرى.','المجموعة ١٨ (الغازات النبيلة)؛ فهي توجد منفردة، ونادرًا ما تتحد مع غيرها لقلة نشاطها.'],
-  ['٤. التفكير الناقد: هل تتوقعين أن يتحد الفرانسيوم مع الماء بشكل أكبر من السيزيوم أم أقل؟','أكبر؛ لأن الفرانسيوم يقع أسفل السيزيوم في المجموعة ١، ونشاط الفلزات القلوية يزداد كلما انتقلنا إلى أسفل المجموعة.'],
-  ['٥. توقّعي: ما قابلية الأستاتين لتكوين الملح مقارنة بباقي عناصر المجموعة ١٧؟ وهل هناك نمط لنشاط عناصرها؟','نعم، هناك نمط: يقل النشاط من الفلور إلى الكلور فالبروم ثم اليود، أي كلما انتقلنا إلى أسفل المجموعة. لذا نتوقع أن تكون قابلية الأستاتين لتكوين الملح أقل من بقية الهالوجينات.']];
- $('#bookQ').innerHTML=B.map(b=>`<div class="card"><b>${b[0]}</b><details class="reveal"><summary>الإجابة</summary><p style="margin:0">${b[1]}</p></details></div>`).join('');
-}
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const el=i=>document.getElementById(i);
+const secs=[...document.querySelectorAll('section[id]')].filter(s=>!s.closest('#lbEnd'));
+const name=s=>((s.querySelector('h2')||{}).textContent||s.id).replace(/\s+/g,' ').trim();
+const seen=new Set();let sent=false;
+const upd=()=>{const n=seen.size,t=secs.length,all=n>=t;
+ el('lbProgT').textContent=all?'زرتِ أقسام الدرس كلها':`التقدّم: ${AR(n)} من ${AR(t)}`;el('lbProgI').style.width=(t?n/t*100:100)+'%';el('lbProg').classList.toggle('done',all);
+ if(!sent){el('lbBtn').disabled=!all;
+  const left=secs.filter(s=>!seen.has(s.id));
+  el('lbLeft').innerHTML=all?'زرتِ أقسام الدرس كلها. اضغطي «أنهيت الدرس».':'يُفتح الزر بعد زيارة الأقسام كلها. بقي: '+left.map(s=>`<a href="#${s.id}"></a>`).join('،');
+  if(!all)el('lbLeft').querySelectorAll('a').forEach((a,i)=>a.textContent=name(left[i]));}};
+const io=new IntersectionObserver(es=>{let ch=false;es.forEach(e=>{if(e.isIntersecting&&!seen.has(e.target.id)){seen.add(e.target.id);ch=true}});if(ch)upd()},{rootMargin:'-35% 0px -35% 0px'});
+secs.forEach(s=>io.observe(s));
+const atEnd=()=>{if(innerHeight+scrollY>=document.documentElement.scrollHeight-8){let ch=false;secs.forEach(s=>{if(!seen.has(s.id)&&s.getBoundingClientRect().top<innerHeight){seen.add(s.id);ch=true}});if(ch)upd()}};
+addEventListener('scroll',atEnd,{passive:true});
+el('lbBtn').onclick=()=>{if(el('lbBtn').disabled||sent)return;sent=true;el('lbBtn').disabled=true;el('lbBtn').textContent='سُجّل حضورك';el('lbLeft').textContent='';
+ el('lbMsg').hidden=false;el('lbMsgT').textContent='وصل تسجيل حضورك إلى المعلمة.';
+ try{parent.postMessage({type:'labeeba-lab-complete',score:100,tasks:1},'*')}catch(e){}};
+upd();
 }
 </script>
 </body>
