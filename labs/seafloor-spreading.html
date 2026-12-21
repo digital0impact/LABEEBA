@@ -345,7 +345,6 @@ svg{direction:ltr}
     <a href="#magnet">المغناطيسية</a>
     <a href="#stripes">التناظر المغناطيسي</a>
     <a href="#spreading">توسّع قاع المحيط</a>
-    <a href="#review">التقويم</a>
   </div>
 </nav>
 
@@ -525,28 +524,31 @@ svg{direction:ltr}
     <details class="reveal"><summary>صِفي: لماذا تشبه عملية توسّع قاع المحيط حركة الحزام الناقل (المتحرك)؟</summary><p>لأن القشرة المحيطية تتشكّل باستمرار عند ظهر المحيط ثم تتحرك ببطء مبتعدة عنه كأنها على حزام متحرك، حتى تصل إلى الأخدود البحري فتغطس في الستار وتنصهر، ثم يُعاد تدويرها، في حين تستمر قشرة جديدة في التشكّل عند الظهر.</p></details>
   </section>
 
-  <!-- ١٠ التقويم -->
-  <section class="sec wrap" id="review">
-    <div class="sec-head"><span class="n">١٠</span><h2>التقويم 5–2</h2><p>أجيبي عن الأسئلة كلها ثم اضغطي «أرسلي إجاباتي». تُحسب درجتك من المحاولة الأولى، وتصل نتيجتك إلى المعلمة.</p></div>
-    <div class="box" style="margin-bottom:12px">
-      <h3 style="font-size:1.05rem;margin-bottom:6px">الخلاصة</h3>
-      <ul class="summary-list">
-        <li>توفّر الدراسات التي أُجريت على قيعان المحيطات أدلة على أنها ليست مستوية، وأنها تتغير باستمرار.</li>
-        <li>القشرة المحيطية صغيرة العمر من الناحية الجيولوجية.</li>
-        <li>تتكوّن قشرة محيطية جديدة عند ظهر المحيط عندما ترتفع الصهارة وتتصلّب.</li>
-        <li>عندما تتشكّل قشرة محيطية جديدة تتحرك القشرة المحيطية القديمة مبتعدة عن ظهر المحيط.</li>
-      </ul>
-    </div>
-    <div class="rows" id="quiz" style="gap:12px"></div>
-    <div class="steps-nav"><button class="btn" type="button" id="qz-send">أرسلي إجاباتي</button></div>
-    <div class="result" id="qz-result" aria-live="polite"></div>
-    <div class="activity" style="text-align:center" id="qz-end" hidden>
-      <h3>انتهيتِ من الدرس</h3>
-      <p>عودي إلى جدول التعلّم واكتبي في عمود «ماذا تعلّمت؟» ثلاث أفكار من الدرس.</p>
-      <a class="btn" href="#kwl" style="display:inline-block;text-decoration:none">العودة إلى جدول التعلّم</a>
-    </div>
-  </section>
 </main>
+<!-- إتمام حضور الدرس -->
+<style>
+#lbEnd{padding:32px max(5vw,16px) 48px;text-align:center}
+#lbEnd .in{max-width:720px;margin:auto;display:grid;gap:12px;justify-items:center}
+#lbBtn{font-family:inherit;font-size:18px;font-weight:700;min-height:52px;padding:10px 30px;border-radius:14px;border:0;background:#1f7a3a;color:#fff;cursor:pointer}
+#lbBtn:disabled{background:#9aa39c;cursor:not-allowed}
+#lbBtn:focus-visible{outline:3px solid #f0a020;outline-offset:3px}
+#lbLeft{font-size:15px;opacity:.85;margin:0}#lbLeft a{color:inherit;text-decoration:underline;margin-inline:4px}
+#lbMsg{width:100%;padding:16px 18px;border-radius:16px;border:2px solid #1f7a3a;background:#e8f6ec;color:#14301d}
+#lbMsg b{display:block;font-size:clamp(20px,3.5vw,26px)}
+#lbProg{position:fixed;inset-block-end:12px;inset-inline-start:12px;z-index:50;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.94);color:#1c2620;border:1px solid rgba(0,0,0,.15);box-shadow:0 2px 10px rgba(0,0,0,.12);font:600 13px system-ui,sans-serif;font-family:inherit}
+#lbProg .bar{width:70px;height:7px;border-radius:9px;background:#dfe5e1;overflow:hidden}#lbProg .bar i{display:block;height:100%;width:0;background:#1f7a3a;transition:width .3s}
+#lbProg.done{background:#1f7a3a;color:#fff}#lbProg.done .bar{background:rgba(255,255,255,.35)}#lbProg.done .bar i{background:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #lbMsg{background:#14301d;color:#e8f6ec}:root:not([data-theme=light]) #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}}
+:root[data-theme=dark] #lbMsg{background:#14301d;color:#e8f6ec}:root[data-theme=dark] #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}
+@media (prefers-reduced-motion:reduce){#lbProg .bar i{transition:none}}
+</style>
+<div id="lbEnd"><div class="in">
+  <button id="lbBtn" type="button" disabled>أنهيت الدرس</button>
+  <p id="lbLeft" aria-live="polite"></p>
+  <div id="lbMsg" role="status" hidden><b>أحسنتِ! أتممتِ حضور الدرس</b><span id="lbMsgT"></span></div>
+</div></div>
+<div id="lbProg" aria-hidden="true"><span id="lbProgT"></span><span class="bar"><i id="lbProgI"></i></span></div>
+
 <footer>لبيبة · فكّري بذكاء، تعلّمي بعمق. · المحتوى من كتاب علوم الأرض والفضاء، الدرس 5-2 توسّع قاع المحيط.</footer>
 
 <script>
@@ -869,43 +871,29 @@ const polAt = a => a < .7 ? 1 : a < 2.5 ? 0 : a < 3.3 ? 1 : a < 5 ? 0 : -1;
   });
 })();
 
-/* ===== التقويم: يرسل النتيجة إلى لبيبة ===== */
-(function () {
-  const QZ = [
-    ["ما الجهاز الذي يستعمل الموجات الصوتية لتحديد عمق المياه وتضاريس قاع المحيط؟", ["جهاز قياس المغناطيسية", "السونار", "البوصلة", "مقياس الزلازل"], 1, "يقيس السونار الزمن الذي تستغرقه الموجات الصوتية من السفينة إلى القاع حتى عودتها."],
-    ["أين توجد أطول سلسلة جبلية على كوكب الأرض؟", ["جبال الهيمالايا", "تحت الماء: ظهر المحيط", "أخدود ماريانا", "جزيرة أيسلندا"], 1, "يصل طول ظهر المحيط إلى 80000 km تقريبًا."],
-    ["كيف تتغيّر أعمار صخور قاع المحيط كلما ابتعدنا عن ظهر المحيط؟", ["تقل", "تبقى ثابتة", "تزداد وبصورة متناظرة على جانبيه", "تزداد في جانب واحد فقط"], 2, "أحدث الصخور عند الظهر، وأقدمها نحو القارات، بصورة متناظرة."],
-    ["أقدم صخور قاع المحيط عمرها نحو 180 مليون سنة، وأقدم صخور القشرة القارية لا يقل عن 3.5 مليارات سنة. ماذا نستنتج؟", ["القشرة المحيطية صغيرة العمر من الناحية الجيولوجية", "المحيطات تكوّنت قبل 180 مليون سنة فقط", "القارات أحدث من المحيطات", "قاع المحيط لا يتغير"], 0, "القشرة المحيطية تتجدد باستمرار، فهي صغيرة العمر جيولوجيًّا."],
-    ["ما الجزء المسؤول عن المغناطيسية الأرضية؟", ["اللب الداخلي الصلب", "اللب الخارجي السائل من الحديد والنيكل", "القشرة القارية", "الستار"], 1, "تولّد حركة مصهور الحديد والنيكل في اللب الخارجي تيارًا كهربائيًّا ينشأ عنه المجال المغناطيسي."],
-    ["ميّزي: ما القطبية المغناطيسية المقلوبة؟", ["اتجاه قطبي المجال المغناطيسي هو نفسه اتجاههما في الوقت الحاضر", "اتجاه قطبي المجال المغناطيسي عكس اتجاههما في الوقت الحاضر", "اختفاء المجال المغناطيسي", "مجال مغناطيسي في القشرة فقط"], 1, "العادية مثل الوقت الحاضر، والمقلوبة عكسه."],
-    ["ما الذي اكتشفه العلماء باستعمال جهاز قياس المغناطيسية في صخور قاع المحيط؟", ["أشرطة مغناطيسية موازية لظهر المحيط، متعاقبة القطبية ومتماثلة الأعمار والعرض على جانبيه", "أن جميع صخور القاع ذات قطبية عادية", "أن القاع مستوٍ", "أن الرسوبيات أسمك عند الظهر"], 0, "وهذا التناظر المغناطيسي من أهم أدلة توسّع قاع المحيط."],
-    ["أين تُستهلك القشرة المحيطية ويُعاد تدويرها؟", ["عند ظهور المحيطات", "عند الأخاديد البحرية", "في جزيرة أيسلندا", "في اللب الخارجي"], 1, "تغطس القشرة المحيطية في الستار عند الأخاديد البحرية وتنصهر."],
-    ["كيف تدعم خريطة تساوي العمر لقاع المحيط فرضية توسّع قاع المحيط؟", ["تُظهر أن القشرة الحديثة قرب ظهور المحيطات والقديمة على طول الأخاديد", "تُظهر أن جميع القاع بالعمر نفسه", "تُظهر أن القاع أقدم من القارات", "تُظهر أعماق المياه فقط"], 0, "النمط يتفق مع تشكّل القشرة عند الظهر وابتعادها عنه حتى الأخاديد."]
-  ];
-  const box = $("quiz");
-  box.innerHTML = QZ.map(([q, o], i) => `<div class="qitem" id="qi${i}"><span class="qn">${AR(i + 1)}. ${q}</span><div class="opts">${o.map((x, j) => `<label><input type="radio" name="q${i}" value="${j}"><span>${x}</span></label>`).join("")}</div><span class="exp" hidden></span></div>`).join("");
-  let first = null;
-  $("qz-send").addEventListener("click", () => {
-    const res = $("qz-result");
-    const ans = QZ.map((_, i) => { const c = box.querySelector(`input[name="q${i}"]:checked`); return c ? +c.value : null; });
-    const left = ans.filter(a => a === null).length;
-    if (left) { res.className = "result no"; res.textContent = `أجيبي عن الأسئلة كلها أولًا (بقي ${AR(left)}).`; return; }
-    let ok = 0;
-    QZ.forEach((q, i) => {
-      const good = ans[i] === q[2]; if (good) ok++;
-      const el = $("qi" + i); el.classList.remove("ok", "no"); el.classList.add(good ? "ok" : "no");
-      const ex = el.querySelector(".exp"); ex.hidden = false; ex.innerHTML = good ? `<b>✓ صحيح.</b> ${q[3]}` : `<b>✗ الإجابة الصحيحة: ${q[1][q[2]]}.</b> ${q[3]}`;
-    });
-    const total = QZ.length, score = Math.round((ok / total) * 100);
-    if (first === null) first = { ok, score };
-    res.className = "result " + (ok === total ? "ok" : "no");
-    res.textContent = `${ok === total ? "أحسنتِ! " : ""}${AR(ok)} من ${AR(total)} صحيحة (${AR(score)}٪).` + (first.score !== score ? ` درجتك المسجّلة من المحاولة الأولى: ${AR(first.score)}٪.` : "");
-    $("qz-send").textContent = "تحقّقي مرة أخرى";
-    $("qz-end").hidden = false;
-    if (!window.__labeebaDone) { window.__labeebaDone = true; try { parent.postMessage({ type: "labeeba-lab-complete", score: first.score, tasks: total }, "*"); } catch (e) {} }
-  });
-  box.addEventListener("change", e => { const q = e.target.closest(".qitem"); if (q) { q.classList.remove("ok", "no"); q.querySelector(".exp").hidden = true; } });
-})();
+</script>
+<script>
+{
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const el=i=>document.getElementById(i);
+const secs=[...document.querySelectorAll('section[id]')].filter(s=>!s.closest('#lbEnd'));
+const name=s=>((s.querySelector('h2')||{}).textContent||s.id).replace(/\s+/g,' ').trim();
+const seen=new Set();let sent=false;
+const upd=()=>{const n=seen.size,t=secs.length,all=n>=t;
+ el('lbProgT').textContent=all?'زرتِ أقسام الدرس كلها':`التقدّم: ${AR(n)} من ${AR(t)}`;el('lbProgI').style.width=(t?n/t*100:100)+'%';el('lbProg').classList.toggle('done',all);
+ if(!sent){el('lbBtn').disabled=!all;
+  const left=secs.filter(s=>!seen.has(s.id));
+  el('lbLeft').innerHTML=all?'زرتِ أقسام الدرس كلها. اضغطي «أنهيت الدرس».':'يُفتح الزر بعد زيارة الأقسام كلها. بقي: '+left.map(s=>`<a href="#${s.id}"></a>`).join('،');
+  if(!all)el('lbLeft').querySelectorAll('a').forEach((a,i)=>a.textContent=name(left[i]));}};
+const io=new IntersectionObserver(es=>{let ch=false;es.forEach(e=>{if(e.isIntersecting&&!seen.has(e.target.id)){seen.add(e.target.id);ch=true}});if(ch)upd()},{rootMargin:'-35% 0px -35% 0px'});
+secs.forEach(s=>io.observe(s));
+const atEnd=()=>{if(innerHeight+scrollY>=document.documentElement.scrollHeight-8){let ch=false;secs.forEach(s=>{if(!seen.has(s.id)&&s.getBoundingClientRect().top<innerHeight){seen.add(s.id);ch=true}});if(ch)upd()}};
+addEventListener('scroll',atEnd,{passive:true});
+el('lbBtn').onclick=()=>{if(el('lbBtn').disabled||sent)return;sent=true;el('lbBtn').disabled=true;el('lbBtn').textContent='سُجّل حضورك';el('lbLeft').textContent='';
+ el('lbMsg').hidden=false;el('lbMsgT').textContent='وصل تسجيل حضورك إلى المعلمة.';
+ try{parent.postMessage({type:'labeeba-lab-complete',score:100,tasks:1},'*')}catch(e){}};
+upd();
+}
 </script>
 </body>
 </html>

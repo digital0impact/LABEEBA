@@ -1,4 +1,5 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}#t-quiz,#p-quiz,nav a[data-tab="quiz"]{display:none!important}
+</style></head><body>
 <title>مستكشف الطحالب</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -264,6 +265,30 @@ nav a.vid{color:var(--accent);font-weight:600}
     <div class="pane" id="p-functions" role="tabpanel" hidden></div>
     <div class="pane" id="p-seq" role="tabpanel" hidden></div>
     <div class="pane" id="p-quiz" role="tabpanel" hidden></div>
+<!-- إتمام حضور الدرس -->
+<style>
+#lbEnd{padding:32px max(5vw,16px) 48px;text-align:center}
+#lbEnd .in{max-width:720px;margin:auto;display:grid;gap:12px;justify-items:center}
+#lbBtn{font-family:inherit;font-size:18px;font-weight:700;min-height:52px;padding:10px 30px;border-radius:14px;border:0;background:#1f7a3a;color:#fff;cursor:pointer}
+#lbBtn:disabled{background:#9aa39c;cursor:not-allowed}
+#lbBtn:focus-visible{outline:3px solid #f0a020;outline-offset:3px}
+#lbLeft{font-size:15px;opacity:.85;margin:0}#lbLeft a{color:inherit;text-decoration:underline;margin-inline:4px}
+#lbMsg{width:100%;padding:16px 18px;border-radius:16px;border:2px solid #1f7a3a;background:#e8f6ec;color:#14301d}
+#lbMsg b{display:block;font-size:clamp(20px,3.5vw,26px)}
+#lbProg{position:fixed;inset-block-end:12px;inset-inline-start:12px;z-index:50;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.94);color:#1c2620;border:1px solid rgba(0,0,0,.15);box-shadow:0 2px 10px rgba(0,0,0,.12);font:600 13px system-ui,sans-serif;font-family:inherit}
+#lbProg .bar{width:70px;height:7px;border-radius:9px;background:#dfe5e1;overflow:hidden}#lbProg .bar i{display:block;height:100%;width:0;background:#1f7a3a;transition:width .3s}
+#lbProg.done{background:#1f7a3a;color:#fff}#lbProg.done .bar{background:rgba(255,255,255,.35)}#lbProg.done .bar i{background:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #lbMsg{background:#14301d;color:#e8f6ec}:root:not([data-theme=light]) #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}}
+:root[data-theme=dark] #lbMsg{background:#14301d;color:#e8f6ec}:root[data-theme=dark] #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}
+@media (prefers-reduced-motion:reduce){#lbProg .bar i{transition:none}}
+</style>
+<div id="lbEnd"><div class="in">
+  <button id="lbBtn" type="button" disabled>أنهيت الدرس</button>
+  <p id="lbLeft" aria-live="polite"></p>
+  <div id="lbMsg" role="status" hidden><b>أحسنتِ! أتممتِ حضور الدرس</b><span id="lbMsgT"></span></div>
+</div></div>
+<div id="lbProg" aria-hidden="true"><span id="lbProgT"></span><span class="bar"><i id="lbProgI"></i></span></div>
+
   </aside>
 </main>
 </div>
@@ -768,7 +793,7 @@ function extraHTML(c) {
     <tr><td>الدياتومات</td><td>كاروتين</td><td>أصفر ذهبي</td></tr><tr><td>الطحالب الذهبية</td><td>كاروتين</td><td>أصفر أو بني ذهبي</td></tr><tr><td>السوطيات الدوّارة</td><td>صبغة حمراء لبعضها</td><td>أحمر عند الإزهار</td></tr>
     <tr><td>الطحالب البنية</td><td>فيوكوزانثين</td><td>بني</td></tr><tr><td>الطحالب الخضراء</td><td>كلوروفيل</td><td>أخضر</td></tr><tr><td>الطحالب الحمراء</td><td>فيكوبلين Phycobilin</td><td>أحمر</td></tr></table></div>
     <div class="box"><h2>الطحالب الحمراء Rhodophyta</h2><p>معظمها عديدة الخلايا. تمتص صبغة الفيكوبلين الضوء الأزرق والأخضر والبنفسجي الذي يخترق الماء إلى عمق 100 m أو أكثر، فتعيش وتقوم بالبناء الضوئي في المياه العميقة. وتسهم في تكوين الشعاب المرجانية لأن جدارها الخلوي يحوي كربونات الكالسيوم.</p></div>${usesBox('الطحالب الحمراء')}`;
-  if (c.extra === 'lab') h += `<div class="box"><h2>التجربة 4-1 · تقصّ عملية البناء الضوئي</h2><p>ما مقدار ضوء الشمس الذي تحتاج إليه الطحالب الخضراء للقيام بعملية البناء الضوئي؟ حرّك المؤشر وراقب فقاعات الأكسجين التي تتصاعد من المستعمرة.</p>
+  if (false && c.extra === 'lab') h += `<div class="box"><h2>التجربة 4-1 · تقصّ عملية البناء الضوئي</h2><p>ما مقدار ضوء الشمس الذي تحتاج إليه الطحالب الخضراء للقيام بعملية البناء الضوئي؟ حرّك المؤشر وراقب فقاعات الأكسجين التي تتصاعد من المستعمرة.</p>
     <input type="range" id="lightR" min="0" max="100" value="60" aria-label="شدة الضوء"><div class="labrow"><span>ظلام تام</span><span>ضوء شمس ساطع</span></div>
     <div class="meter"><strong id="rate"></strong><span>إنتاج الأكسجين (نسبي)</span></div><p id="labWhy" style="margin-top:6px"></p><p class="note" style="margin:0">محاكاة مبسطة للتوضيح، وليست قياسًا حقيقيًّا.</p></div>`;
   if (c.extra === 'compare') h += `<div class="box"><h2>قارن</h2><table class="cmp"><tr><th></th><th>الفطريات</th><th>الفطريات الغروية</th><th>الفطريات المائية</th></tr>
@@ -817,7 +842,7 @@ function renderQuiz(c) {
       const done = ans.filter(x => x !== undefined).length, ok = ans.filter(Boolean).length;
       $('score').textContent = done === c.quiz.length ? `نتيجتك: ${ok} من ${c.quiz.length}` : `أجبت عن ${done} من ${c.quiz.length}`;
       // إشعار منصة لبيبة عند إكمال أول اختبار (مرة واحدة)
-      if (done === c.quiz.length && !window.__labeebaDone) { window.__labeebaDone = true; try { parent.postMessage({ type: 'labeeba-lab-complete', score: Math.round(ok / c.quiz.length * 100), tasks: c.quiz.length }, '*'); } catch (e) {} } }); });
+      if (done === c.quiz.length && !window.__labeebaDone) { window.__labeebaDone = true; try { parent.postMessage({ type: 'labeeba-activity-done', score: Math.round(ok / c.quiz.length * 100), tasks: c.quiz.length }, '*'); } catch (e) {} } }); });
   $('qReset').onclick = () => renderQuiz(c);
 }
 
@@ -951,4 +976,21 @@ CELLS.forEach(c => { if (!models[c.key]) { models[c.key] = make(c); snaps(c, mod
 select('diatom');
 </script>
 
+<script>
+{
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const el=i=>document.getElementById(i);
+const seen=new Set();let sent=false,total=0;
+const names=()=>[...document.querySelectorAll('#list button, #list [role=button], #list a')].map(b=>b.textContent.replace(/\s+/g,' ').trim()).filter(Boolean);
+const upd=()=>{total=Math.max(total,document.querySelectorAll('#list button, #list [role=button], #list a').length);const n=Math.min(seen.size,total),all=total>0&&n>=total;
+ el('lbProgT').textContent=all?'استكشفتِ النماذج كلها':`النماذج: ${AR(n)} من ${AR(total)}`;el('lbProgI').style.width=(total?n/total*100:0)+'%';el('lbProg').classList.toggle('done',all);
+ if(!sent){el('lbBtn').disabled=!all;el('lbLeft').textContent=all?'استكشفتِ النماذج كلها. اضغطي «أنهيت الدرس».':'يُفتح الزر بعد أن تفتحي كل النماذج من القائمة.'}};
+const mark=()=>{const t=(el('title')||{}).textContent;if(t&&t.trim()){seen.add(t.trim());upd()}};
+new MutationObserver(mark).observe(el('title'),{childList:true,characterData:true,subtree:true});
+el('lbBtn').onclick=()=>{if(el('lbBtn').disabled||sent)return;sent=true;el('lbBtn').disabled=true;el('lbBtn').textContent='سُجّل حضورك';el('lbLeft').textContent='';
+ el('lbMsg').hidden=false;el('lbMsgT').textContent='وصل تسجيل حضورك إلى المعلمة.';
+ try{parent.postMessage({type:'labeeba-lab-complete',score:100,tasks:1},'*')}catch(e){}};
+setTimeout(()=>{mark();upd()},300);setInterval(upd,1500);
+}
+</script>
 </body></html>

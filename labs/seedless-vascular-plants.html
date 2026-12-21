@@ -51,7 +51,7 @@ nav.scroll a{flex:none;text-decoration:none;color:var(--g2);font-size:15px;paddi
   </div>
 </header>
 <nav class="scroll" aria-label="أقسام الدرس">
-  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#kwl">جدول التعلّم</a><a href="#place">أين تقع؟</a><a href="#strob">الحامل البوغي</a><a href="#lyco">الصولجانية</a><a href="#fern">الخنشار</a><a href="#horse">ذيل الحصان</a><a href="#compare">المقارنة</a><a href="#quiz">التقويم</a>
+  <a href="#goals">الأهداف</a><a href="#vocab">المفردات</a><a href="#kwl">جدول التعلّم</a><a href="#place">أين تقع؟</a><a href="#strob">الحامل البوغي</a><a href="#lyco">الصولجانية</a><a href="#fern">الخنشار</a><a href="#horse">ذيل الحصان</a><a href="#compare">المقارنة</a>
 </nav>
 
 <style>
@@ -304,34 +304,29 @@ input[type=range]{width:100%;height:44px;accent-color:var(--g)}
   <p id="sortScore" class="status"></p>
 </div></section>
 
+<!-- إتمام حضور الدرس -->
 <style>
-.sum{display:grid;gap:8px;padding:0;list-style:none}
-.sum li{background:var(--gl);border-radius:12px;padding:10px 14px}
-.q{margin-top:12px}.q .opts{display:grid;gap:6px;margin-top:8px}
-.q .opt{text-align:start;width:100%}
-.q .why{margin:8px 0 0;font-size:15px}
-.result{text-align:center;padding:24px}
-.result b{display:block;font:700 clamp(40px,8vw,56px) "Readex Pro";color:var(--g)}
+#lbEnd{padding:32px max(5vw,16px) 48px;text-align:center}
+#lbEnd .in{max-width:720px;margin:auto;display:grid;gap:12px;justify-items:center}
+#lbBtn{font-family:inherit;font-size:18px;font-weight:700;min-height:52px;padding:10px 30px;border-radius:14px;border:0;background:#1f7a3a;color:#fff;cursor:pointer}
+#lbBtn:disabled{background:#9aa39c;cursor:not-allowed}
+#lbBtn:focus-visible{outline:3px solid #f0a020;outline-offset:3px}
+#lbLeft{font-size:15px;opacity:.85;margin:0}#lbLeft a{color:inherit;text-decoration:underline;margin-inline:4px}
+#lbMsg{width:100%;padding:16px 18px;border-radius:16px;border:2px solid #1f7a3a;background:#e8f6ec;color:#14301d}
+#lbMsg b{display:block;font-size:clamp(20px,3.5vw,26px)}
+#lbProg{position:fixed;inset-block-end:12px;inset-inline-start:12px;z-index:50;display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.94);color:#1c2620;border:1px solid rgba(0,0,0,.15);box-shadow:0 2px 10px rgba(0,0,0,.12);font:600 13px system-ui,sans-serif;font-family:inherit}
+#lbProg .bar{width:70px;height:7px;border-radius:9px;background:#dfe5e1;overflow:hidden}#lbProg .bar i{display:block;height:100%;width:0;background:#1f7a3a;transition:width .3s}
+#lbProg.done{background:#1f7a3a;color:#fff}#lbProg.done .bar{background:rgba(255,255,255,.35)}#lbProg.done .bar i{background:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #lbMsg{background:#14301d;color:#e8f6ec}:root:not([data-theme=light]) #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}}
+:root[data-theme=dark] #lbMsg{background:#14301d;color:#e8f6ec}:root[data-theme=dark] #lbProg:not(.done){background:rgba(30,36,32,.94);color:#eef3ef}
+@media (prefers-reduced-motion:reduce){#lbProg .bar i{transition:none}}
 </style>
-<section class="band" id="quiz"><div class="wrap">
-  <h2>التقويم 5-2</h2>
-  <h3>الخلاصة</h3>
-  <ul class="sum">
-    <li>للنباتات الوعائية اللابذرية أنسجة وعائية متخصصة، وتتكاثر بالأبواغ.</li>
-    <li>النبات البوغي هو الطور السائد في النباتات الوعائية.</li>
-    <li>النباتات الصولجانية والسرخسيات نباتات وعائية لابذرية.</li>
-  </ul>
-  <h3 style="margin-top:20px">اختبري نفسك</h3>
-  <p class="mut">تُحسب الدرجة من محاولتك الأولى لكل سؤال.</p>
-  <div id="qs"></div>
-  <div class="card result" id="result" hidden></div>
-  <details class="reveal card" style="margin-top:14px"><summary>التفكير الناقد: صمّمي تجربة تختبر نمو الطور المشيجي للخنشار في ترب مختلفة</summary>
-    <p style="margin:0">إجابة مقترحة: ازرعي عددًا متساويًا من أبواغ الخنشار في أوعية متماثلة فيها ترب مختلفة (رملية، طينية، دبالية). ثبّتي الضوء والحرارة وكمية الماء (المتغيرات الثابتة)، واجعلي نوع التربة هو المتغير المستقل. قيسي عدد الأطوار المشيجية التي نمت وحجمها بعد مدة محددة (المتغير التابع)، وكرّري التجربة لتتأكدي من النتائج.</p>
-  </details>
-  <details class="reveal card" style="margin-top:10px"><summary>التفكير الناقد: ما فوائد تفرّع الأنسجة الوعائية في أوراق الخنشار؟</summary>
-    <p style="margin:0">التفرّع يوصل الماء والمواد المذابة إلى كل أجزاء الورقة الكبيرة، وينقل الغذاء الناتج عن البناء الضوئي منها، ويدعم الورقة؛ لذلك يمكن أن تكون أوراق الخنشار كبيرة ومتنوعة الحجم.</p>
-  </details>
-</div></section>
+<div id="lbEnd"><div class="in">
+  <button id="lbBtn" type="button" disabled>أنهيت الدرس</button>
+  <p id="lbLeft" aria-live="polite"></p>
+  <div id="lbMsg" role="status" hidden><b>أحسنتِ! أتممتِ حضور الدرس</b><span id="lbMsgT"></span></div>
+</div></div>
+<div id="lbProg" aria-hidden="true"><span id="lbProgT"></span><span class="bar"><i id="lbProgI"></i></span></div>
 
 <footer class="band" style="padding-top:0"><div class="wrap note">مصدر المحتوى: كتاب الأحياء، الدرس 5-2 «النباتات الوعائية اللابذرية» (الصفحات 129–132). الرسوم تخطيطية وليست بمقياس حقيقي.</div></footer>
 
@@ -572,30 +567,29 @@ $('#envs').innerHTML=[['الخنشار المائي Azolla','يعيش تكافل
       if(ans===ST.length)$('#sortScore').textContent=`صنّفتِ ${AR(right)} من ${AR(ST.length)} تصنيفًا صحيحًا.`;});});
 }
 
-/* ---------- quiz ---------- */
-{
-  const Q=[
-   ['ما الذي يجعل النباتات الوعائية اللابذرية أكبر حجمًا وأفضل تكيّفًا للبيئات الجافة من النباتات اللاوعائية؟',['احتواؤها على أنسجة وعائية','إنتاجها البذور','احتواؤها على أزهار','عيشها في الماء دائمًا'],0,'الأنسجة الوعائية تنقل الماء والمواد المذابة خلال جسم النبات كأنابيب الماء.'],
-   ['الحامل البوغي هو:',['ساق أرضية تخزن الغذاء','تجمّع متراص من التراكيب الحاملة للأبواغ','بذرة صغيرة','مشيج ذكري'],1,'يحمله الطور البوغي في بعض النباتات الوعائية اللابذرية، وتنتشر أبواغه بالرياح.'],
-   ['النبات الهوائي هو نبات:',['ينمو في الهواء دون تربة ولا سند','يعيش متعلقًا بنبات آخر أو جسم آخر','يعيش في الماء','ليس له أنسجة وعائية'],1,'معظم الحزازيات الصولجانية نباتات هوائية، ومثلها نبات قرن الأيل.'],
-   ['ما الأهمية الاقتصادية للنباتات الصولجانية القديمة؟',['تُصنع منها الأقمشة','كوّنت بقاياها جزءًا من الفحم الحجري','تُستعمل في تنظيف القدور','تُستخرج منها السيليكا'],1,'تحوّلت بقايا غاباتها القديمة مع الزمن إلى جزء من الفحم الحجري المستعمل وقودًا.'],
-   ['ما الطور السائد في الحزازيات الصولجانية والسرخسيات؟',['الطور المشيجي','الطور البوغي','الطوران متساويان','لا يوجد تعاقب أجيال'],1,'على عكس الحزازيات الحقيقية التي يسود فيها الطور المشيجي.'],
-   ['الرايزوم في الخنشار هو:',['ورقة تقوم بالبناء الضوئي','ساق سميكة تحت الأرض تخزن الغذاء','كيس بوغي','الطور المشيجي'],1,'عندما يبدأ النمو يتحلل الغذاء المخزّن فيه ليحرر الطاقة اللازمة.'],
-   ['أين تقع الأكياس البوغية (البثرات) عادة في الخنشار؟',['على الجذور','على السطح السفلي للأوراق','داخل الرايزوم','على الطور المشيجي'],1,'كل كيس بوغي تكتّل من محافظ الأبواغ.'],
-   ['لماذا يعتمد الطور البوغي الصغير للخنشار على الطور المشيجي في البداية؟',['لأنه لا يحتاج إلى غذاء أبدًا','لأنه ينمو منه ولم يكوّن بعد جذورًا وأوراقًا تكفيه','لأنه أكبر من الطور المشيجي','لأنه يعيش في الهواء'],1,'يعتمد عليه لفترة وجيزة حتى يكوّن جذوره وأوراقه فيستقل.'],
-   ['لماذا سُمّي ذيل الحصان «نباتات التنظيف»؟',['لأنه ينمو قرب الماء','لأن ساقه تحتوي على السيليكا الكاشطة','لأن رائحته عطرية','لأنه يمتص الأوساخ من التربة'],1,'كان يُستعمل قديمًا في تنظيف القدور وأواني الطبخ.']];
-  let first=0,answered=0;
-  $('#qs').innerHTML=Q.map((q,i)=>`<div class="card q" data-i="${i}"><b>${AR(i+1)}. ${q[0]}</b><div class="opts">${q[1].map((o,j)=>`<button class="chip opt" data-j="${j}">${o}</button>`).join('')}</div><p class="why" hidden></p></div>`).join('');
-  document.querySelectorAll('.q').forEach(card=>{const q=Q[card.dataset.i];let tried=false;
-    card.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(card.dataset.done)return;const j=+b.dataset.j,ok=j===q[2];
-      if(!tried){tried=true;answered++;if(ok)first++;}
-      b.classList.add(ok?'right':'wrong');const w=card.querySelector('.why');w.hidden=false;
-      if(ok){card.dataset.done=1;w.textContent='صحيح. '+q[3];}else{b.disabled=true;w.textContent='حاولي مرة أخرى.';}
-      if(answered===Q.length&&!$('#result').dataset.shown){$('#result').dataset.shown=1;finish();}});});
-  function finish(){const r=$('#result');r.hidden=false;const pct=Math.round(first/Q.length*100);
-    r.innerHTML=`<span class="mut">درجتك من المحاولة الأولى</span><b>${AR(first)} / ${AR(Q.length)}</b><p style="margin:0">${pct>=80?'أحسنتِ! أتقنتِ خصائص النباتات الوعائية اللابذرية.':pct>=50?'جيد. راجعي الأقسام التي أخطأتِ في أسئلتها.':'راجعي الدرس ثم أعيدي المحاولة لاحقًا.'}</p><p class="note">عودي إلى خانة «ماذا تعلّمت؟» في جدول التعلّم.</p>`;
-    if(!window.__labeebaDone){window.__labeebaDone=true;try{parent.postMessage({type:'labeeba-lab-complete',score:pct,tasks:Q.length},'*')}catch(e){}}}
 }
+</script>
+<script>
+{
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const el=i=>document.getElementById(i);
+const secs=[...document.querySelectorAll('section[id]')].filter(s=>!s.closest('#lbEnd'));
+const name=s=>((s.querySelector('h2')||{}).textContent||s.id).replace(/\s+/g,' ').trim();
+const seen=new Set();let sent=false;
+const upd=()=>{const n=seen.size,t=secs.length,all=n>=t;
+ el('lbProgT').textContent=all?'زرتِ أقسام الدرس كلها':`التقدّم: ${AR(n)} من ${AR(t)}`;el('lbProgI').style.width=(t?n/t*100:100)+'%';el('lbProg').classList.toggle('done',all);
+ if(!sent){el('lbBtn').disabled=!all;
+  const left=secs.filter(s=>!seen.has(s.id));
+  el('lbLeft').innerHTML=all?'زرتِ أقسام الدرس كلها. اضغطي «أنهيت الدرس».':'يُفتح الزر بعد زيارة الأقسام كلها. بقي: '+left.map(s=>`<a href="#${s.id}"></a>`).join('،');
+  if(!all)el('lbLeft').querySelectorAll('a').forEach((a,i)=>a.textContent=name(left[i]));}};
+const io=new IntersectionObserver(es=>{let ch=false;es.forEach(e=>{if(e.isIntersecting&&!seen.has(e.target.id)){seen.add(e.target.id);ch=true}});if(ch)upd()},{rootMargin:'-35% 0px -35% 0px'});
+secs.forEach(s=>io.observe(s));
+const atEnd=()=>{if(innerHeight+scrollY>=document.documentElement.scrollHeight-8){let ch=false;secs.forEach(s=>{if(!seen.has(s.id)&&s.getBoundingClientRect().top<innerHeight){seen.add(s.id);ch=true}});if(ch)upd()}};
+addEventListener('scroll',atEnd,{passive:true});
+el('lbBtn').onclick=()=>{if(el('lbBtn').disabled||sent)return;sent=true;el('lbBtn').disabled=true;el('lbBtn').textContent='سُجّل حضورك';el('lbLeft').textContent='';
+ el('lbMsg').hidden=false;el('lbMsgT').textContent='وصل تسجيل حضورك إلى المعلمة.';
+ try{parent.postMessage({type:'labeeba-lab-complete',score:100,tasks:1},'*')}catch(e){}};
+upd();
 }
 </script>
 </body>
